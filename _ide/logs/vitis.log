@@ -1,0 +1,16 @@
+10:31:45 INFO  : updated workspace path: C:\Temp\Projet_AHD
+10:31:45 INFO  : created .gitignore file for the project C:\Temp\Projet_AHD
+10:31:46 INFO  : [INFO]: Initializing repositories
+10:31:46 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+10:31:46 INFO  : Successfully created repository data at C:\Users\wouedrao\AppData\Local\Temp\rigel_lopper_wouedrao13059587216458394757
+10:31:46 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\wouedrao\AppData\Local\Temp\rigel_lopper_wouedrao6269759292073961369 -r C:\Users\wouedrao\AppData\Local\Temp\rigel_lopper_wouedrao13059587216458394757\.repo.yaml
+10:31:47 INFO  : Embedded Template List generated successfully
+10:31:47 INFO  : cmd.exe, /C, empyro.bat repo -st   C:\Xilinx\2025.1\Vitis\data\embeddedsw
+10:31:48 INFO  : [INFO]: Initializing repositories
+10:31:48 INFO  : [INFO]: Successfully set the EmbeddedSW path, refer .repo.yaml for more details.
+10:31:48 INFO  : Successfully created repository data at C:\Temp\Projet_AHD/_ide\.wsdata
+10:31:48 INFO  : cmd.exe, /C, empyro.bat get_template_data -d C:\Users\wouedrao\AppData\Local\Temp\rigel_lopper_wouedrao3135466821078815354 -r C:\Temp\Projet_AHD\_ide\.wsdata\.repo.yaml
+10:31:48 INFO  : Embedded Template List generated successfully
+10:36:55 INFO  : created .gitignore file for the project C:\Temp\Projet_AHD\convolution
+10:58:59 ERROR : Invalid project location 'null'.
+11:01:45 ERROR : Invalid project location 'null'.
