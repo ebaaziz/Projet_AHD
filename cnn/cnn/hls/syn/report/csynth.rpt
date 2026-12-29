@@ -1,0 +1,966 @@
+
+
+================================================================
+== Synthesis Summary Report of 'predict'
+================================================================
++ General Information: 
+    * Date:           Mon Dec 28 19:35:04 2026
+    * Version:        2025.1 (Build 6135595 on May 21 2025)
+    * Project:        cnn
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: azynq
+    * Target device:  xa7z020-clg484-1I
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +--------------------------------------------------------------------------------------------------+------+------+---------+-----------+----------+---------+--------+----------+---------+----------+-----------+-------------+-----+
+    |                                              Modules                                             | Issue|      |       Latency       | Iteration|         |  Trip  |          |         |          |           |             |     |
+    |                                              & Loops                                             | Type | Slack| (cycles)|    (ns)   |  Latency | Interval|  Count | Pipelined|  BRAM   |    DSP   |     FF    |     LUT     | URAM|
+    +--------------------------------------------------------------------------------------------------+------+------+---------+-----------+----------+---------+--------+----------+---------+----------+-----------+-------------+-----+
+    |+ predict*                                                                                        |     -|  0.02|  2244064|  2.244e+07|         -|  1565033|       -|  dataflow|  15 (5%)|  29 (13%)|  8950 (8%)|  16608 (31%)|    -|
+    | + predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s*                                     |     -|  0.02|  2244064|  2.244e+07|         -|  1565033|       -|  dataflow|  15 (5%)|  29 (13%)|  8950 (8%)|  16608 (31%)|    -|
+    |  + array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s                                                |     -|  0.02|     3075|  3.075e+04|         -|     3075|       -|        no|        -|         -|   56 (~0%)|    290 (~0%)|    -|
+    |   o VITIS_LOOP_36_1_VITIS_LOOP_37_2_VITIS_LOOP_38_3                                              |     -|  8.70|     3073|  3.073e+04|         3|        1|    3072|       yes|        -|         -|          -|            -|    -|
+    |  + KPN*                                                                                          |     -|  0.02|  2244062|  2.244e+07|         -|  1565033|       -|  dataflow|  15 (5%)|  29 (13%)|  8682 (8%)|  16085 (30%)|    -|
+    |   + convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s                               |     -|  0.02|   522285|  5.223e+06|         -|   522285|       -|        no|  2 (~0%)|    4 (1%)|  1675 (1%)|    2304 (4%)|    -|
+    |    o VITIS_LOOP_258_1_VITIS_LOOP_259_2_VITIS_LOOP_260_3                                          |     -|  8.70|      192|  1.920e+03|         2|        1|     192|       yes|        -|         -|          -|            -|    -|
+    |    o loop_output_line                                                                            |     -|  8.70|   522090|  5.221e+06|     17403|        -|      30|        no|        -|         -|          -|            -|    -|
+    |     o VITIS_LOOP_270_4_VITIS_LOOP_271_5                                                          |     -|  8.70|       96|    960.000|         2|        1|      96|       yes|        -|         -|          -|            -|    -|
+    |     o loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column_loop_input_depth  |     -|  8.70|    17294|  1.729e+05|        16|        1|   17280|       yes|        -|         -|          -|            -|    -|
+    |   + max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s                                            |     -|  0.84|    28804|  2.880e+05|         -|    28804|       -|        no|  1 (~0%)|         -|  178 (~0%)|    429 (~0%)|    -|
+    |    o VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3                                             |     -|  8.70|    28802|  2.880e+05|         4|        1|   28800|       yes|        -|         -|          -|            -|    -|
+    |   + convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s                              |     -|  0.19|  1565032|  1.565e+07|         -|  1565032|       -|        no|   4 (1%)|    4 (1%)|  1478 (1%)|    2029 (3%)|    -|
+    |    o VITIS_LOOP_258_1_VITIS_LOOP_259_2_VITIS_LOOP_260_3                                          |     -|  8.70|      960|  9.600e+03|         2|        1|     960|       yes|        -|         -|          -|            -|    -|
+    |    o loop_output_line                                                                            |     -|  8.70|  1564069|  1.564e+07|    120313|        -|      13|        no|        -|         -|          -|            -|    -|
+    |     o VITIS_LOOP_270_4_VITIS_LOOP_271_5                                                          |     -|  8.70|      480|  4.800e+03|         2|        1|     480|       yes|        -|         -|          -|            -|    -|
+    |     o loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column_loop_input_depth  |     -|  8.70|   119821|  1.198e+06|        15|        1|  119808|       yes|        -|         -|          -|            -|    -|
+    |   + max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s                                            |     -|  0.84|    10820|  1.082e+05|         -|    10820|       -|        no|  1 (~0%)|         -|  176 (~0%)|    422 (~0%)|    -|
+    |    o VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3                                             |     -|  8.70|    10818|  1.082e+05|         4|        1|   10816|       yes|        -|         -|          -|            -|    -|
+    |   + convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s                                |     -|  0.09|   297287|  2.973e+06|         -|   297287|       -|        no|   4 (1%)|    4 (1%)|  1392 (1%)|    2011 (3%)|    -|
+    |    o VITIS_LOOP_258_1_VITIS_LOOP_259_2_VITIS_LOOP_260_3                                          |     -|  8.70|      768|  7.680e+03|         2|        1|     768|       yes|        -|         -|          -|            -|    -|
+    |    o loop_output_line                                                                            |     -|  8.70|   296516|  2.965e+06|     74129|        -|       4|        no|        -|         -|          -|            -|    -|
+    |     o VITIS_LOOP_270_4_VITIS_LOOP_271_5                                                          |     -|  8.70|      384|  3.840e+03|         2|        1|     384|       yes|        -|         -|          -|            -|    -|
+    |     o loop_output_column_loop_output_depth_loop_kernel_line_loop_kernel_column_loop_input_depth  |     -|  8.70|    73740|  7.374e+05|        14|        1|   73728|       yes|        -|         -|          -|            -|    -|
+    |   + max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s                                              |     -|  0.84|     1028|  1.028e+04|         -|     1028|       -|        no|  1 (~0%)|         -|  164 (~0%)|    406 (~0%)|    -|
+    |    o VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3                                             |     -|  8.70|     1026|  1.026e+04|         4|        1|    1024|       yes|        -|         -|          -|            -|    -|
+    |   + dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s                               |     -|  0.32|    16542|  1.654e+05|         -|    16542|       -|        no|  2 (~0%)|    5 (2%)|  1303 (1%)|    3548 (6%)|    -|
+    |    o Loop 1                                                                                      |     -|  8.70|       64|    640.000|         1|        1|      64|       yes|        -|         -|          -|            -|    -|
+    |    o VITIS_LOOP_76_1_VITIS_LOOP_81_2                                                             |     -|  8.70|    16397|  1.640e+05|        15|        1|   16384|       yes|        -|         -|          -|            -|    -|
+    |    o VITIS_LOOP_89_3                                                                             |     -|  8.70|       75|    750.000|        13|        1|      64|       yes|        -|         -|          -|            -|    -|
+    |   + dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s                                     |     -|  0.08|      848|  8.480e+03|         -|      848|       -|        no|        -|   12 (5%)|  1623 (1%)|    4460 (8%)|    -|
+    |    o Loop 1                                                                                      |     -|  8.70|       10|    100.000|         1|        1|      10|       yes|        -|         -|          -|            -|    -|
+    |    o VITIS_LOOP_105_1_VITIS_LOOP_110_2                                                           |     -|  8.70|      653|  6.530e+03|        15|        1|     640|       yes|        -|         -|          -|            -|    -|
+    |    o VITIS_LOOP_119_3                                                                            |     -|  8.70|      140|  1.400e+03|        14|        -|      10|        no|        -|         -|          -|            -|    -|
+    |    o VITIS_LOOP_126_4                                                                            |     -|  8.70|       38|    380.000|        30|        1|      10|       yes|        -|         -|          -|            -|    -|
+    |  + stream_to_array_10_ap_fixed_32_16_5_3_0_s                                                     |     -|  2.74|       12|    120.000|         -|       12|       -|        no|        -|         -|   14 (~0%)|     95 (~0%)|    -|
+    |   o VITIS_LOOP_77_1                                                                              |     -|  8.70|       10|    100.000|         2|        1|      10|       yes|        -|         -|          -|            -|    -|
+    +--------------------------------------------------------------------------------------------------+------+------+---------+-----------+----------+---------+--------+----------+---------+----------+-----------+-------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AP_MEMORY
++-------------------------------+-----------+----------+
+| Port                          | Direction | Bitwidth |
++-------------------------------+-----------+----------+
+| image_r_address0              | out       | 12       |
+| image_r_address1              | out       | 12       |
+| image_r_d0                    | out       | 32       |
+| image_r_d1                    | out       | 32       |
+| image_r_q0                    | in        | 32       |
+| image_r_q1                    | in        | 32       |
+| layer_conv1_biases_address0   | out       | 5        |
+| layer_conv1_biases_address1   | out       | 5        |
+| layer_conv1_biases_d0         | out       | 16       |
+| layer_conv1_biases_d1         | out       | 16       |
+| layer_conv1_biases_q0         | in        | 16       |
+| layer_conv1_biases_q1         | in        | 16       |
+| layer_conv1_weights_address0  | out       | 10       |
+| layer_conv1_weights_address1  | out       | 10       |
+| layer_conv1_weights_d0        | out       | 16       |
+| layer_conv1_weights_d1        | out       | 16       |
+| layer_conv1_weights_q0        | in        | 16       |
+| layer_conv1_weights_q1        | in        | 16       |
+| layer_conv2_biases_address0   | out       | 6        |
+| layer_conv2_biases_address1   | out       | 6        |
+| layer_conv2_biases_d0         | out       | 16       |
+| layer_conv2_biases_d1         | out       | 16       |
+| layer_conv2_biases_q0         | in        | 16       |
+| layer_conv2_biases_q1         | in        | 16       |
+| layer_conv2_weights_address0  | out       | 15       |
+| layer_conv2_weights_address1  | out       | 15       |
+| layer_conv2_weights_d0        | out       | 16       |
+| layer_conv2_weights_d1        | out       | 16       |
+| layer_conv2_weights_q0        | in        | 16       |
+| layer_conv2_weights_q1        | in        | 16       |
+| layer_conv3_biases_address0   | out       | 6        |
+| layer_conv3_biases_address1   | out       | 6        |
+| layer_conv3_biases_d0         | out       | 16       |
+| layer_conv3_biases_d1         | out       | 16       |
+| layer_conv3_biases_q0         | in        | 16       |
+| layer_conv3_biases_q1         | in        | 16       |
+| layer_conv3_weights_address0  | out       | 16       |
+| layer_conv3_weights_address1  | out       | 16       |
+| layer_conv3_weights_d0        | out       | 16       |
+| layer_conv3_weights_d1        | out       | 16       |
+| layer_conv3_weights_q0        | in        | 16       |
+| layer_conv3_weights_q1        | in        | 16       |
+| layer_dense1_biases_address0  | out       | 6        |
+| layer_dense1_biases_address1  | out       | 6        |
+| layer_dense1_biases_d0        | out       | 16       |
+| layer_dense1_biases_d1        | out       | 16       |
+| layer_dense1_biases_q0        | in        | 16       |
+| layer_dense1_biases_q1        | in        | 16       |
+| layer_dense1_weights_address0 | out       | 14       |
+| layer_dense1_weights_address1 | out       | 14       |
+| layer_dense1_weights_d0       | out       | 16       |
+| layer_dense1_weights_d1       | out       | 16       |
+| layer_dense1_weights_q0       | in        | 16       |
+| layer_dense1_weights_q1       | in        | 16       |
+| layer_dense2_biases_address0  | out       | 4        |
+| layer_dense2_biases_address1  | out       | 4        |
+| layer_dense2_biases_d0        | out       | 16       |
+| layer_dense2_biases_d1        | out       | 16       |
+| layer_dense2_biases_q0        | in        | 16       |
+| layer_dense2_biases_q1        | in        | 16       |
+| layer_dense2_weights_address0 | out       | 10       |
+| layer_dense2_weights_address1 | out       | 10       |
+| layer_dense2_weights_d0       | out       | 16       |
+| layer_dense2_weights_d1       | out       | 16       |
+| layer_dense2_weights_q0       | in        | 16       |
+| layer_dense2_weights_q1       | in        | 16       |
+| result_address0               | out       | 4        |
+| result_address1               | out       | 4        |
+| result_d0                     | out       | 32       |
+| result_d1                     | out       | 32       |
+| result_q0                     | in        | 32       |
+| result_q1                     | in        | 32       |
++-------------------------------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------------------------------+
+| Interface | Type       | Ports                             |
++-----------+------------+-----------------------------------+
+| ap_clk    | clock      | ap_clk                            |
+| ap_rst    | reset      | ap_rst                            |
+| ap_ctrl   | ap_ctrl_hs | ap_done ap_idle ap_ready ap_start |
++-----------+------------+-----------------------------------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------------------+-----------+----------------------------------------------+
+| Argument             | Direction | Datatype                                     |
++----------------------+-----------+----------------------------------------------+
+| image                | in        | ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> const * |
+| result               | out       | ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>*        |
+| layer_conv1_weights  | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_conv1_biases   | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_conv2_weights  | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_conv2_biases   | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_conv3_weights  | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_conv3_biases   | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_dense1_weights | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_dense1_biases  | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_dense2_weights | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
+| layer_dense2_biases  | in        | ap_fixed<16, 2, AP_TRN, AP_WRAP, 0>*         |
++----------------------+-----------+----------------------------------------------+
+
+* SW-to-HW Mapping
++----------------------+-------------------------------+---------+----------+
+| Argument             | HW Interface                  | HW Type | HW Usage |
++----------------------+-------------------------------+---------+----------+
+| image                | image_r_address0              | port    | offset   |
+| image                | image_r_ce0                   | port    |          |
+| image                | image_r_d0                    | port    |          |
+| image                | image_r_q0                    | port    |          |
+| image                | image_r_we0                   | port    |          |
+| image                | image_r_address1              | port    | offset   |
+| image                | image_r_ce1                   | port    |          |
+| image                | image_r_d1                    | port    |          |
+| image                | image_r_q1                    | port    |          |
+| image                | image_r_we1                   | port    |          |
+| result               | result_address0               | port    | offset   |
+| result               | result_ce0                    | port    |          |
+| result               | result_d0                     | port    |          |
+| result               | result_q0                     | port    |          |
+| result               | result_we0                    | port    |          |
+| result               | result_address1               | port    | offset   |
+| result               | result_ce1                    | port    |          |
+| result               | result_d1                     | port    |          |
+| result               | result_q1                     | port    |          |
+| result               | result_we1                    | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_address0  | port    | offset   |
+| layer_conv1_weights  | layer_conv1_weights_ce0       | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_d0        | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_q0        | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_we0       | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_address1  | port    | offset   |
+| layer_conv1_weights  | layer_conv1_weights_ce1       | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_d1        | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_q1        | port    |          |
+| layer_conv1_weights  | layer_conv1_weights_we1       | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_address0   | port    | offset   |
+| layer_conv1_biases   | layer_conv1_biases_ce0        | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_d0         | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_q0         | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_we0        | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_address1   | port    | offset   |
+| layer_conv1_biases   | layer_conv1_biases_ce1        | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_d1         | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_q1         | port    |          |
+| layer_conv1_biases   | layer_conv1_biases_we1        | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_address0  | port    | offset   |
+| layer_conv2_weights  | layer_conv2_weights_ce0       | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_d0        | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_q0        | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_we0       | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_address1  | port    | offset   |
+| layer_conv2_weights  | layer_conv2_weights_ce1       | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_d1        | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_q1        | port    |          |
+| layer_conv2_weights  | layer_conv2_weights_we1       | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_address0   | port    | offset   |
+| layer_conv2_biases   | layer_conv2_biases_ce0        | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_d0         | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_q0         | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_we0        | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_address1   | port    | offset   |
+| layer_conv2_biases   | layer_conv2_biases_ce1        | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_d1         | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_q1         | port    |          |
+| layer_conv2_biases   | layer_conv2_biases_we1        | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_address0  | port    | offset   |
+| layer_conv3_weights  | layer_conv3_weights_ce0       | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_d0        | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_q0        | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_we0       | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_address1  | port    | offset   |
+| layer_conv3_weights  | layer_conv3_weights_ce1       | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_d1        | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_q1        | port    |          |
+| layer_conv3_weights  | layer_conv3_weights_we1       | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_address0   | port    | offset   |
+| layer_conv3_biases   | layer_conv3_biases_ce0        | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_d0         | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_q0         | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_we0        | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_address1   | port    | offset   |
+| layer_conv3_biases   | layer_conv3_biases_ce1        | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_d1         | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_q1         | port    |          |
+| layer_conv3_biases   | layer_conv3_biases_we1        | port    |          |
+| layer_dense1_weights | layer_dense1_weights_address0 | port    | offset   |
+| layer_dense1_weights | layer_dense1_weights_ce0      | port    |          |
+| layer_dense1_weights | layer_dense1_weights_d0       | port    |          |
+| layer_dense1_weights | layer_dense1_weights_q0       | port    |          |
+| layer_dense1_weights | layer_dense1_weights_we0      | port    |          |
+| layer_dense1_weights | layer_dense1_weights_address1 | port    | offset   |
+| layer_dense1_weights | layer_dense1_weights_ce1      | port    |          |
+| layer_dense1_weights | layer_dense1_weights_d1       | port    |          |
+| layer_dense1_weights | layer_dense1_weights_q1       | port    |          |
+| layer_dense1_weights | layer_dense1_weights_we1      | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_address0  | port    | offset   |
+| layer_dense1_biases  | layer_dense1_biases_ce0       | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_d0        | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_q0        | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_we0       | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_address1  | port    | offset   |
+| layer_dense1_biases  | layer_dense1_biases_ce1       | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_d1        | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_q1        | port    |          |
+| layer_dense1_biases  | layer_dense1_biases_we1       | port    |          |
+| layer_dense2_weights | layer_dense2_weights_address0 | port    | offset   |
+| layer_dense2_weights | layer_dense2_weights_ce0      | port    |          |
+| layer_dense2_weights | layer_dense2_weights_d0       | port    |          |
+| layer_dense2_weights | layer_dense2_weights_q0       | port    |          |
+| layer_dense2_weights | layer_dense2_weights_we0      | port    |          |
+| layer_dense2_weights | layer_dense2_weights_address1 | port    | offset   |
+| layer_dense2_weights | layer_dense2_weights_ce1      | port    |          |
+| layer_dense2_weights | layer_dense2_weights_d1       | port    |          |
+| layer_dense2_weights | layer_dense2_weights_q1       | port    |          |
+| layer_dense2_weights | layer_dense2_weights_we1      | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_address0  | port    | offset   |
+| layer_dense2_biases  | layer_dense2_biases_ce0       | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_d0        | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_q0        | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_we0       | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_address1  | port    | offset   |
+| layer_dense2_biases  | layer_dense2_biases_ce1       | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_d1        | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_q1        | port    |          |
+| layer_dense2_biases  | layer_dense2_biases_we1       | port    |          |
++----------------------+-------------------------------+---------+----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++----------------------------------------------------------------------+-----+--------+-----------------------------+-----------+------------------------+---------+
+| Name                                                                 | DSP | Pragma | Variable                    | Op        | Impl                   | Latency |
++----------------------------------------------------------------------+-----+--------+-----------------------------+-----------+------------------------+---------+
+| + predict                                                            | 29  |        |                             |           |                        |         |
+|  + predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s         | 29  |        |                             |           |                        |         |
+|   + array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s                   | 0   |        |                             |           |                        |         |
+|     icmp_ln36_fu_131_p2                                              |     |        | icmp_ln36                   | seteq     | auto                   | 0       |
+|     add_ln36_1_fu_149_p2                                             |     |        | add_ln36_1                  | add       | fabric                 | 0       |
+|     add_ln36_fu_155_p2                                               |     |        | add_ln36                    | add       | fabric                 | 0       |
+|     icmp_ln37_fu_161_p2                                              |     |        | icmp_ln37                   | seteq     | auto                   | 0       |
+|     select_ln36_fu_167_p3                                            |     |        | select_ln36                 | select    | auto_sel               | 0       |
+|     xor_ln36_fu_175_p2                                               |     |        | xor_ln36                    | xor       | auto                   | 0       |
+|     icmp_ln38_fu_181_p2                                              |     |        | icmp_ln38                   | seteq     | auto                   | 0       |
+|     and_ln36_fu_187_p2                                               |     |        | and_ln36                    | and       | auto                   | 0       |
+|     select_ln36_1_fu_193_p3                                          |     |        | select_ln36_1               | select    | auto_sel               | 0       |
+|     add_ln37_fu_201_p2                                               |     |        | add_ln37                    | add       | fabric                 | 0       |
+|     empty_fu_207_p2                                                  |     |        | empty                       | or        | auto                   | 0       |
+|     k_mid2_fu_213_p3                                                 |     |        | k_mid2                      | select    | auto_sel               | 0       |
+|     select_ln37_fu_221_p3                                            |     |        | select_ln37                 | select    | auto_sel               | 0       |
+|     add_ln40_fu_288_p2                                               |     |        | add_ln40                    | add       | fabric                 | 0       |
+|     add_ln38_fu_229_p2                                               |     |        | add_ln38                    | add       | fabric                 | 0       |
+|     add_ln37_1_fu_235_p2                                             |     |        | add_ln37_1                  | add       | fabric                 | 0       |
+|     select_ln37_1_fu_241_p3                                          |     |        | select_ln37_1               | select    | auto_sel               | 0       |
+|   + KPN                                                              | 29  |        |                             |           |                        |         |
+|    + convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s  | 4   |        |                             |           |                        |         |
+|      icmp_ln258_fu_473_p2                                            |     |        | icmp_ln258                  | seteq     | auto                   | 0       |
+|      add_ln258_2_fu_479_p2                                           |     |        | add_ln258_2                 | add       | fabric                 | 0       |
+|      add_ln258_fu_497_p2                                             |     |        | add_ln258                   | add       | fabric                 | 0       |
+|      icmp_ln259_fu_503_p2                                            |     |        | icmp_ln259                  | seteq     | auto                   | 0       |
+|      select_ln258_fu_509_p3                                          |     |        | select_ln258                | select    | auto_sel               | 0       |
+|      xor_ln258_fu_517_p2                                             |     |        | xor_ln258                   | xor       | auto                   | 0       |
+|      icmp_ln260_fu_523_p2                                            |     |        | icmp_ln260                  | seteq     | auto                   | 0       |
+|      and_ln258_fu_529_p2                                             |     |        | and_ln258                   | and       | auto                   | 0       |
+|      select_ln258_2_fu_535_p3                                        |     |        | select_ln258_2              | select    | auto_sel               | 0       |
+|      add_ln259_fu_543_p2                                             |     |        | add_ln259                   | add       | fabric                 | 0       |
+|      empty_fu_549_p2                                                 |     |        | empty                       | or        | auto                   | 0       |
+|      l_mid2_fu_555_p3                                                |     |        | l_mid2                      | select    | auto_sel               | 0       |
+|      select_ln259_fu_563_p3                                          |     |        | select_ln259                | select    | auto_sel               | 0       |
+|      add_ln262_fu_587_p2                                             |     |        | add_ln262                   | add       | fabric                 | 0       |
+|      add_ln260_fu_597_p2                                             |     |        | add_ln260                   | add       | fabric                 | 0       |
+|      add_ln259_2_fu_603_p2                                           |     |        | add_ln259_2                 | add       | fabric                 | 0       |
+|      select_ln259_2_fu_609_p3                                        |     |        | select_ln259_2              | select    | auto_sel               | 0       |
+|      icmp_ln269_fu_680_p2                                            |     |        | icmp_ln269                  | seteq     | auto                   | 0       |
+|      add_ln269_fu_686_p2                                             |     |        | add_ln269                   | add       | fabric                 | 0       |
+|      grp_fu_698_p0                                                   |     |        | empty_56                    | add       | fabric                 | 0       |
+|      urem_5ns_3ns_2_9_seq_1_U5                                       |     |        | rem                         | urem      | auto_seq               | 8       |
+|      icmp_ln270_fu_720_p2                                            |     |        | icmp_ln270                  | seteq     | auto                   | 0       |
+|      add_ln270_2_fu_726_p2                                           |     |        | add_ln270_2                 | add       | fabric                 | 0       |
+|      add_ln270_fu_732_p2                                             |     |        | add_ln270                   | add       | fabric                 | 0       |
+|      icmp_ln271_fu_738_p2                                            |     |        | icmp_ln271                  | seteq     | auto                   | 0       |
+|      select_ln270_fu_744_p3                                          |     |        | select_ln270                | select    | auto_sel               | 0       |
+|      select_ln270_2_fu_752_p3                                        |     |        | select_ln270_2              | select    | auto_sel               | 0       |
+|      add_ln273_fu_764_p2                                             |     |        | add_ln273                   | add       | fabric                 | 0       |
+|      add_ln271_fu_801_p2                                             |     |        | add_ln271                   | add       | fabric                 | 0       |
+|      icmp_ln278_fu_811_p2                                            |     |        | icmp_ln278                  | seteq     | auto                   | 0       |
+|      add_ln278_2_fu_817_p2                                           |     |        | add_ln278_2                 | add       | fabric                 | 0       |
+|      add_ln278_fu_1075_p2                                            |     |        | add_ln278                   | add       | fabric                 | 0       |
+|      icmp_ln282_fu_823_p2                                            |     |        | icmp_ln282                  | seteq     | auto                   | 0       |
+|      select_ln278_fu_972_p3                                          |     |        | select_ln278                | select    | auto_sel               | 0       |
+|      or_ln278_fu_979_p2                                              |     |        | or_ln278                    | or        | auto                   | 0       |
+|      exit_cond_1665_fu_984_p2                                        |     |        | exit_cond_1665              | setlt     | auto                   | 0       |
+|      or_ln278_1_fu_990_p2                                            |     |        | or_ln278_1                  | or        | auto                   | 0       |
+|      xor_ln278_fu_829_p2                                             |     |        | xor_ln278                   | xor       | auto                   | 0       |
+|      icmp_ln288_fu_835_p2                                            |     |        | icmp_ln288                  | seteq     | auto                   | 0       |
+|      and_ln278_fu_841_p2                                             |     |        | and_ln278                   | and       | auto                   | 0       |
+|      icmp_ln286_fu_847_p2                                            |     |        | icmp_ln286                  | seteq     | auto                   | 0       |
+|      and_ln278_2_fu_853_p2                                           |     |        | and_ln278_2                 | and       | auto                   | 0       |
+|      select_ln278_2_fu_1081_p3                                       |     |        | select_ln278_2              | select    | auto_sel               | 0       |
+|      add_ln282_fu_995_p2                                             |     |        | add_ln282                   | add       | fabric                 | 0       |
+|      or_ln282_fu_859_p2                                              |     |        | or_ln282                    | or        | auto                   | 0       |
+|      select_ln282_fu_937_p3                                          |     |        | select_ln282                | select    | auto_sel               | 0       |
+|      or_ln282_3_fu_1001_p2                                           |     |        | or_ln282_3                  | or        | auto                   | 0       |
+|      select_ln282_4_fu_1351_p3                                       |     |        | select_ln282_4              | select    | auto_sel               | 0       |
+|      or_ln282_4_fu_1006_p2                                           |     |        | or_ln282_4                  | or        | auto                   | 0       |
+|      xor_ln282_fu_865_p2                                             |     |        | xor_ln282                   | xor       | auto                   | 0       |
+|      or_ln282_5_fu_871_p2                                            |     |        | or_ln282_5                  | or        | auto                   | 0       |
+|      and_ln282_fu_877_p2                                             |     |        | and_ln282                   | and       | auto                   | 0       |
+|      select_ln282_5_fu_1011_p3                                       |     |        | select_ln282_5              | select    | auto_sel               | 0       |
+|      add_ln286_fu_944_p2                                             |     |        | add_ln286                   | add       | fabric                 | 0       |
+|      empty_57_fu_883_p2                                              |     |        | empty_57                    | or        | auto                   | 0       |
+|      empty_58_fu_889_p2                                              |     |        | empty_58                    | or        | auto                   | 0       |
+|      jj_mid237_fu_1088_p3                                            |     |        | jj_mid237                   | select    | auto_sel               | 0       |
+|      l_4_mid242_fu_1018_p3                                           |     |        | l_4_mid242                  | select    | auto_sel               | 0       |
+|      cmp66_new_phi_0_mid244_fu_1025_p2                               |     |        | cmp66_new_phi_0_mid244      | or        | auto                   | 0       |
+|      convolution_value_10_mid245_fu_1358_p3                          |     |        | convolution_value_10_mid245 | select    | auto_sel               | 0       |
+|      exit_cond_16_mid249_fu_1030_p2                                  |     |        | exit_cond_16_mid249         | or        | auto                   | 0       |
+|      select_ln286_fu_950_p3                                          |     |        | select_ln286                | select    | auto_sel               | 0       |
+|      add_ln288_fu_1095_p2                                            |     |        | add_ln288                   | add       | fabric                 | 0       |
+|      l_4_mid2_fu_1035_p3                                             |     |        | l_4_mid2                    | select    | auto_sel               | 0       |
+|      not_exit_cond_16_mid249_fu_1043_p2                              |     |        | not_exit_cond_16_mid249     | xor       | auto                   | 0       |
+|      cmp66_new_phi_0_mid2_fu_1049_p2                                 |     |        | cmp66_new_phi_0_mid2        | or        | auto                   | 0       |
+|      convolution_value_10_mid2_fu_1365_p3                            |     |        | convolution_value_10_mid2   | select    | auto_sel               | 0       |
+|      select_ln288_fu_1101_p3                                         |     |        | select_ln288                | select    | auto_sel               | 0       |
+|      sub_ln298_fu_1118_p2                                            |     |        | sub_ln298                   | sub       | fabric                 | 0       |
+|      grp_fu_966_p0                                                   |     |        | empty_59                    | add       | fabric                 | 0       |
+|      urem_5ns_3ns_2_9_1_U6                                           |     |        | rem70                       | urem      | auto                   | 8       |
+|      empty_60_fu_1221_p2                                             |     |        | empty_60                    | add       | fabric                 | 0       |
+|      sub_ln295_fu_1248_p2                                            |     |        | sub_ln295                   | sub       | fabric                 | 0       |
+|      add_ln298_7_fu_1130_p2                                          |     |        | add_ln298_7                 | add       | fabric                 | 0       |
+|      add_ln295_fu_1278_p2                                            |     |        | add_ln295                   | add       | fabric                 | 0       |
+|      add_ln298_10_fu_1171_p2                                         |     |        | add_ln298_10                | add       | fabric                 | 0       |
+|      add_ln295_2_fu_1313_p2                                          |     |        | add_ln295_2                 | add       | fabric                 | 0       |
+|      mul_32s_16s_48_1_1_U3                                           | 2   |        | mul_ln298                   | mul       | auto                   | 0       |
+|      add_ln298_fu_1388_p2                                            |     |        | add_ln298                   | add       | fabric                 | 0       |
+|      convolution_value_5_fu_1407_p3                                  |     |        | convolution_value_5         | select    | auto_sel               | 0       |
+|      add_i_i_new_phi_merge_0_fu_1414_p3                              |     |        | add_i_i_new_phi_merge_0     | select    | auto_sel               | 0       |
+|      icmp_ln291_fu_1324_p2                                           |     |        | icmp_ln291                  | seteq     | auto                   | 0       |
+|      l_5_fu_1063_p2                                                  |     |        | l_5                         | add       | fabric                 | 0       |
+|      mul_32s_16s_48_1_1_U4                                           | 2   |        | mul_ln298_2                 | mul       | auto                   | 0       |
+|      add_ln298_2_fu_1433_p2                                          |     |        | add_ln298_2                 | add       | fabric                 | 0       |
+|      convolution_value_7_fu_1452_p3                                  |     |        | convolution_value_7         | select    | auto_sel               | 0       |
+|      add_i_i_new_phi_merge_1_fu_1459_p3                              |     |        | add_i_i_new_phi_merge_1     | select    | auto_sel               | 0       |
+|      icmp_ln291_1_fu_1069_p2                                         |     |        | icmp_ln291_1                | setlt     | auto                   | 0       |
+|      icmp_ln288_2_fu_1201_p2                                         |     |        | icmp_ln288_2                | seteq     | auto                   | 0       |
+|      icmp_ln286_2_fu_1207_p2                                         |     |        | icmp_ln286_2                | seteq     | auto                   | 0       |
+|      convolution_value_11_fu_1498_p2                                 |     |        | convolution_value_11        | add       | fabric                 | 0       |
+|      icmp_ln9_fu_1507_p2                                             |     |        | icmp_ln9                    | setgt     | auto                   | 0       |
+|      select_ln9_fu_1513_p3                                           |     |        | select_ln9                  | select    | auto_sel               | 0       |
+|      add_ln288_2_fu_895_p2                                           |     |        | add_ln288_2                 | add       | fabric                 | 0       |
+|      select_ln288_2_fu_901_p3                                        |     |        | select_ln288_2              | select    | auto_sel               | 0       |
+|      add_ln286_2_fu_909_p2                                           |     |        | add_ln286_2                 | add       | fabric                 | 0       |
+|      select_ln286_2_fu_915_p3                                        |     |        | select_ln286_2              | select    | auto_sel               | 0       |
+|      add_ln282_2_fu_923_p2                                           |     |        | add_ln282_2                 | add       | fabric                 | 0       |
+|      select_ln282_6_fu_929_p3                                        |     |        | select_ln282_6              | select    | auto_sel               | 0       |
+|    + max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s               | 0   |        |                             |           |                        |         |
+|      icmp_ln76_fu_148_p2                                             |     |        | icmp_ln76                   | seteq     | auto                   | 0       |
+|      add_ln76_fu_163_p2                                              |     |        | add_ln76                    | add       | fabric                 | 0       |
+|      j_4_fu_169_p2                                                   |     |        | j_4                         | add       | fabric                 | 0       |
+|      icmp_ln78_fu_175_p2                                             |     |        | icmp_ln78                   | seteq     | auto                   | 0       |
+|      select_ln76_fu_181_p3                                           |     |        | select_ln76                 | select    | auto_sel               | 0       |
+|      xor_ln76_fu_189_p2                                              |     |        | xor_ln76                    | xor       | auto                   | 0       |
+|      icmp_ln80_fu_195_p2                                             |     |        | icmp_ln80                   | seteq     | auto                   | 0       |
+|      and_ln76_fu_201_p2                                              |     |        | and_ln76                    | and       | auto                   | 0       |
+|      select_ln76_2_fu_207_p3                                         |     |        | select_ln76_2               | select    | auto_sel               | 0       |
+|      i_4_fu_215_p2                                                   |     |        | i_4                         | add       | fabric                 | 0       |
+|      empty_fu_221_p2                                                 |     |        | empty                       | or        | auto                   | 0       |
+|      k_mid2_fu_227_p3                                                |     |        | k_mid2                      | select    | auto_sel               | 0       |
+|      select_ln78_fu_235_p3                                           |     |        | select_ln78                 | select    | auto_sel               | 0       |
+|      rem2_fu_334_p2                                                  |     |        | rem2                        | or        | auto                   | 0       |
+|      empty_42_fu_269_p2                                              |     |        | empty_42                    | and       | auto                   | 0       |
+|      add_ln89_fu_279_p2                                              |     |        | add_ln89                    | add       | fabric                 | 0       |
+|      icmp_ln90_fu_338_p2                                             |     |        | icmp_ln90                   | setlt     | auto                   | 0       |
+|      select_ln90_fu_344_p3                                           |     |        | select_ln90                 | select    | auto_sel               | 0       |
+|      max_2_fu_352_p3                                                 |     |        | max_2                       | select    | auto_sel               | 0       |
+|      add_ln80_fu_285_p2                                              |     |        | add_ln80                    | add       | fabric                 | 0       |
+|      add_ln78_2_fu_291_p2                                            |     |        | add_ln78_2                  | add       | fabric                 | 0       |
+|      select_ln78_2_fu_297_p3                                         |     |        | select_ln78_2               | select    | auto_sel               | 0       |
+|    + convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s | 4   |        |                             |           |                        |         |
+|      icmp_ln258_fu_466_p2                                            |     |        | icmp_ln258                  | seteq     | auto                   | 0       |
+|      add_ln258_3_fu_472_p2                                           |     |        | add_ln258_3                 | add       | fabric                 | 0       |
+|      add_ln258_fu_490_p2                                             |     |        | add_ln258                   | add       | fabric                 | 0       |
+|      icmp_ln259_fu_496_p2                                            |     |        | icmp_ln259                  | seteq     | auto                   | 0       |
+|      select_ln258_fu_502_p3                                          |     |        | select_ln258                | select    | auto_sel               | 0       |
+|      xor_ln258_fu_510_p2                                             |     |        | xor_ln258                   | xor       | auto                   | 0       |
+|      icmp_ln260_fu_516_p2                                            |     |        | icmp_ln260                  | seteq     | auto                   | 0       |
+|      and_ln258_fu_522_p2                                             |     |        | and_ln258                   | and       | auto                   | 0       |
+|      select_ln258_3_fu_528_p3                                        |     |        | select_ln258_3              | select    | auto_sel               | 0       |
+|      add_ln259_fu_536_p2                                             |     |        | add_ln259                   | add       | fabric                 | 0       |
+|      empty_fu_542_p2                                                 |     |        | empty                       | or        | auto                   | 0       |
+|      l_mid2_fu_548_p3                                                |     |        | l_mid2                      | select    | auto_sel               | 0       |
+|      select_ln259_fu_556_p3                                          |     |        | select_ln259                | select    | auto_sel               | 0       |
+|      add_ln262_3_fu_645_p2                                           |     |        | add_ln262_3                 | add       | fabric                 | 0       |
+|      add_ln260_fu_564_p2                                             |     |        | add_ln260                   | add       | fabric                 | 0       |
+|      add_ln259_3_fu_570_p2                                           |     |        | add_ln259_3                 | add       | fabric                 | 0       |
+|      select_ln259_3_fu_576_p3                                        |     |        | select_ln259_3              | select    | auto_sel               | 0       |
+|      icmp_ln269_fu_664_p2                                            |     |        | icmp_ln269                  | seteq     | auto                   | 0       |
+|      add_ln269_fu_670_p2                                             |     |        | add_ln269                   | add       | fabric                 | 0       |
+|      grp_fu_682_p0                                                   |     |        | empty_61                    | add       | fabric                 | 0       |
+|      urem_4ns_3ns_4_8_seq_1_U20                                      |     |        | rem                         | urem      | auto_seq               | 7       |
+|      sub_ln273_fu_704_p2                                             |     |        | sub_ln273                   | sub       | fabric                 | 0       |
+|      icmp_ln270_fu_710_p2                                            |     |        | icmp_ln270                  | seteq     | auto                   | 0       |
+|      add_ln270_3_fu_716_p2                                           |     |        | add_ln270_3                 | add       | fabric                 | 0       |
+|      add_ln270_fu_722_p2                                             |     |        | add_ln270                   | add       | fabric                 | 0       |
+|      icmp_ln271_fu_728_p2                                            |     |        | icmp_ln271                  | seteq     | auto                   | 0       |
+|      select_ln270_fu_734_p3                                          |     |        | select_ln270                | select    | auto_sel               | 0       |
+|      select_ln270_3_fu_742_p3                                        |     |        | select_ln270_3              | select    | auto_sel               | 0       |
+|      add_ln273_fu_759_p2                                             |     |        | add_ln273                   | add       | fabric                 | 0       |
+|      add_ln273_3_fu_775_p2                                           |     |        | add_ln273_3                 | add       | fabric                 | 0       |
+|      add_ln271_fu_750_p2                                             |     |        | add_ln271                   | add       | fabric                 | 0       |
+|      icmp_ln278_fu_786_p2                                            |     |        | icmp_ln278                  | seteq     | auto                   | 0       |
+|      add_ln278_3_fu_792_p2                                           |     |        | add_ln278_3                 | add       | fabric                 | 0       |
+|      add_ln278_fu_947_p2                                             |     |        | add_ln278                   | add       | fabric                 | 0       |
+|      icmp_ln282_fu_798_p2                                            |     |        | icmp_ln282                  | seteq     | auto                   | 0       |
+|      select_ln278_fu_953_p3                                          |     |        | select_ln278                | select    | auto_sel               | 0       |
+|      xor_ln291_fu_988_p2                                             |     |        | xor_ln291                   | xor       | auto                   | 0       |
+|      or_ln278_fu_994_p2                                              |     |        | or_ln278                    | or        | auto                   | 0       |
+|      xor_ln278_fu_804_p2                                             |     |        | xor_ln278                   | xor       | auto                   | 0       |
+|      icmp_ln288_fu_810_p2                                            |     |        | icmp_ln288                  | seteq     | auto                   | 0       |
+|      icmp_ln286_fu_816_p2                                            |     |        | icmp_ln286                  | seteq     | auto                   | 0       |
+|      and_ln278_3_fu_822_p2                                           |     |        | and_ln278_3                 | and       | auto                   | 0       |
+|      select_ln278_3_fu_960_p3                                        |     |        | select_ln278_3              | select    | auto_sel               | 0       |
+|      add_ln282_fu_967_p2                                             |     |        | add_ln282                   | add       | fabric                 | 0       |
+|      or_ln282_fu_828_p2                                              |     |        | or_ln282                    | or        | auto                   | 0       |
+|      select_ln282_fu_912_p3                                          |     |        | select_ln282                | select    | auto_sel               | 0       |
+|      or_ln282_6_fu_999_p2                                            |     |        | or_ln282_6                  | or        | auto                   | 0       |
+|      xor_ln282_fu_834_p2                                             |     |        | xor_ln282                   | xor       | auto                   | 0       |
+|      or_ln282_7_fu_840_p2                                            |     |        | or_ln282_7                  | or        | auto                   | 0       |
+|      and_ln278_fu_846_p2                                             |     |        | and_ln278                   | and       | auto                   | 0       |
+|      and_ln282_fu_852_p2                                             |     |        | and_ln282                   | and       | auto                   | 0       |
+|      select_ln282_7_fu_973_p3                                        |     |        | select_ln282_7              | select    | auto_sel               | 0       |
+|      add_ln286_fu_919_p2                                             |     |        | add_ln286                   | add       | fabric                 | 0       |
+|      empty_62_fu_858_p2                                              |     |        | empty_62                    | or        | auto                   | 0       |
+|      empty_63_fu_864_p2                                              |     |        | empty_63                    | or        | auto                   | 0       |
+|      jj_mid237_fu_1004_p3                                            |     |        | jj_mid237                   | select    | auto_sel               | 0       |
+|      l_7_mid242_fu_1011_p3                                           |     |        | l_7_mid242                  | select    | auto_sel               | 0       |
+|      icmp_ln291_mid248_fu_1018_p2                                    |     |        | icmp_ln291_mid248           | or        | auto                   | 0       |
+|      select_ln286_fu_925_p3                                          |     |        | select_ln286                | select    | auto_sel               | 0       |
+|      add_ln288_fu_1023_p2                                            |     |        | add_ln288                   | add       | fabric                 | 0       |
+|      l_7_mid2_fu_1029_p3                                             |     |        | l_7_mid2                    | select    | auto_sel               | 0       |
+|      select_ln288_fu_1037_p3                                         |     |        | select_ln288                | select    | auto_sel               | 0       |
+|      grp_fu_941_p0                                                   |     |        | empty_64                    | add       | fabric                 | 0       |
+|      urem_4ns_3ns_4_8_1_U21                                          |     |        | rem70                       | urem      | auto                   | 7       |
+|      empty_65_fu_1067_p2                                             |     |        | empty_65                    | add       | fabric                 | 0       |
+|      add_ln298_13_fu_1076_p2                                         |     |        | add_ln298_13                | add       | fabric                 | 0       |
+|      add_ln295_3_fu_1253_p2                                          |     |        | add_ln295_3                 | add       | fabric                 | 0       |
+|      mul_32s_16s_46_1_1_U18                                          | 2   |        | mul_ln298                   | mul       | auto                   | 0       |
+|      select_ln282_8_fu_1325_p3                                       |     |        | select_ln282_8              | select    | auto_sel               | 0       |
+|      empty_66_fu_1332_p3                                             |     |        | empty_66                    | select    | auto_sel               | 0       |
+|      empty_67_fu_1339_p3                                             |     |        | empty_67                    | select    | auto_sel               | 0       |
+|      add_ln298_fu_1354_p2                                            |     |        | add_ln298                   | add       | fabric                 | 0       |
+|      mul_32s_16s_46_1_1_U19                                          | 2   |        | mul_ln298_3                 | mul       | auto                   | 0       |
+|      add_ln298_3_fu_1377_p2                                          |     |        | add_ln298_3                 | add       | fabric                 | 0       |
+|      add_ln291_fu_1162_p2                                            |     |        | add_ln291                   | add       | fabric                 | 0       |
+|      icmp_ln288_3_fu_1176_p2                                         |     |        | icmp_ln288_3                | seteq     | auto                   | 0       |
+|      icmp_ln286_3_fu_1182_p2                                         |     |        | icmp_ln286_3                | seteq     | auto                   | 0       |
+|      convolution_value_13_fu_1404_p2                                 |     |        | convolution_value_13        | add       | fabric                 | 0       |
+|      icmp_ln9_fu_1413_p2                                             |     |        | icmp_ln9                    | setgt     | auto                   | 0       |
+|      select_ln9_fu_1419_p3                                           |     |        | select_ln9                  | select    | auto_sel               | 0       |
+|      add_ln288_3_fu_870_p2                                           |     |        | add_ln288_3                 | add       | fabric                 | 0       |
+|      select_ln288_3_fu_876_p3                                        |     |        | select_ln288_3              | select    | auto_sel               | 0       |
+|      add_ln286_3_fu_884_p2                                           |     |        | add_ln286_3                 | add       | fabric                 | 0       |
+|      select_ln286_3_fu_890_p3                                        |     |        | select_ln286_3              | select    | auto_sel               | 0       |
+|      add_ln282_3_fu_898_p2                                           |     |        | add_ln282_3                 | add       | fabric                 | 0       |
+|      select_ln282_9_fu_904_p3                                        |     |        | select_ln282_9              | select    | auto_sel               | 0       |
+|    + max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s               | 0   |        |                             |           |                        |         |
+|      icmp_ln76_fu_150_p2                                             |     |        | icmp_ln76                   | seteq     | auto                   | 0       |
+|      add_ln76_fu_165_p2                                              |     |        | add_ln76                    | add       | fabric                 | 0       |
+|      j_5_fu_171_p2                                                   |     |        | j_5                         | add       | fabric                 | 0       |
+|      icmp_ln78_fu_177_p2                                             |     |        | icmp_ln78                   | seteq     | auto                   | 0       |
+|      select_ln76_fu_183_p3                                           |     |        | select_ln76                 | select    | auto_sel               | 0       |
+|      xor_ln76_fu_191_p2                                              |     |        | xor_ln76                    | xor       | auto                   | 0       |
+|      icmp_ln80_fu_197_p2                                             |     |        | icmp_ln80                   | seteq     | auto                   | 0       |
+|      and_ln76_fu_203_p2                                              |     |        | and_ln76                    | and       | auto                   | 0       |
+|      select_ln76_3_fu_209_p3                                         |     |        | select_ln76_3               | select    | auto_sel               | 0       |
+|      i_5_fu_217_p2                                                   |     |        | i_5                         | add       | fabric                 | 0       |
+|      empty_fu_223_p2                                                 |     |        | empty                       | or        | auto                   | 0       |
+|      k_mid2_fu_229_p3                                                |     |        | k_mid2                      | select    | auto_sel               | 0       |
+|      select_ln78_fu_237_p3                                           |     |        | select_ln78                 | select    | auto_sel               | 0       |
+|      rem2_fu_336_p2                                                  |     |        | rem2                        | or        | auto                   | 0       |
+|      empty_43_fu_271_p2                                              |     |        | empty_43                    | and       | auto                   | 0       |
+|      add_ln89_fu_281_p2                                              |     |        | add_ln89                    | add       | fabric                 | 0       |
+|      icmp_ln90_fu_340_p2                                             |     |        | icmp_ln90                   | setlt     | auto                   | 0       |
+|      select_ln90_fu_346_p3                                           |     |        | select_ln90                 | select    | auto_sel               | 0       |
+|      max_3_fu_354_p3                                                 |     |        | max_3                       | select    | auto_sel               | 0       |
+|      add_ln80_fu_287_p2                                              |     |        | add_ln80                    | add       | fabric                 | 0       |
+|      add_ln78_3_fu_293_p2                                            |     |        | add_ln78_3                  | add       | fabric                 | 0       |
+|      select_ln78_3_fu_299_p3                                         |     |        | select_ln78_3               | select    | auto_sel               | 0       |
+|    + convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s   | 4   |        |                             |           |                        |         |
+|      icmp_ln258_fu_468_p2                                            |     |        | icmp_ln258                  | seteq     | auto                   | 0       |
+|      add_ln258_1_fu_474_p2                                           |     |        | add_ln258_1                 | add       | fabric                 | 0       |
+|      add_ln258_fu_492_p2                                             |     |        | add_ln258                   | add       | fabric                 | 0       |
+|      icmp_ln259_fu_498_p2                                            |     |        | icmp_ln259                  | seteq     | auto                   | 0       |
+|      select_ln258_fu_504_p3                                          |     |        | select_ln258                | select    | auto_sel               | 0       |
+|      xor_ln258_fu_512_p2                                             |     |        | xor_ln258                   | xor       | auto                   | 0       |
+|      icmp_ln260_fu_518_p2                                            |     |        | icmp_ln260                  | seteq     | auto                   | 0       |
+|      and_ln258_fu_524_p2                                             |     |        | and_ln258                   | and       | auto                   | 0       |
+|      select_ln258_1_fu_530_p3                                        |     |        | select_ln258_1              | select    | auto_sel               | 0       |
+|      add_ln259_fu_538_p2                                             |     |        | add_ln259                   | add       | fabric                 | 0       |
+|      empty_fu_544_p2                                                 |     |        | empty                       | or        | auto                   | 0       |
+|      l_mid2_fu_550_p3                                                |     |        | l_mid2                      | select    | auto_sel               | 0       |
+|      select_ln259_fu_558_p3                                          |     |        | select_ln259                | select    | auto_sel               | 0       |
+|      add_ln262_1_fu_655_p2                                           |     |        | add_ln262_1                 | add       | fabric                 | 0       |
+|      add_ln260_fu_566_p2                                             |     |        | add_ln260                   | add       | fabric                 | 0       |
+|      add_ln259_1_fu_572_p2                                           |     |        | add_ln259_1                 | add       | fabric                 | 0       |
+|      select_ln259_1_fu_578_p3                                        |     |        | select_ln259_1              | select    | auto_sel               | 0       |
+|      icmp_ln269_fu_674_p2                                            |     |        | icmp_ln269                  | seteq     | auto                   | 0       |
+|      add_ln269_fu_680_p2                                             |     |        | add_ln269                   | add       | fabric                 | 0       |
+|      empty_47_fu_694_p2                                              |     |        | empty_47                    | add       | fabric                 | 0       |
+|      empty_48_fu_700_p2                                              |     |        | empty_48                    | setlt     | auto                   | 0       |
+|      empty_49_fu_706_p2                                              |     |        | empty_49                    | add       | fabric                 | 0       |
+|      rem_fu_712_p3                                                   |     |        | rem                         | select    | auto_sel               | 0       |
+|      sub_ln270_fu_744_p2                                             |     |        | sub_ln270                   | sub       | fabric                 | 0       |
+|      icmp_ln270_fu_750_p2                                            |     |        | icmp_ln270                  | seteq     | auto                   | 0       |
+|      add_ln270_1_fu_756_p2                                           |     |        | add_ln270_1                 | add       | fabric                 | 0       |
+|      add_ln270_fu_762_p2                                             |     |        | add_ln270                   | add       | fabric                 | 0       |
+|      icmp_ln271_fu_768_p2                                            |     |        | icmp_ln271                  | seteq     | auto                   | 0       |
+|      select_ln270_fu_774_p3                                          |     |        | select_ln270                | select    | auto_sel               | 0       |
+|      select_ln270_1_fu_782_p3                                        |     |        | select_ln270_1              | select    | auto_sel               | 0       |
+|      add_ln273_fu_799_p2                                             |     |        | add_ln273                   | add       | fabric                 | 0       |
+|      add_ln273_1_fu_815_p2                                           |     |        | add_ln273_1                 | add       | fabric                 | 0       |
+|      add_ln271_fu_790_p2                                             |     |        | add_ln271                   | add       | fabric                 | 0       |
+|      icmp_ln278_fu_826_p2                                            |     |        | icmp_ln278                  | seteq     | auto                   | 0       |
+|      add_ln278_1_fu_832_p2                                           |     |        | add_ln278_1                 | add       | fabric                 | 0       |
+|      add_ln278_fu_987_p2                                             |     |        | add_ln278                   | add       | fabric                 | 0       |
+|      icmp_ln282_fu_838_p2                                            |     |        | icmp_ln282                  | seteq     | auto                   | 0       |
+|      select_ln278_fu_993_p3                                          |     |        | select_ln278                | select    | auto_sel               | 0       |
+|      xor_ln291_fu_1028_p2                                            |     |        | xor_ln291                   | xor       | auto                   | 0       |
+|      or_ln278_fu_1034_p2                                             |     |        | or_ln278                    | or        | auto                   | 0       |
+|      xor_ln278_fu_844_p2                                             |     |        | xor_ln278                   | xor       | auto                   | 0       |
+|      icmp_ln288_fu_850_p2                                            |     |        | icmp_ln288                  | seteq     | auto                   | 0       |
+|      icmp_ln286_fu_856_p2                                            |     |        | icmp_ln286                  | seteq     | auto                   | 0       |
+|      and_ln278_1_fu_862_p2                                           |     |        | and_ln278_1                 | and       | auto                   | 0       |
+|      select_ln278_1_fu_1000_p3                                       |     |        | select_ln278_1              | select    | auto_sel               | 0       |
+|      add_ln282_fu_1007_p2                                            |     |        | add_ln282                   | add       | fabric                 | 0       |
+|      or_ln282_fu_868_p2                                              |     |        | or_ln282                    | or        | auto                   | 0       |
+|      select_ln282_fu_952_p3                                          |     |        | select_ln282                | select    | auto_sel               | 0       |
+|      or_ln282_1_fu_1039_p2                                           |     |        | or_ln282_1                  | or        | auto                   | 0       |
+|      xor_ln282_fu_874_p2                                             |     |        | xor_ln282                   | xor       | auto                   | 0       |
+|      or_ln282_2_fu_880_p2                                            |     |        | or_ln282_2                  | or        | auto                   | 0       |
+|      and_ln278_fu_886_p2                                             |     |        | and_ln278                   | and       | auto                   | 0       |
+|      and_ln282_fu_892_p2                                             |     |        | and_ln282                   | and       | auto                   | 0       |
+|      select_ln282_1_fu_1013_p3                                       |     |        | select_ln282_1              | select    | auto_sel               | 0       |
+|      add_ln286_fu_959_p2                                             |     |        | add_ln286                   | add       | fabric                 | 0       |
+|      empty_50_fu_898_p2                                              |     |        | empty_50                    | or        | auto                   | 0       |
+|      empty_51_fu_904_p2                                              |     |        | empty_51                    | or        | auto                   | 0       |
+|      jj_mid237_fu_1044_p3                                            |     |        | jj_mid237                   | select    | auto_sel               | 0       |
+|      l_2_mid242_fu_1051_p3                                           |     |        | l_2_mid242                  | select    | auto_sel               | 0       |
+|      icmp_ln291_mid248_fu_1058_p2                                    |     |        | icmp_ln291_mid248           | or        | auto                   | 0       |
+|      select_ln286_fu_965_p3                                          |     |        | select_ln286                | select    | auto_sel               | 0       |
+|      add_ln288_fu_1063_p2                                            |     |        | add_ln288                   | add       | fabric                 | 0       |
+|      l_2_mid2_fu_1069_p3                                             |     |        | l_2_mid2                    | select    | auto_sel               | 0       |
+|      select_ln288_fu_1077_p3                                         |     |        | select_ln288                | select    | auto_sel               | 0       |
+|      grp_fu_981_p0                                                   |     |        | empty_52                    | add       | fabric                 | 0       |
+|      urem_3ns_3ns_3_7_1_U35                                          |     |        | rem70                       | urem      | auto                   | 6       |
+|      empty_53_fu_1133_p2                                             |     |        | empty_53                    | add       | fabric                 | 0       |
+|      add_ln298_2_fu_1152_p2                                          |     |        | add_ln298_2                 | add       | fabric                 | 0       |
+|      add_ln295_1_fu_1303_p2                                          |     |        | add_ln295_1                 | add       | fabric                 | 0       |
+|      mul_32s_16s_46_1_1_U33                                          | 2   |        | mul_ln298                   | mul       | auto                   | 0       |
+|      select_ln282_2_fu_1374_p3                                       |     |        | select_ln282_2              | select    | auto_sel               | 0       |
+|      empty_54_fu_1381_p3                                             |     |        | empty_54                    | select    | auto_sel               | 0       |
+|      empty_55_fu_1388_p3                                             |     |        | empty_55                    | select    | auto_sel               | 0       |
+|      add_ln298_fu_1403_p2                                            |     |        | add_ln298                   | add       | fabric                 | 0       |
+|      mul_32s_16s_46_1_1_U34                                          | 2   |        | mul_ln298_1                 | mul       | auto                   | 0       |
+|      add_ln298_1_fu_1426_p2                                          |     |        | add_ln298_1                 | add       | fabric                 | 0       |
+|      add_ln291_fu_1238_p2                                            |     |        | add_ln291                   | add       | fabric                 | 0       |
+|      icmp_ln288_1_fu_1252_p2                                         |     |        | icmp_ln288_1                | seteq     | auto                   | 0       |
+|      icmp_ln286_1_fu_1258_p2                                         |     |        | icmp_ln286_1                | seteq     | auto                   | 0       |
+|      convolution_value_3_fu_1453_p2                                  |     |        | convolution_value_3         | add       | fabric                 | 0       |
+|      icmp_ln9_fu_1462_p2                                             |     |        | icmp_ln9                    | setgt     | auto                   | 0       |
+|      select_ln9_fu_1468_p3                                           |     |        | select_ln9                  | select    | auto_sel               | 0       |
+|      add_ln288_1_fu_910_p2                                           |     |        | add_ln288_1                 | add       | fabric                 | 0       |
+|      select_ln288_1_fu_916_p3                                        |     |        | select_ln288_1              | select    | auto_sel               | 0       |
+|      add_ln286_1_fu_924_p2                                           |     |        | add_ln286_1                 | add       | fabric                 | 0       |
+|      select_ln286_1_fu_930_p3                                        |     |        | select_ln286_1              | select    | auto_sel               | 0       |
+|      add_ln282_1_fu_938_p2                                           |     |        | add_ln282_1                 | add       | fabric                 | 0       |
+|      select_ln282_3_fu_944_p3                                        |     |        | select_ln282_3              | select    | auto_sel               | 0       |
+|    + max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s                 | 0   |        |                             |           |                        |         |
+|      icmp_ln76_fu_148_p2                                             |     |        | icmp_ln76                   | seteq     | auto                   | 0       |
+|      add_ln76_fu_163_p2                                              |     |        | add_ln76                    | add       | fabric                 | 0       |
+|      j_2_fu_169_p2                                                   |     |        | j_2                         | add       | fabric                 | 0       |
+|      icmp_ln78_fu_175_p2                                             |     |        | icmp_ln78                   | seteq     | auto                   | 0       |
+|      select_ln76_fu_181_p3                                           |     |        | select_ln76                 | select    | auto_sel               | 0       |
+|      xor_ln76_fu_189_p2                                              |     |        | xor_ln76                    | xor       | auto                   | 0       |
+|      icmp_ln80_fu_195_p2                                             |     |        | icmp_ln80                   | seteq     | auto                   | 0       |
+|      and_ln76_fu_201_p2                                              |     |        | and_ln76                    | and       | auto                   | 0       |
+|      select_ln76_1_fu_207_p3                                         |     |        | select_ln76_1               | select    | auto_sel               | 0       |
+|      i_3_fu_215_p2                                                   |     |        | i_3                         | add       | fabric                 | 0       |
+|      empty_fu_221_p2                                                 |     |        | empty                       | or        | auto                   | 0       |
+|      k_mid2_fu_227_p3                                                |     |        | k_mid2                      | select    | auto_sel               | 0       |
+|      select_ln78_fu_235_p3                                           |     |        | select_ln78                 | select    | auto_sel               | 0       |
+|      rem2_fu_328_p2                                                  |     |        | rem2                        | or        | auto                   | 0       |
+|      empty_41_fu_267_p2                                              |     |        | empty_41                    | and       | auto                   | 0       |
+|      add_ln89_fu_273_p2                                              |     |        | add_ln89                    | add       | fabric                 | 0       |
+|      icmp_ln90_fu_332_p2                                             |     |        | icmp_ln90                   | setlt     | auto                   | 0       |
+|      select_ln90_fu_338_p3                                           |     |        | select_ln90                 | select    | auto_sel               | 0       |
+|      max_1_fu_346_p3                                                 |     |        | max_1                       | select    | auto_sel               | 0       |
+|      add_ln80_fu_279_p2                                              |     |        | add_ln80                    | add       | fabric                 | 0       |
+|      add_ln78_1_fu_285_p2                                            |     |        | add_ln78_1                  | add       | fabric                 | 0       |
+|      select_ln78_1_fu_291_p3                                         |     |        | select_ln78_1               | select    | auto_sel               | 0       |
+|    + dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s  | 5   |        |                             |           |                        |         |
+|      exitcond121_fu_320_p2                                           |     |        | exitcond121                 | seteq     | auto                   | 0       |
+|      empty_44_fu_326_p2                                              |     |        | empty_44                    | add       | fabric                 | 0       |
+|      icmp_ln76_fu_360_p2                                             |     |        | icmp_ln76                   | seteq     | auto                   | 0       |
+|      add_ln76_1_fu_366_p2                                            |     |        | add_ln76_1                  | add       | fabric                 | 0       |
+|      add_ln76_fu_428_p2                                              |     |        | add_ln76                    | add       | fabric                 | 0       |
+|      icmp_ln81_fu_375_p2                                             |     |        | icmp_ln81                   | seteq     | auto                   | 0       |
+|      select_ln76_fu_381_p3                                           |     |        | select_ln76                 | select    | auto_sel               | 0       |
+|      select_ln76_4_fu_434_p3                                         |     |        | select_ln76_4               | select    | auto_sel               | 0       |
+|      first_iter_0_fu_393_p2                                          |     |        | first_iter_0                | seteq     | auto                   | 0       |
+|      icmp_ln79_fu_448_p2                                             |     |        | icmp_ln79                   | seteq     | auto                   | 0       |
+|      sub_ln79_fu_462_p2                                              |     |        | sub_ln79                    | sub       | fabric                 | 0       |
+|      tmp_1_fu_476_p1                                                 |     |        | select_ln79                 | select    | auto_sel               | 0       |
+|      ctlz_32_32_1_1_U49                                              |     |        | tmp_1                       | ctlz      | auto                   | 0       |
+|      sub_ln79_1_fu_492_p2                                            |     |        | sub_ln79_1                  | sub       | fabric                 | 0       |
+|      add_ln79_fu_525_p2                                              |     |        | add_ln79                    | add       | fabric                 | 0       |
+|      icmp_ln79_1_fu_544_p2                                           |     |        | icmp_ln79_1                 | setgt     | auto                   | 0       |
+|      sub_ln79_4_fu_550_p2                                            |     |        | sub_ln79_4                  | sub       | fabric                 | 0       |
+|      lshr_ln79_2_fu_559_p2                                           |     |        | lshr_ln79_2                 | lshr      | auto_pipe              | 0       |
+|      and_ln79_fu_565_p2                                              |     |        | and_ln79                    | and       | auto                   | 0       |
+|      icmp_ln79_2_fu_570_p2                                           |     |        | icmp_ln79_2                 | setne     | auto                   | 0       |
+|      phi_ln79_fu_576_p2                                              |     |        | phi_ln79                    | and       | auto                   | 0       |
+|      xor_ln79_fu_590_p2                                              |     |        | xor_ln79                    | xor       | auto                   | 0       |
+|      bitselect_1ns_32ns_5ns_1_1_1_U50                                |     |        | tmp_5                       | bitselect | auto                   | 0       |
+|      phi_ln79_1_fu_603_p2                                            |     |        | phi_ln79_1                  | and       | auto                   | 0       |
+|      or_ln79_fu_609_p2                                               |     |        | or_ln79                     | or        | auto                   | 0       |
+|      icmp_ln79_3_fu_618_p2                                           |     |        | icmp_ln79_3                 | setgt     | auto                   | 0       |
+|      add_ln79_1_fu_624_p2                                            |     |        | add_ln79_1                  | add       | fabric                 | 0       |
+|      lshr_ln79_fu_637_p2                                             |     |        | lshr_ln79                   | lshr      | auto_pipe              | 0       |
+|      sub_ln79_2_fu_643_p2                                            |     |        | sub_ln79_2                  | sub       | fabric                 | 0       |
+|      shl_ln79_fu_656_p2                                              |     |        | shl_ln79                    | shl       | auto_pipe              | 0       |
+|      cond46_i_i_fu_702_p3                                            |     |        | cond46_i_i                  | select    | auto_sel               | 0       |
+|      add_ln79_2_fu_710_p2                                            |     |        | add_ln79_2                  | add       | fabric                 | 0       |
+|      select_ln79_1_fu_738_p3                                         |     |        | select_ln79_1               | select    | auto_sel               | 0       |
+|      sub_ln79_3_fu_746_p2                                            |     |        | sub_ln79_3                  | sub       | fabric                 | 0       |
+|      add_ln79_3_fu_755_p2                                            |     |        | add_ln79_3                  | add       | fabric                 | 0       |
+|      input_fu_788_p3                                                 |     |        | input                       | select    | auto_sel               | 0       |
+|      add_ln83_2_fu_509_p2                                            |     |        | add_ln83_2                  | add       | fabric                 | 0       |
+|      icmp_ln83_fu_662_p2                                             |     |        | icmp_ln83                   | seteq     | auto                   | 0       |
+|      sub_ln83_fu_676_p2                                              |     |        | sub_ln83                    | sub       | fabric                 | 0       |
+|      tmp_12_fu_690_p1                                                |     |        | select_ln83                 | select    | auto_sel               | 0       |
+|      ctlz_16_16_1_1_U51                                              |     |        | tmp_12                      | ctlz      | auto                   | 0       |
+|      add_ln83_fu_801_p2                                              |     |        | add_ln83                    | add       | fabric                 | 0       |
+|      shl_ln83_fu_811_p2                                              |     |        | shl_ln83                    | shl       | auto_pipe              | 0       |
+|      select_ln83_1_fu_839_p3                                         |     |        | select_ln83_1               | select    | auto_sel               | 0       |
+|      sub_ln83_1_fu_847_p2                                            |     |        | sub_ln83_1                  | sub       | fabric                 | 0       |
+|      add_ln83_1_fu_857_p2                                            |     |        | add_ln83_1                  | add       | fabric                 | 0       |
+|      coef_fu_890_p3                                                  |     |        | coef                        | select    | auto_sel               | 0       |
+|      fmul_32ns_32ns_32_4_max_dsp_1_U46                               | 3   |        | mul                         | fmul      | maxdsp                 | 3       |
+|      fadd_32ns_32ns_32_5_full_dsp_1_U45                              | 2   |        | add                         | fadd      | fulldsp                | 4       |
+|      add_ln81_fu_404_p2                                              |     |        | add_ln81                    | add       | fabric                 | 0       |
+|      icmp_ln89_fu_905_p2                                             |     |        | icmp_ln89                   | seteq     | auto                   | 0       |
+|      add_ln89_fu_911_p2                                              |     |        | add_ln89                    | add       | fabric                 | 0       |
+|      icmp_ln90_fu_928_p2                                             |     |        | icmp_ln90                   | seteq     | auto                   | 0       |
+|      sub_ln90_fu_942_p2                                              |     |        | sub_ln90                    | sub       | fabric                 | 0       |
+|      tmp_4_fu_956_p1                                                 |     |        | select_ln90                 | select    | auto_sel               | 0       |
+|      ctlz_16_16_1_1_U52                                              |     |        | tmp_4                       | ctlz      | auto                   | 0       |
+|      add_ln90_fu_974_p2                                              |     |        | add_ln90                    | add       | fabric                 | 0       |
+|      shl_ln90_fu_984_p2                                              |     |        | shl_ln90                    | shl       | auto_pipe              | 0       |
+|      select_ln90_1_fu_1012_p3                                        |     |        | select_ln90_1               | select    | auto_sel               | 0       |
+|      sub_ln90_1_fu_1020_p2                                           |     |        | sub_ln90_1                  | sub       | fabric                 | 0       |
+|      add_ln90_1_fu_1030_p2                                           |     |        | add_ln90_1                  | add       | fabric                 | 0       |
+|      retval_0_i_i97_fu_1063_p3                                       |     |        | retval_0_i_i97              | select    | auto_sel               | 0       |
+|      fadd_32ns_32ns_32_5_full_dsp_1_U45                              | 2   |        | x_assign                    | fadd      | fulldsp                | 4       |
+|      icmp_ln9_fu_1088_p2                                             |     |        | icmp_ln9                    | setne     | auto                   | 0       |
+|      icmp_ln9_1_fu_1094_p2                                           |     |        | icmp_ln9_1                  | seteq     | auto                   | 0       |
+|      or_ln9_fu_1100_p2                                               |     |        | or_ln9                      | or        | auto                   | 0       |
+|      fcmp_32ns_32ns_1_2_no_dsp_1_U48                                 |     |        | tmp_18                      | fcmp      | auto                   | 1       |
+|      and_ln9_fu_1104_p2                                              |     |        | and_ln9                     | and       | auto                   | 0       |
+|      fpext_32ns_64_2_no_dsp_1_U47                                    |     |        | tmp_9                       | fpext     | auto                   | 1       |
+|      select_ln735_fu_1114_p3                                         |     |        | select_ln735                | select    | auto_sel               | 0       |
+|      sub_ln91_fu_1160_p2                                             |     |        | sub_ln91                    | sub       | fabric                 | 0       |
+|      select_ln91_fu_1166_p3                                          |     |        | select_ln91                 | select    | auto_sel               | 0       |
+|      icmp_ln91_fu_1173_p2                                            |     |        | icmp_ln91                   | seteq     | auto                   | 0       |
+|      sub_ln91_1_fu_1178_p2                                           |     |        | sub_ln91_1                  | sub       | fabric                 | 0       |
+|      icmp_ln91_1_fu_1188_p2                                          |     |        | icmp_ln91_1                 | setgt     | auto                   | 0       |
+|      add_ln91_fu_1194_p2                                             |     |        | add_ln91                    | add       | fabric                 | 0       |
+|      sub_ln91_2_fu_1200_p2                                           |     |        | sub_ln91_2                  | sub       | fabric                 | 0       |
+|      select_ln91_1_fu_1206_p3                                        |     |        | select_ln91_1               | select    | auto_sel               | 0       |
+|      icmp_ln91_2_fu_1214_p2                                          |     |        | icmp_ln91_2                 | seteq     | auto                   | 0       |
+|      icmp_ln91_3_fu_1243_p2                                          |     |        | icmp_ln91_3                 | setlt     | auto                   | 0       |
+|      select_ln91_4_fu_1248_p3                                        |     |        | select_ln91_4               | select    | auto_sel               | 0       |
+|      ashr_ln91_fu_1258_p2                                            |     |        | ashr_ln91                   | ashr      | auto_pipe              | 0       |
+|      storemerge4_i_fu_1321_p6                                        |     |        | select_ln91_2               | select    | auto_sel               | 0       |
+|      icmp_ln91_4_fu_1234_p2                                          |     |        | icmp_ln91_4                 | seteq     | auto                   | 0       |
+|      shl_ln91_fu_1275_p2                                             |     |        | shl_ln91                    | shl       | auto_pipe              | 0       |
+|      storemerge4_i_fu_1321_p8                                        |     |        | select_ln91_3               | select    | auto_sel               | 0       |
+|      xor_ln91_fu_1287_p2                                             |     |        | xor_ln91                    | xor       | auto                   | 0       |
+|      and_ln91_fu_1292_p2                                             |     |        | and_ln91                    | and       | auto                   | 0       |
+|      or_ln91_fu_1297_p2                                              |     |        | or_ln91                     | or        | auto                   | 0       |
+|      xor_ln91_1_fu_1301_p2                                           |     |        | xor_ln91_1                  | xor       | auto                   | 0       |
+|      and_ln91_1_fu_1307_p2                                           |     |        | and_ln91_1                  | and       | auto                   | 0       |
+|      sparsemux_9_3_32_1_1_U53                                        |     |        | storemerge4_i               | sparsemux | onehotencoding_realdef | 0       |
+|    + dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s        | 12  |        |                             |           |                        |         |
+|      exitcond171_fu_333_p2                                           |     |        | exitcond171                 | seteq     | auto                   | 0       |
+|      empty_45_fu_339_p2                                              |     |        | empty_45                    | add       | fabric                 | 0       |
+|      icmp_ln105_fu_373_p2                                            |     |        | icmp_ln105                  | seteq     | auto                   | 0       |
+|      add_ln105_1_fu_379_p2                                           |     |        | add_ln105_1                 | add       | fabric                 | 0       |
+|      add_ln105_fu_432_p2                                             |     |        | add_ln105                   | add       | fabric                 | 0       |
+|      icmp_ln110_fu_388_p2                                            |     |        | icmp_ln110                  | seteq     | auto                   | 0       |
+|      select_ln105_fu_394_p3                                          |     |        | select_ln105                | select    | auto_sel               | 0       |
+|      select_ln105_1_fu_438_p3                                        |     |        | select_ln105_1              | select    | auto_sel               | 0       |
+|      first_iter_0_fu_402_p2                                          |     |        | first_iter_0                | seteq     | auto                   | 0       |
+|      icmp_ln108_fu_452_p2                                            |     |        | icmp_ln108                  | seteq     | auto                   | 0       |
+|      sub_ln108_fu_466_p2                                             |     |        | sub_ln108                   | sub       | fabric                 | 0       |
+|      tmp_s_fu_480_p1                                                 |     |        | select_ln108                | select    | auto_sel               | 0       |
+|      ctlz_32_32_1_1_U72                                              |     |        | tmp_s                       | ctlz      | auto                   | 0       |
+|      sub_ln108_1_fu_496_p2                                           |     |        | sub_ln108_1                 | sub       | fabric                 | 0       |
+|      add_ln108_fu_529_p2                                             |     |        | add_ln108                   | add       | fabric                 | 0       |
+|      icmp_ln108_1_fu_548_p2                                          |     |        | icmp_ln108_1                | setgt     | auto                   | 0       |
+|      sub_ln108_4_fu_554_p2                                           |     |        | sub_ln108_4                 | sub       | fabric                 | 0       |
+|      lshr_ln108_2_fu_563_p2                                          |     |        | lshr_ln108_2                | lshr      | auto_pipe              | 0       |
+|      and_ln108_fu_569_p2                                             |     |        | and_ln108                   | and       | auto                   | 0       |
+|      icmp_ln108_2_fu_574_p2                                          |     |        | icmp_ln108_2                | setne     | auto                   | 0       |
+|      phi_ln108_fu_580_p2                                             |     |        | phi_ln108                   | and       | auto                   | 0       |
+|      xor_ln108_fu_594_p2                                             |     |        | xor_ln108                   | xor       | auto                   | 0       |
+|      bitselect_1ns_32ns_5ns_1_1_1_U73                                |     |        | tmp_24                      | bitselect | auto                   | 0       |
+|      phi_ln108_1_fu_607_p2                                           |     |        | phi_ln108_1                 | and       | auto                   | 0       |
+|      or_ln108_fu_613_p2                                              |     |        | or_ln108                    | or        | auto                   | 0       |
+|      icmp_ln108_3_fu_622_p2                                          |     |        | icmp_ln108_3                | setgt     | auto                   | 0       |
+|      add_ln108_1_fu_628_p2                                           |     |        | add_ln108_1                 | add       | fabric                 | 0       |
+|      lshr_ln108_fu_641_p2                                            |     |        | lshr_ln108                  | lshr      | auto_pipe              | 0       |
+|      sub_ln108_2_fu_647_p2                                           |     |        | sub_ln108_2                 | sub       | fabric                 | 0       |
+|      shl_ln108_fu_660_p2                                             |     |        | shl_ln108                   | shl       | auto_pipe              | 0       |
+|      cond46_i_i_fu_706_p3                                            |     |        | cond46_i_i                  | select    | auto_sel               | 0       |
+|      add_ln108_2_fu_714_p2                                           |     |        | add_ln108_2                 | add       | fabric                 | 0       |
+|      select_ln108_1_fu_742_p3                                        |     |        | select_ln108_1              | select    | auto_sel               | 0       |
+|      sub_ln108_3_fu_750_p2                                           |     |        | sub_ln108_3                 | sub       | fabric                 | 0       |
+|      add_ln108_3_fu_759_p2                                           |     |        | add_ln108_3                 | add       | fabric                 | 0       |
+|      input_fu_792_p3                                                 |     |        | input                       | select    | auto_sel               | 0       |
+|      add_ln112_2_fu_513_p2                                           |     |        | add_ln112_2                 | add       | fabric                 | 0       |
+|      icmp_ln112_fu_666_p2                                            |     |        | icmp_ln112                  | seteq     | auto                   | 0       |
+|      sub_ln112_fu_680_p2                                             |     |        | sub_ln112                   | sub       | fabric                 | 0       |
+|      tmp_30_fu_694_p1                                                |     |        | select_ln112                | select    | auto_sel               | 0       |
+|      ctlz_16_16_1_1_U74                                              |     |        | tmp_30                      | ctlz      | auto                   | 0       |
+|      add_ln112_fu_805_p2                                             |     |        | add_ln112                   | add       | fabric                 | 0       |
+|      shl_ln112_fu_815_p2                                             |     |        | shl_ln112                   | shl       | auto_pipe              | 0       |
+|      select_ln112_1_fu_843_p3                                        |     |        | select_ln112_1              | select    | auto_sel               | 0       |
+|      sub_ln112_1_fu_851_p2                                           |     |        | sub_ln112_1                 | sub       | fabric                 | 0       |
+|      add_ln112_1_fu_861_p2                                           |     |        | add_ln112_1                 | add       | fabric                 | 0       |
+|      coef_fu_894_p3                                                  |     |        | coef                        | select    | auto_sel               | 0       |
+|      fmul_32ns_32ns_32_4_max_dsp_1_U68                               | 3   |        | mul                         | fmul      | maxdsp                 | 3       |
+|      fadd_32ns_32ns_32_5_full_dsp_1_U67                              | 2   |        | add                         | fadd      | fulldsp                | 4       |
+|      add_ln110_fu_408_p2                                             |     |        | add_ln110                   | add       | fabric                 | 0       |
+|      icmp_ln119_fu_918_p2                                            |     |        | icmp_ln119                  | seteq     | auto                   | 0       |
+|      add_ln119_fu_924_p2                                             |     |        | add_ln119                   | add       | fabric                 | 0       |
+|      icmp_ln121_fu_946_p2                                            |     |        | icmp_ln121                  | seteq     | auto                   | 0       |
+|      sub_ln121_fu_960_p2                                             |     |        | sub_ln121                   | sub       | fabric                 | 0       |
+|      tmp_20_fu_974_p1                                                |     |        | select_ln121                | select    | auto_sel               | 0       |
+|      ctlz_16_16_1_1_U75                                              |     |        | tmp_20                      | ctlz      | auto                   | 0       |
+|      add_ln121_fu_992_p2                                             |     |        | add_ln121                   | add       | fabric                 | 0       |
+|      shl_ln121_fu_1002_p2                                            |     |        | shl_ln121                   | shl       | auto_pipe              | 0       |
+|      select_ln121_1_fu_1030_p3                                       |     |        | select_ln121_1              | select    | auto_sel               | 0       |
+|      sub_ln121_1_fu_1038_p2                                          |     |        | sub_ln121_1                 | sub       | fabric                 | 0       |
+|      add_ln121_1_fu_1048_p2                                          |     |        | add_ln121_1                 | add       | fabric                 | 0       |
+|      retval_0_i_i97_fu_1081_p3                                       |     |        | retval_0_i_i97              | select    | auto_sel               | 0       |
+|      fadd_32ns_32ns_32_5_full_dsp_1_U67                              | 2   |        | add2                        | fadd      | fulldsp                | 4       |
+|      fadd_32ns_32ns_32_5_full_dsp_1_U67                              | 2   |        | sum_1                       | fadd      | fulldsp                | 4       |
+|      icmp_ln126_fu_1100_p2                                           |     |        | icmp_ln126                  | seteq     | auto                   | 0       |
+|      add_ln126_fu_1106_p2                                            |     |        | add_ln126                   | add       | fabric                 | 0       |
+|      fdiv_32ns_32ns_32_16_no_dsp_1_U69                               |     |        | x_assign                    | fdiv      | fabric                 | 15      |
+|      fexp_32ns_32ns_32_9_full_dsp_1_U71                              | 7   |        | tmp_25                      | fexp      | fulldsp                | 8       |
+|      fpext_32ns_64_2_no_dsp_1_U70                                    |     |        | pf                          | fpext     | auto                   | 1       |
+|      sub_ln127_fu_1170_p2                                            |     |        | sub_ln127                   | sub       | fabric                 | 0       |
+|      select_ln127_fu_1176_p3                                         |     |        | select_ln127                | select    | auto_sel               | 0       |
+|      icmp_ln127_fu_1184_p2                                           |     |        | icmp_ln127                  | seteq     | auto                   | 0       |
+|      sub_ln127_1_fu_1190_p2                                          |     |        | sub_ln127_1                 | sub       | fabric                 | 0       |
+|      icmp_ln127_1_fu_1200_p2                                         |     |        | icmp_ln127_1                | setgt     | auto                   | 0       |
+|      add_ln127_fu_1206_p2                                            |     |        | add_ln127                   | add       | fabric                 | 0       |
+|      sub_ln127_2_fu_1212_p2                                          |     |        | sub_ln127_2                 | sub       | fabric                 | 0       |
+|      select_ln127_1_fu_1218_p3                                       |     |        | select_ln127_1              | select    | auto_sel               | 0       |
+|      icmp_ln127_2_fu_1226_p2                                         |     |        | icmp_ln127_2                | seteq     | auto                   | 0       |
+|      icmp_ln127_3_fu_1249_p2                                         |     |        | icmp_ln127_3                | setlt     | auto                   | 0       |
+|      select_ln127_4_fu_1254_p3                                       |     |        | select_ln127_4              | select    | auto_sel               | 0       |
+|      ashr_ln127_fu_1264_p2                                           |     |        | ashr_ln127                  | ashr      | auto_pipe              | 0       |
+|      storemerge4_i_fu_1333_p6                                        |     |        | select_ln127_2              | select    | auto_sel               | 0       |
+|      icmp_ln127_4_fu_1281_p2                                         |     |        | icmp_ln127_4                | seteq     | auto                   | 0       |
+|      shl_ln127_fu_1286_p2                                            |     |        | shl_ln127                   | shl       | auto_pipe              | 0       |
+|      storemerge4_i_fu_1333_p8                                        |     |        | select_ln127_3              | select    | auto_sel               | 0       |
+|      xor_ln127_fu_1299_p2                                            |     |        | xor_ln127                   | xor       | auto                   | 0       |
+|      and_ln127_fu_1304_p2                                            |     |        | and_ln127                   | and       | auto                   | 0       |
+|      or_ln127_fu_1309_p2                                             |     |        | or_ln127                    | or        | auto                   | 0       |
+|      xor_ln127_1_fu_1313_p2                                          |     |        | xor_ln127_1                 | xor       | auto                   | 0       |
+|      and_ln127_1_fu_1319_p2                                          |     |        | and_ln127_1                 | and       | auto                   | 0       |
+|      sparsemux_9_3_32_1_1_U76                                        |     |        | storemerge4_i               | sparsemux | onehotencoding_realdef | 0       |
+|   + stream_to_array_10_ap_fixed_32_16_5_3_0_s                        | 0   |        |                             |           |                        |         |
+|     icmp_ln77_fu_70_p2                                               |     |        | icmp_ln77                   | seteq     | auto                   | 0       |
+|     add_ln77_fu_76_p2                                                |     |        | add_ln77                    | add       | fabric                 | 0       |
++----------------------------------------------------------------------+-----+--------+-----------------------------+-----------+------------------------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++----------------------------------------------------------------------+---------------+--------+------+------+--------+---------------+------+---------+------------------+
+| Name                                                                 | Usage         | Type   | BRAM | URAM | Pragma | Variable      | Impl | Latency | Bitwidth, Depth, |
+|                                                                      |               |        |      |      |        |               |      |         | Banks            |
++----------------------------------------------------------------------+---------------+--------+------+------+--------+---------------+------+---------+------------------+
+| + predict                                                            |               |        | 15   | 0    |        |               |      |         |                  |
+|  + predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s         |               |        | 15   | 0    |        |               |      |         |                  |
+|    image_stream_U                                                    | fifo channel  | stream |      |      |        | image_stream  | srl  | 0       | 32, 2, 1         |
+|    result_stream_U                                                   | fifo channel  | stream |      |      |        | result_stream | srl  | 0       | 32, 2, 1         |
+|   + KPN                                                              |               |        | 15   | 0    |        |               |      |         |                  |
+|     conv1_stream_U                                                   | fifo channel  | stream |      |      |        | conv1_stream  | srl  | 0       | 32, 2, 1         |
+|     max1_stream_U                                                    | fifo channel  | stream |      |      |        | max1_stream   | srl  | 0       | 32, 2, 1         |
+|     conv2_stream_U                                                   | fifo channel  | stream |      |      |        | conv2_stream  | srl  | 0       | 32, 2, 1         |
+|     max2_stream_U                                                    | fifo channel  | stream |      |      |        | max2_stream   | srl  | 0       | 32, 2, 1         |
+|     conv3_stream_U                                                   | fifo channel  | stream |      |      |        | conv3_stream  | srl  | 0       | 32, 2, 1         |
+|     max3_stream_U                                                    | fifo channel  | stream |      |      |        | max3_stream   | srl  | 0       | 32, 2, 1         |
+|     dense1_stream_U                                                  | fifo channel  | stream |      |      |        | dense1_stream | srl  | 0       | 32, 2, 1         |
+|    + convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s  |               |        | 2    | 0    |        |               |      |         |                  |
+|      cache_U                                                         | ram_t2p array |        | 2    |      | yes    | cache         | bram | 1       | 32, 288, 1       |
+|    + max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s               |               |        | 1    | 0    |        |               |      |         |                  |
+|      buffer_U                                                        | ram_s2p array |        | 1    |      |        | buffer        | auto | 1       | 32, 480, 1       |
+|    + convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s |               |        | 4    | 0    |        |               |      |         |                  |
+|      cache_U                                                         | ram_t2p array |        | 4    |      | yes    | cache         | bram | 1       | 32, 1440, 1      |
+|    + max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s               |               |        | 1    | 0    |        |               |      |         |                  |
+|      buffer_U                                                        | ram_s2p array |        | 1    |      |        | buffer        | auto | 1       | 32, 448, 1       |
+|    + convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s   |               |        | 4    | 0    |        |               |      |         |                  |
+|      cache_U                                                         | ram_t2p array |        | 4    |      | yes    | cache         | bram | 1       | 32, 1152, 1      |
+|    + max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s                 |               |        | 1    | 0    |        |               |      |         |                  |
+|      buffer_U                                                        | ram_s2p array |        | 1    |      |        | buffer        | auto | 1       | 32, 128, 1       |
+|    + dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s  |               |        | 2    | 0    |        |               |      |         |                  |
+|      buffer_U                                                        | ram_t2p array |        | 2    |      |        | buffer        | auto | 1       | 32, 64, 1        |
+|    + dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s        |               |        | 0    | 0    |        |               |      |         |                  |
+|      buffer_U                                                        | ram_s2p array |        |      |      |        | buffer        | auto | 1       | 32, 10, 1        |
++----------------------------------------------------------------------+---------------+--------+------+------+--------+---------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++--------------+---------------------------------------+--------------------------------------------------------+
+| Type         | Options                               | Location                                               |
++--------------+---------------------------------------+--------------------------------------------------------+
+| DATAFLOW     |                                       | src/cnn.cpp:10 in predict                              |
+| DATAFLOW     |                                       | src/cnn.hpp:69 in predict_optim                        |
+| DATAFLOW     |                                       | src/cnn.hpp:106 in predict_stream                      |
+| STABLE       | variable = layer_conv1_weights        | src/cnn.hpp:107 in predict_stream                      |
+| STABLE       | variable = layer_conv1_biases         | src/cnn.hpp:108 in predict_stream                      |
+| STABLE       | variable = layer_conv2_weights        | src/cnn.hpp:109 in predict_stream                      |
+| STABLE       | variable = layer_conv2_biases         | src/cnn.hpp:110 in predict_stream                      |
+| STABLE       | variable = layer_conv3_weights        | src/cnn.hpp:111 in predict_stream                      |
+| STABLE       | variable = layer_conv3_biases         | src/cnn.hpp:112 in predict_stream                      |
+| STABLE       | variable = layer_dense1_weights       | src/cnn.hpp:113 in predict_stream                      |
+| STABLE       | variable = layer_dense1_biases        | src/cnn.hpp:114 in predict_stream                      |
+| STABLE       | variable = layer_dense2_weights       | src/cnn.hpp:115 in predict_stream                      |
+| STABLE       | variable = layer_dense2_biases        | src/cnn.hpp:116 in predict_stream                      |
+| INLINE       | off                                   | src/convolution.hpp:16 in convolution2d_ref            |
+| LOOP_FLATTEN | off                                   | src/convolution.hpp:36 in convolution2d_ref            |
+| PIPELINE     | off                                   | src/convolution.hpp:37 in convolution2d_ref            |
+| UNROLL       | off                                   | src/convolution.hpp:38 in convolution2d_ref            |
+| INLINE       |                                       | src/convolution.hpp:61 in convolution2d_optim          |
+| LOOP_FLATTEN |                                       | src/convolution.hpp:109 in convolution2d_optim         |
+| PIPELINE     | ii=1                                  | src/convolution.hpp:110 in convolution2d_optim         |
+| UNROLL       | factor=2                              | src/convolution.hpp:111 in convolution2d_optim         |
+| LOOP_FLATTEN |                                       | src/convolution.hpp:145 in convolution2d_optim         |
+| PIPELINE     | ii=1                                  | src/convolution.hpp:146 in convolution2d_optim         |
+| INLINE       | off                                   | src/convolution.hpp:171 in convolution2d_stream        |
+| BIND_STORAGE | variable=cache type=ram_t2p impl=bram | src/convolution.hpp:256 in convolution2d_stream, cache |
+| PIPELINE     | ii=1                                  | src/convolution.hpp:261 in convolution2d_stream        |
+| PIPELINE     | ii=1                                  | src/convolution.hpp:272 in convolution2d_stream        |
+| LOOP_FLATTEN |                                       | src/convolution.hpp:292 in convolution2d_stream        |
+| PIPELINE     | ii=1                                  | src/convolution.hpp:293 in convolution2d_stream        |
+| UNROLL       | factor=2                              | src/convolution.hpp:294 in convolution2d_stream        |
+| INLINE       | off                                   | src/dense.hpp:10 in dense                              |
+| PIPELINE     |                                       | src/dense.hpp:19 in dense                              |
+| INLINE       | off                                   | src/dense.hpp:37 in dense_normal                       |
+| PIPELINE     |                                       | src/dense.hpp:46 in dense_normal                       |
+| PIPELINE     | off                                   | src/dense.hpp:55 in dense_normal                       |
+| INLINE       | off                                   | src/dense.hpp:71 in dense_stream                       |
+| PIPELINE     |                                       | src/dense.hpp:82 in dense_stream                       |
+| INLINE       | off                                   | src/dense.hpp:100 in dense_normal_stream               |
+| PIPELINE     |                                       | src/dense.hpp:111 in dense_normal_stream               |
+| PIPELINE     | off                                   | src/dense.hpp:120 in dense_normal_stream               |
+| INLINE       | off                                   | src/layer.hpp:19 in flatten                            |
+| PIPELINE     |                                       | src/layer.hpp:24 in flatten                            |
+| INLINE       | off                                   | src/layer.hpp:34 in array_to_stream                    |
+| PIPELINE     |                                       | src/layer.hpp:39 in array_to_stream                    |
+| INLINE       | off                                   | src/layer.hpp:49 in array_to_stream                    |
+| PIPELINE     |                                       | src/layer.hpp:52 in array_to_stream                    |
+| INLINE       | off                                   | src/layer.hpp:60 in stream_to_array                    |
+| PIPELINE     |                                       | src/layer.hpp:65 in stream_to_array                    |
+| INLINE       | off                                   | src/layer.hpp:75 in stream_to_array                    |
+| PIPELINE     |                                       | src/layer.hpp:78 in stream_to_array                    |
+| INLINE       | off                                   | src/max_pooling.hpp:9 in max_pool_ref                  |
+| INLINE       | off                                   | src/max_pooling.hpp:35 in max_pool_optim               |
+| PIPELINE     |                                       | src/max_pooling.hpp:45 in max_pool_optim               |
+| INLINE       | off                                   | src/max_pooling.hpp:71 in max_pool_stream              |
+| PIPELINE     |                                       | src/max_pooling.hpp:81 in max_pool_stream              |
++--------------+---------------------------------------+--------------------------------------------------------+
+
+

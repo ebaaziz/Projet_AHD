@@ -1,0 +1,428 @@
+
+
+================================================================
+== Synthesis Summary Report of 'convolution2d'
+================================================================
++ General Information: 
+    * Date:           Sat Dec 26 14:40:21 2026
+    * Version:        2025.1 (Build 6135595 on May 21 2025)
+    * Project:        convolution
+    * Solution:       hls (Vivado IP Flow Target)
+    * Product family: azynq
+    * Target device:  xa7z020-clg484-1I
+    
+
++ Performance & Resource Estimates: 
+    
+    PS: '+' for module; 'o' for loop; '*' for dataflow
+    +--------------------------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+-----------+-----------+------------+-----+
+    |                                        Modules                                       | Issue|      |       Latency       | Iteration|         | Trip |          |          |           |           |            |     |
+    |                                        & Loops                                       | Type | Slack| (cycles)|    (ns)   |  Latency | Interval| Count| Pipelined|   BRAM   |    DSP    |     FF    |     LUT    | URAM|
+    +--------------------------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+-----------+-----------+------------+-----+
+    |+ convolution2d                                                                       |     -|  0.02|    28345|  2.834e+05|         -|    28346|     -|        no|  54 (19%)|  109 (49%)|  6752 (6%)|  7895 (14%)|    -|
+    | + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s                      |     -|  0.02|    28344|  2.834e+05|         -|    28344|     -|        no|  54 (19%)|  109 (49%)|  6749 (6%)|  7881 (14%)|    -|
+    |  + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1  |     -|  0.02|     3083|  3.083e+04|         -|     3073|     -|    rewind|         -|    1 (~0%)|  522 (~0%)|    591 (1%)|    -|
+    |   o VITIS_LOOP_54_1_VITIS_LOOP_55_2_VITIS_LOOP_56_3                                  |     -|  8.70|     3081|  3.081e+04|        11|        1|  3072|       yes|         -|          -|          -|           -|    -|
+    |  + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO    |     -|  0.77|      113|  1.130e+03|         -|      109|     -|    rewind|         -|          -|  273 (~0%)|   458 (~0%)|    -|
+    |   o VITIS_LOOP_62_4_VITIS_LOOP_63_5_VITIS_LOOP_64_6_VITIS_LOOP_65_7                  |     -|  8.70|      111|  1.110e+03|         5|        1|   108|       yes|         -|          -|          -|           -|    -|
+    |  o loop_output_line                                                                  |     -|  8.70|    25259|  2.526e+05|       842|        -|    30|        no|         -|          -|          -|           -|    -|
+    |   o loop_output_column                                                               |     -|  8.70|      839|  8.390e+03|        28|        -|    30|        no|         -|          -|          -|           -|    -|
+    |    + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp  |     -|  0.19|       21|    210.000|         -|        5|     -|    rewind|         -|  108 (49%)|  4026 (3%)|   2108 (3%)|    -|
+    |     o loop_output_depth                                                              |     -|  8.70|       19|    190.000|        17|        1|     4|       yes|         -|          -|          -|           -|    -|
+    +--------------------------------------------------------------------------------------+------+------+---------+-----------+----------+---------+------+----------+----------+-----------+-----------+------------+-----+
+
+
+================================================================
+== HW Interfaces
+================================================================
+* AP_MEMORY
++------------------+-----------+----------+
+| Port             | Direction | Bitwidth |
++------------------+-----------+----------+
+| image_r_address0 | out       | 12       |
+| image_r_q0       | in        | 32       |
+| result_address0  | out       | 12       |
+| result_d0        | out       | 32       |
+| weights_address0 | out       | 7        |
+| weights_q0       | in        | 32       |
++------------------+-----------+----------+
+
+* TOP LEVEL CONTROL
++-----------+------------+-----------------------------------+
+| Interface | Type       | Ports                             |
++-----------+------------+-----------------------------------+
+| ap_clk    | clock      | ap_clk                            |
+| ap_rst    | reset      | ap_rst                            |
+| ap_ctrl   | ap_ctrl_hs | ap_done ap_idle ap_ready ap_start |
++-----------+------------+-----------------------------------+
+
+
+================================================================
+== SW I/O Information
+================================================================
+* Top Function Arguments
++----------+-----------+----------------------------------------------+
+| Argument | Direction | Datatype                                     |
++----------+-----------+----------------------------------------------+
+| image    | in        | ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> const * |
+| result   | out       | ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>*        |
+| weights  | in        | ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> const * |
++----------+-----------+----------------------------------------------+
+
+* SW-to-HW Mapping
++----------+------------------+---------+----------+
+| Argument | HW Interface     | HW Type | HW Usage |
++----------+------------------+---------+----------+
+| image    | image_r_address0 | port    | offset   |
+| image    | image_r_ce0      | port    |          |
+| image    | image_r_q0       | port    |          |
+| result   | result_address0  | port    | offset   |
+| result   | result_ce0       | port    |          |
+| result   | result_we0       | port    |          |
+| result   | result_d0        | port    |          |
+| weights  | weights_address0 | port    | offset   |
+| weights  | weights_ce0      | port    |          |
+| weights  | weights_q0       | port    |          |
++----------+------------------+---------+----------+
+
+
+================================================================
+== Bind Op Report
+================================================================
++--------------------------------------------------------------------------------------+-----+--------+-------------------------------+-----------+------------------------+---------+
+| Name                                                                                 | DSP | Pragma | Variable                      | Op        | Impl                   | Latency |
++--------------------------------------------------------------------------------------+-----+--------+-------------------------------+-----------+------------------------+---------+
+| + convolution2d                                                                      | 109 |        |                               |           |                        |         |
+|  + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s                     | 109 |        |                               |           |                        |         |
+|    add_ln74_fu_2860_p2                                                               |     |        | add_ln74                      | add       | fabric                 | 0       |
+|    sub_ln99_fu_2884_p2                                                               |     |        | sub_ln99                      | sub       | fabric                 | 0       |
+|    mul_4ns_5ns_7_1_1_U168                                                            |     |        | mul_ln74                      | mul       | auto                   | 0       |
+|    empty_fu_2822_p2                                                                  |     |        | empty                         | add       | fabric                 | 0       |
+|    mul_5ns_7ns_11_1_1_U167                                                           |     |        | mul8                          | mul       | auto                   | 0       |
+|    mul_4ns_5ns_7_1_1_U169                                                            |     |        | mul_ln93                      | mul       | auto                   | 0       |
+|    empty_21_fu_2848_p2                                                               |     |        | empty_21                      | add       | fabric                 | 0       |
+|    mul_5ns_7ns_11_1_1_U170                                                           |     |        | mul6                          | mul       | auto                   | 0       |
+|    mul_4ns_5ns_7_1_1_U171                                                            |     |        | mul_ln77                      | mul       | auto                   | 0       |
+|    add_ln77_fu_2952_p2                                                               |     |        | add_ln77                      | add       | fabric                 | 0       |
+|    add_ln99_fu_2962_p2                                                               |     |        | add_ln99                      | add       | fabric                 | 0       |
+|    add_ln93_fu_3414_p2                                                               |     |        | add_ln93                      | add       | fabric                 | 0       |
+|    empty_22_fu_2981_p2                                                               |     |        | empty_22                      | add       | fabric                 | 0       |
+|    empty_23_fu_3418_p2                                                               |     |        | empty_23                      | add       | fabric                 | 0       |
+|    sparsemux_7_2_32_1_1_U174                                                         |     |        | tmp                           | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U175                                                         |     |        | tmp_1                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U176                                                         |     |        | tmp_2                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U177                                                         |     |        | input                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U178                                                         |     |        | tmp_4                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U179                                                         |     |        | tmp_5                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U180                                                         |     |        | tmp_6                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U181                                                         |     |        | input_1                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U182                                                         |     |        | tmp_8                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U183                                                         |     |        | tmp_9                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U184                                                         |     |        | tmp_s                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U185                                                         |     |        | input_2                       | sparsemux | onehotencoding_realdef | 0       |
+|    empty_24_fu_3017_p2                                                               |     |        | empty_24                      | add       | fabric                 | 0       |
+|    mul_5ns_7ns_11_1_1_U172                                                           |     |        | mul16                         | mul       | auto                   | 0       |
+|    empty_25_fu_3319_p2                                                               |     |        | empty_25                      | add       | fabric                 | 0       |
+|    empty_26_fu_3453_p2                                                               |     |        | empty_26                      | add       | fabric                 | 0       |
+|    empty_27_fu_3488_p2                                                               |     |        | empty_27                      | add       | fabric                 | 0       |
+|    sparsemux_7_2_32_1_1_U149                                                         |     |        | tmp_3                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U150                                                         |     |        | tmp_7                         | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U151                                                         |     |        | tmp_10                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U186                                                         |     |        | input_3                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U152                                                         |     |        | tmp_11                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U153                                                         |     |        | tmp_12                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U154                                                         |     |        | tmp_13                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U187                                                         |     |        | input_4                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U155                                                         |     |        | tmp_14                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U156                                                         |     |        | tmp_15                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U157                                                         |     |        | tmp_16                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U188                                                         |     |        | input_5                       | sparsemux | onehotencoding_realdef | 0       |
+|    empty_28_fu_3043_p2                                                               |     |        | empty_28                      | add       | fabric                 | 0       |
+|    mul_5ns_7ns_11_1_1_U173                                                           |     |        | mul14                         | mul       | auto                   | 0       |
+|    empty_29_fu_3358_p2                                                               |     |        | empty_29                      | add       | fabric                 | 0       |
+|    empty_30_fu_3549_p2                                                               |     |        | empty_30                      | add       | fabric                 | 0       |
+|    empty_31_fu_3553_p2                                                               |     |        | empty_31                      | add       | fabric                 | 0       |
+|    sparsemux_7_2_32_1_1_U158                                                         |     |        | tmp_17                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U159                                                         |     |        | tmp_18                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U160                                                         |     |        | tmp_19                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U189                                                         |     |        | input_6                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U161                                                         |     |        | tmp_20                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U162                                                         |     |        | tmp_21                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U163                                                         |     |        | tmp_22                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U190                                                         |     |        | input_7                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U164                                                         |     |        | tmp_23                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U165                                                         |     |        | tmp_24                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U166                                                         |     |        | tmp_25                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U191                                                         |     |        | input_8                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U192                                                         |     |        | tmp_26                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U193                                                         |     |        | tmp_27                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U194                                                         |     |        | tmp_28                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U195                                                         |     |        | input_9                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U196                                                         |     |        | tmp_29                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U197                                                         |     |        | tmp_30                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U198                                                         |     |        | tmp_31                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U199                                                         |     |        | input_s                       | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U200                                                         |     |        | tmp_32                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U201                                                         |     |        | tmp_33                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U202                                                         |     |        | tmp_34                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U203                                                         |     |        | input_10                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U149                                                         |     |        | tmp_35                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U150                                                         |     |        | tmp_36                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U151                                                         |     |        | tmp_37                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U204                                                         |     |        | input_11                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U152                                                         |     |        | tmp_38                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U153                                                         |     |        | tmp_39                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U154                                                         |     |        | tmp_40                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U205                                                         |     |        | input_12                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U155                                                         |     |        | tmp_41                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U156                                                         |     |        | tmp_42                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U157                                                         |     |        | tmp_43                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U206                                                         |     |        | input_13                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U158                                                         |     |        | tmp_44                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U159                                                         |     |        | tmp_45                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U160                                                         |     |        | tmp_46                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U207                                                         |     |        | input_14                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U161                                                         |     |        | tmp_47                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U162                                                         |     |        | tmp_48                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U163                                                         |     |        | tmp_49                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U208                                                         |     |        | input_15                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U164                                                         |     |        | tmp_50                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U165                                                         |     |        | tmp_51                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U166                                                         |     |        | tmp_52                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U209                                                         |     |        | input_16                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U210                                                         |     |        | tmp_53                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U211                                                         |     |        | tmp_54                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U212                                                         |     |        | tmp_55                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U213                                                         |     |        | input_17                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U214                                                         |     |        | tmp_56                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U215                                                         |     |        | tmp_57                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U216                                                         |     |        | tmp_58                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U217                                                         |     |        | input_18                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U218                                                         |     |        | tmp_59                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U219                                                         |     |        | tmp_60                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U220                                                         |     |        | tmp_61                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U221                                                         |     |        | input_19                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U222                                                         |     |        | tmp_62                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U223                                                         |     |        | tmp_63                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U224                                                         |     |        | tmp_64                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U225                                                         |     |        | input_20                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U226                                                         |     |        | tmp_65                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U227                                                         |     |        | tmp_66                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U228                                                         |     |        | tmp_67                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U229                                                         |     |        | input_21                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U230                                                         |     |        | tmp_68                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U231                                                         |     |        | tmp_69                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U232                                                         |     |        | tmp_70                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U233                                                         |     |        | input_22                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U234                                                         |     |        | tmp_71                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U235                                                         |     |        | tmp_72                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U236                                                         |     |        | tmp_73                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U237                                                         |     |        | input_23                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U238                                                         |     |        | tmp_74                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U239                                                         |     |        | tmp_75                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U240                                                         |     |        | tmp_76                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U241                                                         |     |        | input_24                      | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U242                                                         |     |        | tmp_77                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U243                                                         |     |        | tmp_78                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U244                                                         |     |        | tmp_79                        | sparsemux | onehotencoding_realdef | 0       |
+|    sparsemux_7_2_32_1_1_U245                                                         |     |        | input_25                      | sparsemux | onehotencoding_realdef | 0       |
+|    add_ln77_1_fu_3394_p2                                                             |     |        | add_ln77_1                    | add       | fabric                 | 0       |
+|    icmp_ln77_1_fu_3400_p2                                                            |     |        | icmp_ln77_1                   | seteq     | auto                   | 0       |
+|    select_ln77_fu_3406_p3                                                            |     |        | select_ln77                   | select    | auto_sel               | 0       |
+|    icmp_ln77_fu_3069_p2                                                              |     |        | icmp_ln77                     | seteq     | auto                   | 0       |
+|    add_ln74_1_fu_4774_p2                                                             |     |        | add_ln74_1                    | add       | fabric                 | 0       |
+|    icmp_ln74_1_fu_4779_p2                                                            |     |        | icmp_ln74_1                   | seteq     | auto                   | 0       |
+|    select_ln74_fu_4784_p3                                                            |     |        | select_ln74                   | select    | auto_sel               | 0       |
+|    icmp_ln74_fu_4792_p2                                                              |     |        | icmp_ln74                     | seteq     | auto                   | 0       |
+|   + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1 | 1   |        |                               |           |                        |         |
+|     icmp_ln54_fu_578_p2                                                              |     |        | icmp_ln54                     | seteq     | auto                   | 0       |
+|     add_ln54_1_fu_584_p2                                                             |     |        | add_ln54_1                    | add       | fabric                 | 0       |
+|     add_ln54_fu_629_p2                                                               |     |        | add_ln54                      | add       | fabric                 | 0       |
+|     icmp_ln55_fu_590_p2                                                              |     |        | icmp_ln55                     | seteq     | auto                   | 0       |
+|     select_ln54_fu_635_p3                                                            |     |        | select_ln54                   | select    | auto_sel               | 0       |
+|     xor_ln54_fu_642_p2                                                               |     |        | xor_ln54                      | xor       | auto                   | 0       |
+|     icmp_ln56_fu_647_p2                                                              |     |        | icmp_ln56                     | seteq     | auto                   | 0       |
+|     and_ln54_fu_653_p2                                                               |     |        | and_ln54                      | and       | auto                   | 0       |
+|     select_ln54_1_fu_659_p3                                                          |     |        | select_ln54_1                 | select    | auto_sel               | 0       |
+|     add_ln55_fu_666_p2                                                               |     |        | add_ln55                      | add       | fabric                 | 0       |
+|     empty_fu_672_p2                                                                  |     |        | empty                         | or        | auto                   | 0       |
+|     k_mid2_fu_677_p3                                                                 |     |        | k_mid2                        | select    | auto_sel               | 0       |
+|     select_ln55_fu_685_p3                                                            |     |        | select_ln55                   | select    | auto_sel               | 0       |
+|     mul_6ns_8ns_13_1_1_U3                                                            |     |        | mul_ln54                      | mul       | auto                   | 0       |
+|     mac_muladd_5ns_4ns_5ns_7_4_1_U5                                                  | 1   |        | mul_ln54_1                    | mul       | dsp_slice              | 3       |
+|     urem_6ns_3ns_2_10_1_U1                                                           |     |        | urem_ln54                     | urem      | auto                   | 9       |
+|     add_ln57_fu_763_p2                                                               |     |        | add_ln57                      | add       | fabric                 | 0       |
+|     mul_6ns_8ns_13_1_1_U4                                                            |     |        | mul_ln55                      | mul       | auto                   | 0       |
+|     mac_muladd_5ns_4ns_5ns_7_4_1_U5                                                  | 1   |        | empty_15                      | add       | dsp_slice              | 3       |
+|     urem_6ns_3ns_2_10_1_U2                                                           |     |        | urem_ln55                     | urem      | auto                   | 9       |
+|     add_ln56_fu_705_p2                                                               |     |        | add_ln56                      | add       | fabric                 | 0       |
+|     add_ln55_1_fu_596_p2                                                             |     |        | add_ln55_1                    | add       | fabric                 | 0       |
+|     select_ln55_1_fu_602_p3                                                          |     |        | select_ln55_1                 | select    | auto_sel               | 0       |
+|   + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO   | 0   |        |                               |           |                        |         |
+|     icmp_ln62_fu_587_p2                                                              |     |        | icmp_ln62                     | seteq     | auto                   | 0       |
+|     add_ln62_1_fu_593_p2                                                             |     |        | add_ln62_1                    | add       | fabric                 | 0       |
+|     add_ln62_fu_619_p2                                                               |     |        | add_ln62                      | add       | fabric                 | 0       |
+|     icmp_ln63_fu_625_p2                                                              |     |        | icmp_ln63                     | seteq     | auto                   | 0       |
+|     select_ln62_fu_631_p3                                                            |     |        | select_ln62                   | select    | auto_sel               | 0       |
+|     xor_ln62_fu_639_p2                                                               |     |        | xor_ln62                      | xor       | auto                   | 0       |
+|     icmp_ln65_fu_645_p2                                                              |     |        | icmp_ln65                     | seteq     | auto                   | 0       |
+|     icmp_ln64_fu_651_p2                                                              |     |        | icmp_ln64                     | seteq     | auto                   | 0       |
+|     and_ln62_1_fu_657_p2                                                             |     |        | and_ln62_1                    | and       | auto                   | 0       |
+|     select_ln62_1_fu_663_p3                                                          |     |        | select_ln62_1                 | select    | auto_sel               | 0       |
+|     add_ln63_fu_671_p2                                                               |     |        | add_ln63                      | add       | fabric                 | 0       |
+|     empty_fu_677_p2                                                                  |     |        | empty                         | or        | auto                   | 0       |
+|     k_2_mid226_fu_805_p3                                                             |     |        | k_2_mid226                    | select    | auto_sel               | 0       |
+|     exitcond_flatten21_not_fu_683_p2                                                 |     |        | exitcond_flatten21_not        | xor       | auto                   | 0       |
+|     not_exitcond_flatten21_mid254_fu_689_p2                                          |     |        | not_exitcond_flatten21_mid254 | or        | auto                   | 0       |
+|     and_ln62_fu_695_p2                                                               |     |        | and_ln62                      | and       | auto                   | 0       |
+|     icmp_ln65_mid231_fu_701_p2                                                       |     |        | icmp_ln65_mid231              | and       | auto                   | 0       |
+|     select_ln63_fu_707_p3                                                            |     |        | select_ln63                   | select    | auto_sel               | 0       |
+|     add_ln64_fu_812_p2                                                               |     |        | add_ln64                      | add       | fabric                 | 0       |
+|     empty_17_fu_715_p2                                                               |     |        | empty_17                      | or        | auto                   | 0       |
+|     empty_18_fu_721_p2                                                               |     |        | empty_18                      | or        | auto                   | 0       |
+|     l_mid2_fu_727_p3                                                                 |     |        | l_mid2                        | select    | auto_sel               | 0       |
+|     select_ln64_fu_818_p3                                                            |     |        | select_ln64                   | select    | auto_sel               | 0       |
+|     add_ln65_fu_743_p2                                                               |     |        | add_ln65                      | add       | fabric                 | 0       |
+|     add_ln64_1_fu_749_p2                                                             |     |        | add_ln64_1                    | add       | fabric                 | 0       |
+|     select_ln64_1_fu_755_p3                                                          |     |        | select_ln64_1                 | select    | auto_sel               | 0       |
+|     add_ln63_1_fu_763_p2                                                             |     |        | add_ln63_1                    | add       | fabric                 | 0       |
+|     select_ln63_1_fu_769_p3                                                          |     |        | select_ln63_1                 | select    | auto_sel               | 0       |
+|   + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp   | 108 |        |                               |           |                        |         |
+|     icmp_ln80_fu_916_p2                                                              |     |        | icmp_ln80                     | seteq     | auto                   | 0       |
+|     add_ln80_fu_922_p2                                                               |     |        | add_ln80                      | add       | fabric                 | 0       |
+|     add_ln99_fu_1622_p2                                                              |     |        | add_ln99                      | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U65                                                           | 4   |        | mul_ln95                      | mul       | auto                   | 0       |
+|     mul_32s_32s_48_1_1_U66                                                           | 4   |        | mul_ln95_1                    | mul       | auto                   | 0       |
+|     add_ln95_fu_964_p2                                                               |     |        | add_ln95                      | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U67                                                           | 4   |        | mul_ln95_2                    | mul       | auto                   | 0       |
+|     add_ln95_1_fu_994_p2                                                             |     |        | add_ln95_1                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U68                                                           | 4   |        | mul_ln95_3                    | mul       | auto                   | 0       |
+|     add_ln95_2_fu_1017_p2                                                            |     |        | add_ln95_2                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U69                                                           | 4   |        | mul_ln95_4                    | mul       | auto                   | 0       |
+|     add_ln95_3_fu_1047_p2                                                            |     |        | add_ln95_3                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U70                                                           | 4   |        | mul_ln95_5                    | mul       | auto                   | 0       |
+|     add_ln95_4_fu_1070_p2                                                            |     |        | add_ln95_4                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U71                                                           | 4   |        | mul_ln95_6                    | mul       | auto                   | 0       |
+|     add_ln95_5_fu_1100_p2                                                            |     |        | add_ln95_5                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U72                                                           | 4   |        | mul_ln95_7                    | mul       | auto                   | 0       |
+|     add_ln95_6_fu_1123_p2                                                            |     |        | add_ln95_6                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U73                                                           | 4   |        | mul_ln95_8                    | mul       | auto                   | 0       |
+|     add_ln95_7_fu_1153_p2                                                            |     |        | add_ln95_7                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U74                                                           | 4   |        | mul_ln95_9                    | mul       | auto                   | 0       |
+|     add_ln95_8_fu_1176_p2                                                            |     |        | add_ln95_8                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U75                                                           | 4   |        | mul_ln95_10                   | mul       | auto                   | 0       |
+|     add_ln95_9_fu_1206_p2                                                            |     |        | add_ln95_9                    | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U76                                                           | 4   |        | mul_ln95_11                   | mul       | auto                   | 0       |
+|     add_ln95_10_fu_1229_p2                                                           |     |        | add_ln95_10                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U77                                                           | 4   |        | mul_ln95_12                   | mul       | auto                   | 0       |
+|     add_ln95_11_fu_1259_p2                                                           |     |        | add_ln95_11                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U78                                                           | 4   |        | mul_ln95_13                   | mul       | auto                   | 0       |
+|     add_ln95_12_fu_1282_p2                                                           |     |        | add_ln95_12                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U79                                                           | 4   |        | mul_ln95_14                   | mul       | auto                   | 0       |
+|     add_ln95_13_fu_1312_p2                                                           |     |        | add_ln95_13                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U80                                                           | 4   |        | mul_ln95_15                   | mul       | auto                   | 0       |
+|     add_ln95_14_fu_1335_p2                                                           |     |        | add_ln95_14                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U81                                                           | 4   |        | mul_ln95_16                   | mul       | auto                   | 0       |
+|     add_ln95_15_fu_1365_p2                                                           |     |        | add_ln95_15                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U82                                                           | 4   |        | mul_ln95_17                   | mul       | auto                   | 0       |
+|     add_ln95_16_fu_1388_p2                                                           |     |        | add_ln95_16                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U83                                                           | 4   |        | mul_ln95_18                   | mul       | auto                   | 0       |
+|     add_ln95_17_fu_1418_p2                                                           |     |        | add_ln95_17                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U84                                                           | 4   |        | mul_ln95_19                   | mul       | auto                   | 0       |
+|     add_ln95_18_fu_1441_p2                                                           |     |        | add_ln95_18                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U85                                                           | 4   |        | mul_ln95_20                   | mul       | auto                   | 0       |
+|     add_ln95_19_fu_1471_p2                                                           |     |        | add_ln95_19                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U86                                                           | 4   |        | mul_ln95_21                   | mul       | auto                   | 0       |
+|     add_ln95_20_fu_1494_p2                                                           |     |        | add_ln95_20                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U87                                                           | 4   |        | mul_ln95_22                   | mul       | auto                   | 0       |
+|     add_ln95_21_fu_1524_p2                                                           |     |        | add_ln95_21                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U88                                                           | 4   |        | mul_ln95_23                   | mul       | auto                   | 0       |
+|     add_ln95_22_fu_1547_p2                                                           |     |        | add_ln95_22                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U89                                                           | 4   |        | mul_ln95_24                   | mul       | auto                   | 0       |
+|     add_ln95_23_fu_1577_p2                                                           |     |        | add_ln95_23                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U90                                                           | 4   |        | mul_ln95_25                   | mul       | auto                   | 0       |
+|     add_ln95_24_fu_1600_p2                                                           |     |        | add_ln95_24                   | add       | fabric                 | 0       |
+|     mul_32s_32s_48_1_1_U91                                                           | 4   |        | mul_ln95_26                   | mul       | auto                   | 0       |
+|     add_ln95_25_fu_1639_p2                                                           |     |        | add_ln95_25                   | add       | fabric                 | 0       |
++--------------------------------------------------------------------------------------+-----+--------+-------------------------------+-----------+------------------------+---------+
+
+
+================================================================
+== Storage Report
+================================================================
++------------------------------------------------------------------+--------------+------+------+------+--------+----------------------+------+---------+------------------+
+| Name                                                             | Usage        | Type | BRAM | URAM | Pragma | Variable             | Impl | Latency | Bitwidth, Depth, |
+|                                                                  |              |      |      |      |        |                      |      |         | Banks            |
++------------------------------------------------------------------+--------------+------+------+------+--------+----------------------+------+---------+------------------+
+| + convolution2d                                                  |              |      | 54   | 0    |        |                      |      |         |                  |
+|  + convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s |              |      | 54   | 0    |        |                      |      |         |                  |
+|    local_input_layer_U                                           | ram_2p array |      | 2    |      |        | local_input_layer    | auto | 1       | 32, 121, 1       |
+|    local_input_layer_1_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_1  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_2_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_2  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_3_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_3  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_4_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_4  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_5_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_5  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_6_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_6  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_7_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_7  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_8_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_8  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_9_U                                         | ram_2p array |      | 2    |      |        | local_input_layer_9  | auto | 1       | 32, 121, 1       |
+|    local_input_layer_10_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_10 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_11_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_11 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_12_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_12 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_13_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_13 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_14_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_14 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_15_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_15 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_16_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_16 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_17_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_17 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_18_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_18 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_19_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_19 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_20_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_20 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_21_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_21 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_22_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_22 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_23_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_23 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_24_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_24 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_25_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_25 | auto | 1       | 32, 121, 1       |
+|    local_input_layer_26_U                                        | ram_2p array |      | 2    |      |        | local_input_layer_26 | auto | 1       | 32, 121, 1       |
+|    local_weights_U                                               | ram_1p array |      |      |      |        | local_weights        | auto | 1       | 32, 4, 1         |
+|    local_weights_1_U                                             | ram_1p array |      |      |      |        | local_weights_1      | auto | 1       | 32, 4, 1         |
+|    local_weights_2_U                                             | ram_1p array |      |      |      |        | local_weights_2      | auto | 1       | 32, 4, 1         |
+|    local_weights_3_U                                             | ram_1p array |      |      |      |        | local_weights_3      | auto | 1       | 32, 4, 1         |
+|    local_weights_4_U                                             | ram_1p array |      |      |      |        | local_weights_4      | auto | 1       | 32, 4, 1         |
+|    local_weights_5_U                                             | ram_1p array |      |      |      |        | local_weights_5      | auto | 1       | 32, 4, 1         |
+|    local_weights_6_U                                             | ram_1p array |      |      |      |        | local_weights_6      | auto | 1       | 32, 4, 1         |
+|    local_weights_7_U                                             | ram_1p array |      |      |      |        | local_weights_7      | auto | 1       | 32, 4, 1         |
+|    local_weights_8_U                                             | ram_1p array |      |      |      |        | local_weights_8      | auto | 1       | 32, 4, 1         |
+|    local_weights_9_U                                             | ram_1p array |      |      |      |        | local_weights_9      | auto | 1       | 32, 4, 1         |
+|    local_weights_10_U                                            | ram_1p array |      |      |      |        | local_weights_10     | auto | 1       | 32, 4, 1         |
+|    local_weights_11_U                                            | ram_1p array |      |      |      |        | local_weights_11     | auto | 1       | 32, 4, 1         |
+|    local_weights_12_U                                            | ram_1p array |      |      |      |        | local_weights_12     | auto | 1       | 32, 4, 1         |
+|    local_weights_13_U                                            | ram_1p array |      |      |      |        | local_weights_13     | auto | 1       | 32, 4, 1         |
+|    local_weights_14_U                                            | ram_1p array |      |      |      |        | local_weights_14     | auto | 1       | 32, 4, 1         |
+|    local_weights_15_U                                            | ram_1p array |      |      |      |        | local_weights_15     | auto | 1       | 32, 4, 1         |
+|    local_weights_16_U                                            | ram_1p array |      |      |      |        | local_weights_16     | auto | 1       | 32, 4, 1         |
+|    local_weights_17_U                                            | ram_1p array |      |      |      |        | local_weights_17     | auto | 1       | 32, 4, 1         |
+|    local_weights_18_U                                            | ram_1p array |      |      |      |        | local_weights_18     | auto | 1       | 32, 4, 1         |
+|    local_weights_19_U                                            | ram_1p array |      |      |      |        | local_weights_19     | auto | 1       | 32, 4, 1         |
+|    local_weights_20_U                                            | ram_1p array |      |      |      |        | local_weights_20     | auto | 1       | 32, 4, 1         |
+|    local_weights_21_U                                            | ram_1p array |      |      |      |        | local_weights_21     | auto | 1       | 32, 4, 1         |
+|    local_weights_22_U                                            | ram_1p array |      |      |      |        | local_weights_22     | auto | 1       | 32, 4, 1         |
+|    local_weights_23_U                                            | ram_1p array |      |      |      |        | local_weights_23     | auto | 1       | 32, 4, 1         |
+|    local_weights_24_U                                            | ram_1p array |      |      |      |        | local_weights_24     | auto | 1       | 32, 4, 1         |
+|    local_weights_25_U                                            | ram_1p array |      |      |      |        | local_weights_25     | auto | 1       | 32, 4, 1         |
+|    local_weights_26_U                                            | ram_1p array |      |      |      |        | local_weights_26     | auto | 1       | 32, 4, 1         |
++------------------------------------------------------------------+--------------+------+------+------+--------+----------------------+------+---------+------------------+
+
+
+================================================================
+== Pragma Report
+================================================================
+* Valid Pragma Syntax
++--------------+-----------+-----------------------------------------------+
+| Type         | Options   | Location                                      |
++--------------+-----------+-----------------------------------------------+
+| LOOP_FLATTEN |           | src/convolution.hpp:90 in convolution2d_optim |
+| PIPELINE     |           | src/convolution.hpp:91 in convolution2d_optim |
+| UNROLL       | factor=16 | src/convolution.hpp:92 in convolution2d_optim |
++--------------+-----------+-----------------------------------------------+
+
+

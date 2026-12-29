@@ -1,0 +1,81 @@
+<xilinx:hls_fe_msgs>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/convolution.hpp:90:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="convolution2d_optim" ARG_PragmaIsValid="1" ARG_PragmaType="loop_flatten" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/convolution.hpp:91:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="convolution2d_optim" ARG_PragmaIsValid="1" ARG_PragmaType="pipeline" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="src/convolution.hpp:92:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaFunction="convolution2d_optim" ARG_PragmaIsValid="1" ARG_PragmaOptions="factor=16" ARG_PragmaType="unroll" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_VERBOSE_DUMP" msg_id="207-5471" msg_severity="WARNING" msg_loc="directive:1:9" msg_body="HLS pragma dump">
+        <args ARG_PragmaContext="directive" ARG_PragmaFunction="convolution2d" ARG_PragmaIsValid="1" ARG_PragmaOptions="name=convolution2d" ARG_PragmaType="top" ClangWarningOption="dump-hls-pragmas"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-359" msg_severity="INFO" msg_loc="src/convolution.hpp:49:0" msg_body="Unrolling loop 'loop_input_depth' (src/convolution.hpp:89:13) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;': changing partial unrolling into complete unrolling since the unrolling factor (=3) is no less than the loop trip count (=3).">
+        <args Factor="3" LoopLoc="src/convolution.hpp:89:13" LoopName="loop_input_depth" TripCount="3"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/convolution.hpp:49:0" msg_body="Unrolling loop 'loop_input_depth' (src/convolution.hpp:89:13) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;' completely with a factor of 3">
+        <args Factor="3" LoopLoc="src/convolution.hpp:89:13" LoopName="loop_input_depth"/>
+    </msg>
+    <msg msg_groups="PRAGMA_PIPELINE" msg_id="214-189" msg_severity="WARNING" msg_loc="src/convolution.hpp:49:0" msg_body="Pipeline directive for loop 'loop_input_depth' (src/convolution.hpp:89:13) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;' has been removed because the loop is unrolled completely">
+        <args LoopLoc="src/convolution.hpp:89:13" LoopName="loop_input_depth"/>
+    </msg>
+    <msg msg_groups="PRAGMA_AGGREGATE" msg_id="214-241" msg_severity="INFO" msg_loc="src/convolution.cpp:4:0" msg_body="Aggregating bram variable 'weights' with compact=bit mode in 32-bits">
+        <args AggregateTypeName="compact=bit" Bitwidth="32" HwTyName="bram" Name="weights"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/convolution.hpp:84:9" msg_body="Loop 'loop_kernel_line' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="loop_kernel_line"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-291" msg_severity="INFO" msg_loc="src/convolution.hpp:86:11" msg_body="Loop 'loop_kernel_column' is marked as complete unroll implied by the pipeline pragma">
+        <args LoopName="loop_kernel_column"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/convolution.hpp:49:0" msg_body="Unrolling loop 'loop_kernel_line' (src/convolution.hpp:84:9) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;' completely with a factor of 3">
+        <args Factor="3" LoopLoc="src/convolution.hpp:84:9" LoopName="loop_kernel_line"/>
+    </msg>
+    <msg msg_groups="PRAGMA_UNROLL" msg_id="214-186" msg_severity="INFO" msg_loc="src/convolution.hpp:49:0" msg_body="Unrolling loop 'loop_kernel_column' (src/convolution.hpp:86:11) in function 'convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;' completely with a factor of 3">
+        <args Factor="3" LoopLoc="src/convolution.hpp:86:11" LoopName="loop_kernel_column"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="array_partition dim=1 type=cyclic factor=3 variable=local_input_layer 1 convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt; src/convolution.hpp:51:8 local_input_layer">
+        <args PragmaFunction="convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;" PragmaIsAuto="1" PragmaOptions="dim=1 type=cyclic factor=3 variable=local_input_layer" PragmaType="array_partition" VarName="local_input_layer" varLoc="src/convolution.hpp:51:8"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="Inferring pragma 'array_partition type=cyclic factor=3 dim=1' for array 'local_input_layer' due to pipeline pragma">
+        <args Dim="1" Factor="3" Mode="cyclic" Name="local_input_layer" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="array_partition dim=3 type=complete  variable=local_input_layer 1 convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt; src/convolution.hpp:51:8 local_input_layer">
+        <args PragmaFunction="convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;" PragmaIsAuto="1" PragmaOptions="dim=3 type=complete  variable=local_input_layer" PragmaType="array_partition" VarName="local_input_layer" varLoc="src/convolution.hpp:51:8"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="Inferring pragma 'array_partition type=complete dim=3' for array 'local_input_layer' due to pipeline pragma">
+        <args Dim="3" Mode="complete" Name="local_input_layer" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="array_partition dim=2 type=cyclic factor=3 variable=local_input_layer 1 convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt; src/convolution.hpp:51:8 local_input_layer">
+        <args PragmaFunction="convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;" PragmaIsAuto="1" PragmaOptions="dim=2 type=cyclic factor=3 variable=local_input_layer" PragmaType="array_partition" VarName="local_input_layer" varLoc="src/convolution.hpp:51:8"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="Inferring pragma 'array_partition type=cyclic factor=3 dim=2' for array 'local_input_layer' due to pipeline pragma">
+        <args Dim="2" Factor="3" Mode="cyclic" Name="local_input_layer" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="array_partition dim=3 type=complete  variable=local_weights 1 convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt; src/convolution.hpp:52:8 local_weights">
+        <args PragmaFunction="convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;" PragmaIsAuto="1" PragmaOptions="dim=3 type=complete  variable=local_weights" PragmaType="array_partition" VarName="local_weights" varLoc="src/convolution.hpp:52:8"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="Inferring pragma 'array_partition type=complete dim=3' for array 'local_weights' due to pipeline pragma">
+        <args Dim="3" Mode="complete" Name="local_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="array_partition dim=2 type=complete  variable=local_weights 1 convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt; src/convolution.hpp:52:8 local_weights">
+        <args PragmaFunction="convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;" PragmaIsAuto="1" PragmaOptions="dim=2 type=complete  variable=local_weights" PragmaType="array_partition" VarName="local_weights" varLoc="src/convolution.hpp:52:8"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="Inferring pragma 'array_partition type=complete dim=2' for array 'local_weights' due to pipeline pragma">
+        <args Dim="2" Mode="complete" Name="local_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="AUTOMATION_VERBOSE_PASSED" msg_id="214-335" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="array_partition dim=4 type=complete  variable=local_weights 1 convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt; src/convolution.hpp:52:8 local_weights">
+        <args PragmaFunction="convolution2d_optim&lt;32, 32, 3, 4, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt;, ap_fixed&lt;32, 16, (ap_q_mode)5, (ap_o_mode)3, 0&gt; &gt;" PragmaIsAuto="1" PragmaOptions="dim=4 type=complete  variable=local_weights" PragmaType="array_partition" VarName="local_weights" varLoc="src/convolution.hpp:52:8"/>
+    </msg>
+    <msg msg_groups="AUTOMATION PRAGMA_MISC" msg_id="214-270" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="Inferring pragma 'array_partition type=complete dim=4' for array 'local_weights' due to pipeline pragma">
+        <args Dim="4" Mode="complete" Name="local_weights" PragmaType="array_partition"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="src/convolution.hpp:51:8" msg_body="Applying array_partition to 'local_input_layer': Cyclic partitioning with factor 3 on dimension 1. Cyclic partitioning with factor 3 on dimension 2. Complete partitioning on dimension 3.">
+        <args Dim="islist 1 2 3" Factor="islist 3 3" Mode="islist Cyclic Cyclic Complete" UOName="local_input_layer"/>
+    </msg>
+    <msg msg_groups="PRAGMA_MISC" msg_id="214-248" msg_severity="INFO" msg_loc="src/convolution.hpp:52:8" msg_body="Applying array_partition to 'local_weights': Complete partitioning on dimension 2. Complete partitioning on dimension 3. Complete partitioning on dimension 4.">
+        <args Dim="islist 2 3 4" Mode="islist Complete Complete Complete" UOName="local_weights"/>
+    </msg>
+</xilinx:hls_fe_msgs>
+

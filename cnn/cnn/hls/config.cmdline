@@ -1,0 +1,3 @@
+relativeroot=C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn
+original_argv=-c --mode hls --config C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\cnn\hls_config.cfg --work_dir cnn 
+

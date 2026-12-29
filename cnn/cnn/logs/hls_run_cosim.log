@@ -1,0 +1,44 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn'.
+INFO: [HLS 200-1611] Setting target device to 'xa7z020-clg484-1I'
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg
+WARNING: [HLS 200-2001] file not found 'C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp' see [hls] from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/cnn.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/cnn.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/cnn.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/cnn.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/convolution.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/dense.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/dense.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/layer.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/layer.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/max_pooling.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/max_pooling.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(17)
+WARNING: [HLS 200-40] Cannot find test bench file 'C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp'
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding test bench file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=predict' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7z020clg484-1I' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(1)
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'clock_uncertainty=13%' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 1.3ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=1' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.enable_auto_rewind=0' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(9)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/vitis-comp.json
+ERROR: [COSIM 212-41] C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp is not found.
+WARNING: [COSIM 212-42] Please make sure test bench files are set correctly in Vitis HLS project tcl.
+ERROR: [COSIM 212-5] *** C/RTL co-simulation file generation failed. ***
+ERROR: [COSIM 212-4] *** C/RTL co-simulation finished: FAIL ***
+ERROR: 3
+INFO: [HLS 200-112] Total CPU user time: 1 seconds. Total CPU system time: 3 seconds. Total elapsed time: 5.491 seconds; peak allocated memory: 197.633 MB.

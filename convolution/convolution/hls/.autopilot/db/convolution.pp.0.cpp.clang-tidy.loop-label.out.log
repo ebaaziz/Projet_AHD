@@ -1,0 +1,55 @@
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:2269:5: warning: Added loop label VITIS_LOOP_676_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_676_1: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:2269:5: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:2283:5: warning: Added loop label VITIS_LOOP_690_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_690_1: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:2283:5: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:2297:5: warning: Added loop label VITIS_LOOP_704_1:   [xilinx-label-all-loops]
+    for (unsigned i = low; i != high+1; ++i) {
+    ^~~
+    VITIS_LOOP_704_1: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:2297:5: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:4253:7: warning: Added loop label VITIS_LOOP_1248_1:   [xilinx-label-all-loops]
+      for (i = 0; i < __N - 1; ++i) {
+      ^~~
+      VITIS_LOOP_1248_1: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:4253:7: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6254:1: warning: Added loop label VITIS_LOOP_54_1:   [xilinx-label-all-loops]
+for(int i = 0; i<height; i++){
+^~~
+VITIS_LOOP_54_1: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6254:1: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6255:3: warning: Added loop label VITIS_LOOP_55_2:   [xilinx-label-all-loops]
+  for(int j = 0; j<width; j++){
+  ^~~
+  VITIS_LOOP_55_2: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6255:3: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6256:5: warning: Added loop label VITIS_LOOP_56_3:   [xilinx-label-all-loops]
+    for(int k = 0; k<indepth; k++){
+    ^~~
+    VITIS_LOOP_56_3: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6256:5: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6262:1: warning: Added loop label VITIS_LOOP_62_4:   [xilinx-label-all-loops]
+for(int i = 0; i<outdepth; i++){
+^~~
+VITIS_LOOP_62_4: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6262:1: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6263:3: warning: Added loop label VITIS_LOOP_63_5:   [xilinx-label-all-loops]
+  for(int j = 0; j<indepth; j++){
+  ^~~
+  VITIS_LOOP_63_5: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6263:3: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6264:5: warning: Added loop label VITIS_LOOP_64_6:   [xilinx-label-all-loops]
+    for(int k = 0; k<3; k++){
+    ^~~
+    VITIS_LOOP_64_6: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6264:5: note: FIX-IT applied suggested code changes
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6265:7: warning: Added loop label VITIS_LOOP_65_7:   [xilinx-label-all-loops]
+      for(int l = 0; l<3; l++){
+      ^~~
+      VITIS_LOOP_65_7: 
+C:\TPs_5A\Projet_AHD\lab2_AHD-1\lab2_AHD\convolution\convolution\hls\.autopilot\db\convolution.pp.0.cpp:6265:7: note: FIX-IT applied suggested code changes

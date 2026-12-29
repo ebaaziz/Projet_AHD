@@ -1,0 +1,582 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg
+WARNING: [HLS 200-2001] file not found 'C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp' see [hls] from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/cnn.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/cnn.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/cnn.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/cnn.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/convolution.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/dense.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/dense.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/layer.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/layer.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/max_pooling.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/max_pooling.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(17)
+WARNING: [HLS 200-40] Cannot find test bench file 'C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp'
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding test bench file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=predict' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7z020clg484-1I' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7z020-clg484-1I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'clock_uncertainty=13%' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 1.3ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=1' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.enable_auto_rewind=0' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(9)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/vitis-comp.json
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 3 seconds. Elapsed time: 5.663 seconds; current allocated memory: 138.789 MB.
+INFO: [HLS 200-10] Analyzing design file 'src/cnn.cpp' ... 
+WARNING: [HLS 207-1016] unknown warning group '-Wmisleading-indentation', ignored (C:/Xilinx/2025.1/Vitis/common/technology/autopilot/etc/hls_sqrt_apfixed.h:16:34)
+WARNING: [HLS 207-5292] unused parameter 'fn' (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:165:21)
+WARNING: [HLS 207-5292] unused parameter 'args' (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:165:35)
+WARNING: [HLS 207-5292] unused parameter 'fn' (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:182:17)
+WARNING: [HLS 207-5292] unused parameter 'args' (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:182:31)
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 34.953 seconds; current allocated memory: 146.629 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 252 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 2,394 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,556 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,426 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,388 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,320 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,320 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,343 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,366 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,475 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,429 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,320 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,320 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,320 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,353 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,691 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/hls/syn/report/csynth_design_size.rpt:2)
+WARNING: [HLS 214-273] In function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:92:0)
+WARNING: [HLS 214-273] In function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:92:0)
+WARNING: [HLS 214-273] In function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:92:0)
+WARNING: [HLS 214-273] In function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:92:0)
+WARNING: [HLS 214-273] In function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:92:0)
+WARNING: [HLS 214-273] In function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)', Pragma conflict happens on 'INLINE' and DATAFLOW pragmas: Inline into dataflow region may break the canonical form (C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h:92:0)
+INFO: [HLS 214-131] Inlining function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)' into 'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src/cnn.hpp:135:13)
+INFO: [HLS 214-131] Inlining function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)' into 'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src/cnn.hpp:137:13)
+INFO: [HLS 214-131] Inlining function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)' into 'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src/cnn.hpp:139:13)
+INFO: [HLS 214-131] Inlining function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)' into 'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src/cnn.hpp:143:13)
+INFO: [HLS 214-131] Inlining function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)' into 'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src/cnn.hpp:149:13)
+INFO: [HLS 214-131] Inlining function 'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)' into 'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)' (src/cnn.hpp:151:13)
+INFO: [HLS 214-131] Inlining function 'exp_reduce_::exp(float)' into 'hls::exp(float)' (C:\scratch\2025.1\hls_product\640\2025.1\src\shared\hls\clib\hlsmath\src\c++\expfloat.cpp:17:9)
+INFO: [HLS 214-131] Inlining function 'hls::exp(float)' into 'float activation_exp<float>(float)' (src/layer.hpp:13:9)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_234_7' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:234:33)
+INFO: [HLS 214-291] Loop 'VITIS_LOOP_286_12' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:286:34)
+INFO: [HLS 214-188] Unrolling loop 'loop_input_depth' (src/convolution.hpp:227:13) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' partially with a factor of 2 (src/convolution.hpp:170:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_234_7' (src/convolution.hpp:234:33) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' completely with a factor of 4 (src/convolution.hpp:170:0)
+INFO: [HLS 214-188] Unrolling loop 'loop_input_depth' (src/convolution.hpp:227:13) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' partially with a factor of 2 (src/convolution.hpp:170:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_234_7' (src/convolution.hpp:234:33) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' completely with a factor of 4 (src/convolution.hpp:170:0)
+INFO: [HLS 214-186] Unrolling loop 'VITIS_LOOP_286_12' (src/convolution.hpp:286:34) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' completely with a factor of 4 (src/convolution.hpp:170:0)
+INFO: [HLS 214-178] Inlining function 'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)' into 'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)' (src/convolution.hpp:170:0)
+INFO: [HLS 214-178] Inlining function 'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)' into 'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)' (src/convolution.hpp:170:0)
+INFO: [HLS 214-178] Inlining function 'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)' into 'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)' (src/convolution.hpp:170:0)
+INFO: [HLS 214-178] Inlining function 'float activation_relu<float>(float)' into 'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)' (src/dense.hpp:70:0)
+INFO: [HLS 214-178] Inlining function 'float activation_exp<float>(float)' into 'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)' (src/dense.hpp:99:0)
+INFO: [HLS 214-241] Aggregating bram variable 'layer_dense2_weights' with compact=bit mode in 16-bits (src/cnn.cpp:9:0)
+INFO: [HLS 214-241] Aggregating bram variable 'layer_dense1_weights' with compact=bit mode in 16-bits
+INFO: [HLS 214-241] Aggregating bram variable 'layer_conv3_weights' with compact=bit mode in 16-bits
+INFO: [HLS 214-241] Aggregating bram variable 'layer_conv2_weights' with compact=bit mode in 16-bits
+INFO: [HLS 214-241] Aggregating bram variable 'layer_conv1_weights' with compact=bit mode in 16-bits (src/cnn.cpp:9:0)
+INFO: [HLS 214-241] Aggregating bram variable 'image' with compact=bit mode in 32-bits
+INFO: [HLS 214-376] automatically set the pipeline for Loop< unknown> at  
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_126_4> at src/dense.hpp:126:21 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_89_3> at src/dense.hpp:89:20 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_245_8> at src/convolution.hpp:245:27 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_216_6> at src/convolution.hpp:216:27 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_297_13> at src/convolution.hpp:297:28 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_269_11> at src/convolution.hpp:269:28 
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 13.54 seconds; current allocated memory: 148.906 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.009 seconds; current allocated memory: 148.906 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.154 seconds; current allocated memory: 156.574 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+WARNING: [SYNCHK 200-23] src/dense.hpp:79: variable-indexed range selection may cause suboptimal QoR.
+INFO: [SYNCHK 200-10] 0 error(s), 1 warning(s).
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.179 seconds; current allocated memory: 161.223 MB.
+WARNING: [HLS 200-805] An internal stream 'image_stream' (src/cnn.hpp:123) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'result_stream' (src/cnn.hpp:131) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'dense1_stream' (src/cnn.hpp:130) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'max3_stream' (src/cnn.hpp:129) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'conv3_stream' (src/cnn.hpp:128) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'max2_stream' (src/cnn.hpp:127) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'conv2_stream' (src/cnn.hpp:126) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'max1_stream' (src/cnn.hpp:125) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+WARNING: [HLS 200-805] An internal stream 'conv1_stream' (src/cnn.hpp:124) with default size can result in deadlock. Please consider resizing the stream using the directive 'set_directive_stream' or the 'HLS stream' pragma.
+INFO: [XFORM 203-712] Applying dataflow to function 'KPN' (src/cnn.hpp:94:43), detected/extracted 8 process function(s): 
+	 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-712] Applying dataflow to function 'predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' (src/cnn.hpp:104:1), detected/extracted 3 process function(s): 
+	 'array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+	 'KPN'
+	 'stream_to_array<10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-712] Applying dataflow to function 'predict' (src/cnn.cpp:3:1), detected/extracted 1 process function(s): 
+	 'predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/max_pooling.hpp:81:9) to (src/max_pooling.hpp:94:46) in function 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/max_pooling.hpp:81:9) to (src/max_pooling.hpp:94:46) in function 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/max_pooling.hpp:81:9) to (src/max_pooling.hpp:94:46) in function 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:82:9) to (src/dense.hpp:81:22) in function 'dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:76:29) to (src/dense.hpp:81:22) in function 'dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 10 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:89:29) to (src/dense.hpp:89:20) in function 'dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 9 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:111:9) to (src/dense.hpp:110:23) in function 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:105:30) to (src/dense.hpp:110:23) in function 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 10 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:120:9) to (src/dense.hpp:119:21) in function 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 3 basic blocks.
+INFO: [XFORM 203-401] Performing if-conversion on hyperblock from (src/dense.hpp:126:30) to (src/dense.hpp:126:21) in function 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'... converting 7 basic blocks.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.888 seconds; current allocated memory: 186.363 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_78_2'(src/max_pooling.hpp:78:20) and 'VITIS_LOOP_80_3'(src/max_pooling.hpp:80:21) in function 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_76_1'(src/max_pooling.hpp:76:19) and 'VITIS_LOOP_78_2'(src/max_pooling.hpp:78:20) in function 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_78_2'(src/max_pooling.hpp:78:20) and 'VITIS_LOOP_80_3'(src/max_pooling.hpp:80:21) in function 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_76_1'(src/max_pooling.hpp:76:19) and 'VITIS_LOOP_78_2'(src/max_pooling.hpp:78:20) in function 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_78_2'(src/max_pooling.hpp:78:20) and 'VITIS_LOOP_80_3'(src/max_pooling.hpp:80:21) in function 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_76_1'(src/max_pooling.hpp:76:19) and 'VITIS_LOOP_78_2'(src/max_pooling.hpp:78:20) in function 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_76_1'(src/dense.hpp:76:20) and 'VITIS_LOOP_81_2'(src/dense.hpp:81:22) in function 'dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_105_1'(src/dense.hpp:105:21) and 'VITIS_LOOP_110_2'(src/dense.hpp:110:23) in function 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_190_2'(src/convolution.hpp:190:21) and 'VITIS_LOOP_191_3'(src/convolution.hpp:191:23) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_189_1'(src/convolution.hpp:189:19) and 'VITIS_LOOP_190_2'(src/convolution.hpp:190:21) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_202_4'(src/convolution.hpp:202:23) and 'VITIS_LOOP_203_5'(src/convolution.hpp:203:25) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'loop_kernel_column'(src/convolution.hpp:224:11) and 'loop_input_depth'(src/convolution.hpp:227:13) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'loop_kernel_line'(src/convolution.hpp:222:9) and 'loop_kernel_column'(src/convolution.hpp:224:11) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_190_2'(src/convolution.hpp:190:21) and 'VITIS_LOOP_191_3'(src/convolution.hpp:191:23) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_189_1'(src/convolution.hpp:189:19) and 'VITIS_LOOP_190_2'(src/convolution.hpp:190:21) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_255_9'(src/convolution.hpp:255:23) and 'VITIS_LOOP_256_10'(src/convolution.hpp:256:26) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'loop_kernel_column_1'(src/convolution.hpp:277:11) and 'loop_input_depth_1'(src/convolution.hpp:280:13) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'loop_kernel_line_1'(src/convolution.hpp:275:9) and 'loop_kernel_column_1'(src/convolution.hpp:277:11) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_190_2'(src/convolution.hpp:190:21) and 'VITIS_LOOP_191_3'(src/convolution.hpp:191:23) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_189_1'(src/convolution.hpp:189:19) and 'VITIS_LOOP_190_2'(src/convolution.hpp:190:21) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_202_4'(src/convolution.hpp:202:23) and 'VITIS_LOOP_203_5'(src/convolution.hpp:203:25) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'loop_kernel_column'(src/convolution.hpp:224:11) and 'loop_input_depth'(src/convolution.hpp:227:13) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'loop_kernel_line'(src/convolution.hpp:222:9) and 'loop_kernel_column'(src/convolution.hpp:224:11) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_37_2'(src/layer.hpp:37:20) and 'VITIS_LOOP_38_3'(src/layer.hpp:38:21) in function 'array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_36_1'(src/layer.hpp:36:19) and 'VITIS_LOOP_37_2'(src/layer.hpp:37:20) in function 'array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_78_2' (src/max_pooling.hpp:78:20) in function 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_76_1' (src/max_pooling.hpp:76:19) in function 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_78_2' (src/max_pooling.hpp:78:20) in function 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_76_1' (src/max_pooling.hpp:76:19) in function 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_78_2' (src/max_pooling.hpp:78:20) in function 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_76_1' (src/max_pooling.hpp:76:19) in function 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_76_1' (src/dense.hpp:76:20) in function 'dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_105_1' (src/dense.hpp:105:21) in function 'dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_190_2' (src/convolution.hpp:190:21) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_189_1' (src/convolution.hpp:189:19) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_202_4' (src/convolution.hpp:202:23) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'loop_kernel_column' (src/convolution.hpp:224:11) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'loop_kernel_line' (src/convolution.hpp:222:9) in function 'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_190_2' (src/convolution.hpp:190:21) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_189_1' (src/convolution.hpp:189:19) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_255_9' (src/convolution.hpp:255:23) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'loop_kernel_column_1' (src/convolution.hpp:277:11) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'loop_kernel_line_1' (src/convolution.hpp:275:9) in function 'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_190_2' (src/convolution.hpp:190:21) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_189_1' (src/convolution.hpp:189:19) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_202_4' (src/convolution.hpp:202:23) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'loop_kernel_column' (src/convolution.hpp:224:11) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'loop_kernel_line' (src/convolution.hpp:222:9) in function 'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_37_2' (src/layer.hpp:37:20) in function 'array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_36_1' (src/layer.hpp:36:19) in function 'array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 6.285 seconds; current allocated memory: 291.223 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'predict' ...
+WARNING: [SYN 201-103] Legalizing function name 'array_to_stream<32, 32, 3, ap_fixed<32, 16, 5, 3, 0> >' to 'array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_stream<32,32,3,32,ap_fixed,ap_fixed<16,2,5,3,0>>' to 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, 5, 3, 0> >' to 'max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_stream<15,15,32,64,ap_fixed,ap_fixed<16,2,5,3,0>>' to 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, 5, 3, 0> >' to 'max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_stream<6,6,64,64,ap_fixed,ap_fixed<16,2,5,3,0>>' to 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, 5, 3, 0> >' to 'max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'dense_stream<256, 64, ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >' to 'dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'dense_normal_stream<64,10,ap_fixed,ap_fixed<16,2,5,3,0>>' to 'dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'stream_to_array<10, ap_fixed<32, 16, 5, 3, 0> >' to 'stream_to_array_10_ap_fixed_32_16_5_3_0_s'.
+WARNING: [SYN 201-103] Legalizing function name 'predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >' to 'predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'VITIS_LOOP_255_9_VITIS_LOOP_256_10' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'loop_kernel_line_1_loop_kernel_column_1_loop_input_depth_1' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'VITIS_LOOP_202_4_VITIS_LOOP_203_5' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'loop_kernel_line_loop_kernel_column_loop_input_depth' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'VITIS_LOOP_202_4_VITIS_LOOP_203_5' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+WARNING: [HLS 200-1842] Cannot implement Loop 'loop_kernel_line_loop_kernel_column_loop_input_depth' as flushable pipeline because there are more than one loop in the function. Changing pipeline style specification to 'style=stp'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_36_1_VITIS_LOOP_37_2_VITIS_LOOP_38_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_36_1_VITIS_LOOP_37_2_VITIS_LOOP_38_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.654 seconds; current allocated memory: 296.293 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.036 seconds; current allocated memory: 297.578 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_255_9_VITIS_LOOP_256_10'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_269_11'.
+INFO: [SCHED 204-61] Pipelining loop 'loop_kernel_line_1_loop_kernel_column_1_loop_input_depth_1'.
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_1_loop_kernel_column_1_loop_input_depth_1'): Unable to schedule 'load' operation 16 bit ('layer_conv1_weights_load_1', src/convolution.hpp:287) on array 'layer_conv1_weights' due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'layer_conv1_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_297_13'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3'
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_255_9_VITIS_LOOP_256_10'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_269_11'
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 2, Depth = 14, loop 'loop_kernel_line_1_loop_kernel_column_1_loop_input_depth_1'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_297_13'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.837 seconds; current allocated memory: 301.359 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'cache' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.087 seconds; current allocated memory: 301.668 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 4, loop 'VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.123 seconds; current allocated memory: 302.125 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 302.293 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_202_4_VITIS_LOOP_203_5'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_216_6'.
+INFO: [SCHED 204-61] Pipelining loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'.
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'): Unable to schedule 'load' operation 16 bit ('layer_conv2_weights_load_2', src/convolution.hpp:235) on array 'layer_conv2_weights' due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'layer_conv2_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'): Unable to schedule 'load' operation 16 bit ('layer_conv2_weights_load_5', src/convolution.hpp:235) on array 'layer_conv2_weights' due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'layer_conv2_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'): Unable to schedule 'load' operation 16 bit ('layer_conv2_weights_load_7', src/convolution.hpp:235) on array 'layer_conv2_weights' due to limited memory ports (II = 3). Please consider using a memory core with more ports or partitioning the array 'layer_conv2_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_245_8'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3'
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_202_4_VITIS_LOOP_203_5'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_216_6'
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 4, Depth = 15, loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_245_8'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.816 seconds; current allocated memory: 305.418 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'cache' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.101 seconds; current allocated memory: 305.719 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 4, loop 'VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.124 seconds; current allocated memory: 306.219 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.03 seconds; current allocated memory: 306.574 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_202_4_VITIS_LOOP_203_5'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_216_6'.
+INFO: [SCHED 204-61] Pipelining loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'.
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'): Unable to schedule 'load' operation 16 bit ('layer_conv3_weights_load_2', src/convolution.hpp:235) on array 'layer_conv3_weights' due to limited memory ports (II = 1). Please consider using a memory core with more ports or partitioning the array 'layer_conv3_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'): Unable to schedule 'load' operation 16 bit ('layer_conv3_weights_load_5', src/convolution.hpp:235) on array 'layer_conv3_weights' due to limited memory ports (II = 2). Please consider using a memory core with more ports or partitioning the array 'layer_conv3_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+WARNING: [HLS 200-885] The II Violation in module 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s' (loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'): Unable to schedule 'load' operation 16 bit ('layer_conv3_weights_load_7', src/convolution.hpp:235) on array 'layer_conv3_weights' due to limited memory ports (II = 3). Please consider using a memory core with more ports or partitioning the array 'layer_conv3_weights'.
+Resolution: For help on HLS 200-885 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-885.html
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_245_8'.
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_189_1_VITIS_LOOP_190_2_VITIS_LOOP_191_3'
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 1, Depth = 2, loop 'VITIS_LOOP_202_4_VITIS_LOOP_203_5'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_216_6'
+INFO: [HLS 200-1470] Pipelining result : Target II = 1, Final II = 4, Depth = 14, loop 'loop_kernel_line_loop_kernel_column_loop_input_depth'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 3, loop 'VITIS_LOOP_245_8'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.768 seconds; current allocated memory: 309.809 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+WARNING: [BIND 205-102] The specified resource core for memory 'cache' will be ignored if a simpler one can be used.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.1 seconds; current allocated memory: 310.121 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 4, loop 'VITIS_LOOP_76_1_VITIS_LOOP_78_2_VITIS_LOOP_80_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.118 seconds; current allocated memory: 310.355 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.031 seconds; current allocated memory: 310.598 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_76_1_VITIS_LOOP_81_2'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_89_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 15, loop 'VITIS_LOOP_76_1_VITIS_LOOP_81_2'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 13, loop 'VITIS_LOOP_89_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 1.797 seconds; current allocated memory: 311.859 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.063 seconds; current allocated memory: 312.621 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'Loop 1'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_105_1_VITIS_LOOP_110_2'.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_126_4'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 1, loop 'Loop 1'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 15, loop 'VITIS_LOOP_105_1_VITIS_LOOP_110_2'
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 30, loop 'VITIS_LOOP_126_4'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.154 seconds; current allocated memory: 313.711 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.068 seconds; current allocated memory: 314.242 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'KPN' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.081 seconds; current allocated memory: 314.398 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.034 seconds; current allocated memory: 314.695 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'stream_to_array_10_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_77_1'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 2, loop 'VITIS_LOOP_77_1'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.052 seconds; current allocated memory: 314.867 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.026 seconds; current allocated memory: 314.867 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.031 seconds; current allocated memory: 315.012 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.033 seconds; current allocated memory: 315.074 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'predict' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.052 seconds; current allocated memory: 315.160 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.035 seconds; current allocated memory: 315.344 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.111 seconds; current allocated memory: 317.102 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_BRAM_1R1W' to 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_bkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_value_RAM_AUTO_1R1W' to 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_vacud' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_16s_46_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'urem_5ns_3ns_2_9_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'urem_5ns_3ns_2_9_seq_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_bkb' using block RAMs.
+INFO: [RTMG 210-278] Implementing memory 'predict_convolution2d_stream_32_32_3_32_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_vacud' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 1.72 seconds; current allocated memory: 322.184 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_max_pool_stream_30_30_32_2_ap_fixed_32_16_5_3_0_s_buffer_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.984 seconds; current allocated memory: 330.297 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_BRAM_1R1W' to 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2PdEe' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_value_RAM_AUTO_1R1W' to 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_veOg' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_16s_46_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'urem_4ns_3ns_4_8_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'urem_4ns_3ns_4_8_seq_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_convolution2d_stream_15_15_32_64_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2PdEe' using block RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.379 seconds; current allocated memory: 331.980 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_max_pool_stream_13_13_64_2_ap_fixed_32_16_5_3_0_s_buffer_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.399 seconds; current allocated memory: 342.723 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_BRAM_1R1W' to 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_BfYi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_value_RAM_AUTO_1R1W' to 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s_convolution_valg8j' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_16s_46_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'urem_3ns_3ns_3_7_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_convolution2d_stream_6_6_64_64_ap_fixed_ap_fixed_16_2_5_3_0_s_cache_RAM_T2P_BfYi' using block RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.481 seconds; current allocated memory: 342.723 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_max_pool_stream_4_4_64_2_ap_fixed_32_16_5_3_0_s_buffer_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.478 seconds; current allocated memory: 353.113 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s_buffer_RAM_AUTO_1R1W' to 'dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s_buffer_RAM_AUThbi' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'bitselect_1ns_32ns_5ns_1_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ctlz_16_16_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ctlz_32_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_5_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fcmp_32ns_32ns_1_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_4_max_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fpext_32ns_64_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_dense_stream_256_64_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s_buffer_RAM_AUThbi' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.423 seconds; current allocated memory: 353.113 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Generating core module 'bitselect_1ns_32ns_5ns_1_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ctlz_16_16_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'ctlz_32_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fadd_32ns_32ns_32_5_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fdiv_32ns_32ns_32_16_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fexp_32ns_32ns_32_9_full_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fmul_32ns_32ns_32_4_max_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'fpext_32ns_64_2_no_dsp_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_9_3_32_1_1': 1 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'predict_dense_normal_stream_64_10_ap_fixed_ap_fixed_16_2_5_3_0_s_buffer_RAM_AUTO_1R1W' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.026 seconds; current allocated memory: 358.633 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'KPN' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-633] Setting ap_ctrl_none interface for KPN
+WARNING: [RTGEN 206-101] Setting dangling out port 'KPN/ap_ready' to 0.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'KPN'.
+INFO: [RTMG 210-285] Implementing FIFO 'conv1_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'max1_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'conv2_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'max2_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'conv3_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'max3_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'dense1_stream_U(predict_fifo_w32_d2_S)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.056 seconds; current allocated memory: 364.668 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'stream_to_array_10_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-100] Finished creating RTL model for 'stream_to_array_10_ap_fixed_32_16_5_3_0_s'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.238 seconds; current allocated memory: 367.191 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+WARNING: [RTGEN 206-101] RTL name 'fifo_w32_d2_S' is changed to 'fifo_w32_d2_S_x' due to conflict.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s'.
+INFO: [RTMG 210-285] Implementing FIFO 'image_stream_U(predict_fifo_w32_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'result_stream_U(predict_fifo_w32_d2_S_x)' using Shift Registers.
+INFO: [RTMG 210-285] Implementing FIFO 'start_for_stream_to_array_10_ap_fixed_32_16_5_3_0_U0_U(predict_start_for_stream_to_array_10_ap_fixed_32_16_5_3_0_U0)' using Shift Registers.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.55 seconds; current allocated memory: 368.047 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'predict' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/image_r' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/result' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_conv1_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_conv1_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_conv2_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_conv2_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_conv3_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_conv3_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_dense1_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_dense1_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_dense2_weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'predict/layer_dense2_biases' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'predict' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'predict'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.201 seconds; current allocated memory: 369.512 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.511 seconds; current allocated memory: 372.453 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 2 seconds. CPU system time: 1 seconds. Elapsed time: 3.154 seconds; current allocated memory: 388.418 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for predict.
+INFO: [VLOG 209-307] Generating Verilog RTL for predict.
+INFO: [HLS 200-789] **** Estimated Fmax: 115.22 MHz
+INFO: [HLS 200-112] Total CPU user time: 10 seconds. Total CPU system time: 12 seconds. Total elapsed time: 89.211 seconds; peak allocated memory: 388.469 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 1m 35s
