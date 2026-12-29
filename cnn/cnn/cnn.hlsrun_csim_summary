@@ -1,0 +1,161 @@
+<ENTRY>
+{
+ "thisFile": "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\cnn\\cnn.hlsrun_csim_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "12/28/26 19:32:28",
+ "timestampMillis": "1798482748048",
+ "buildStep": {
+  "cmdId": "18d4c474-dd8b-472f-b454-9e514d3160d6",
+  "name": "vitis-run",
+  "logFile": "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\cnn\\logs\\cnn.steps.log",
+  "commandLine": "C:/Xilinx/2025.1/Vitis/bin/unwrapped/win64.o/vitis-run.exe  --mode hls --csim --config C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\hls_config.cfg --work_dir cnn ",
+  "args": [
+   "--mode",
+   "hls",
+   "--csim",
+   "--config",
+   "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\hls_config.cfg",
+   "--work_dir",
+   "cnn"
+  ],
+  "iniFiles": [],
+  "cwd": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/28/26 19:32:28",
+ "timestampMillis": "1798482748050",
+ "status": {
+  "cmdId": "18d4c474-dd8b-472f-b454-9e514d3160d6",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "12/28/26 19:32:35",
+ "timestampMillis": "1798482755613",
+ "buildSummary": {
+  "hardwarePlatform": "",
+  "hardwareDsa": "",
+  "platformDirectory": "",
+  "runtime": "",
+  "systemConfig": "",
+  "flow": "BF_RUN",
+  "target": "TT_HLS_C_SIM",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "predict",
+     "file": "",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\src\\cnn.cpp",
+     "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\src\\cnn.hpp",
+     "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\src\\convolution.hpp",
+     "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\src\\dense.hpp",
+     "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\src\\layer.hpp",
+     "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\src\\max_pooling.hpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "2025.1"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "12/28/26 19:32:35",
+ "timestampMillis": "1798482755619",
+ "buildStep": {
+  "cmdId": "19cd244a-a9ac-40c7-aa0e-c88040e0a658",
+  "name": "",
+  "logFile": "C:/TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn\\cnn\\hls\\hls.log",
+  "commandLine": "",
+  "args": [],
+  "iniFiles": [],
+  "cwd": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\cnn"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/28/26 19:32:35",
+ "timestampMillis": "1798482755620",
+ "status": {
+  "cmdId": "19cd244a-a9ac-40c7-aa0e-c88040e0a658",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/28/26 19:33:16",
+ "timestampMillis": "1798482796509",
+ "status": {
+  "cmdId": "19cd244a-a9ac-40c7-aa0e-c88040e0a658",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "12/28/26 19:33:16",
+ "timestampMillis": "1798482796641",
+ "status": {
+  "cmdId": "18d4c474-dd8b-472f-b454-9e514d3160d6",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/28/26 19:33:16",
+ "timestampMillis": "1798482796643",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "12/28/26 19:33:16",
+ "timestampMillis": "1798482796643",
+ "report": {
+  "path": "",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

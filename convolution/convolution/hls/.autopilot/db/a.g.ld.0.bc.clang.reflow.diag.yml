@@ -1,0 +1,556 @@
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.cpp, Line: 5, Column: 3 }
+Function:        _Z13convolution2dPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA30_A4_S2_PA3_A3_S4_
+Args:            
+  - Callee:          'void convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [(32) - (2)][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'convolution2d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [30][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaPartially2FullyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_input_depth
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:89:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''': changing partial unrolling into complete unrolling since the unrolling factor (='
+  - Factor:          '3'
+  - String:          ') is no less than the loop trip count (='
+  - TripCount:       '3'
+  - String:          ').'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_input_depth
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:89:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Missed
+Pass:            reflow-pragma-loop-unroll
+Name:            PipelineRemovedByUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Pipeline directive for loop '''
+  - LoopName:        loop_input_depth
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:89:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' has been removed because the loop is unrolled completely'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.cpp, Line: 5, Column: 3 }
+Function:        _Z13convolution2dPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA30_A4_S2_PA3_A3_S4_
+Args:            
+  - Callee:          'void convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [(32) - (2)][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'convolution2d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [30][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_convolution2d_ir
+Args:            
+  - Callee:          'convolution2d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [30][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.cpp, Line: 4, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_convolution2d_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: src/convolution.cpp, Line: 4, Column: 0 }
+Function:        _Z13convolution2dPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA30_A4_S2_PA3_A3_S4_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            weights
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '32'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_convolution2d_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            result
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '32'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_convolution2d_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            image
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '32'
+  - String:          '-bits'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_56_3
+  - String:          '> at '
+  - LoopLoc:         'src/convolution.hpp:56:22'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_65_7
+  - String:          '> at '
+  - LoopLoc:         'src/convolution.hpp:65:24'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        loop_output_depth
+  - String:          '> at '
+  - LoopLoc:         'src/convolution.hpp:80:7'
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 84, Column: 9 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        loop_kernel_line
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-infer-unroll
+Name:            ImplicitUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 86, Column: 11 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Loop '''
+  - LoopName:        loop_kernel_column
+  - String:          ''' is marked as complete unroll implied by the pipeline pragma'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_kernel_line
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:84:9'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_kernel_column
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:86:11'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_kernel_column
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:86:11'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaFullyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_kernel_column
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:86:11'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' completely with a factor of '
+  - Factor:          '3'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=1 type=cyclic factor=3 variable=local_input_layer'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ' '
+  - varLoc:          'src/convolution.hpp:51:8'
+  - String:          ' '
+  - VarName:         local_input_layer
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            cyclic
+  - String:          ' factor='
+  - Factor:          '3'
+  - String:          ' dim='
+  - Dim:             '1'
+  - String:          ''' for array '''
+  - Name:            local_input_layer
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=local_input_layer'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ' '
+  - varLoc:          'src/convolution.hpp:51:8'
+  - String:          ' '
+  - VarName:         local_input_layer
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            local_input_layer
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=2 type=cyclic factor=3 variable=local_input_layer'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ' '
+  - varLoc:          'src/convolution.hpp:51:8'
+  - String:          ' '
+  - VarName:         local_input_layer
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            cyclic
+  - String:          ' factor='
+  - Factor:          '3'
+  - String:          ' dim='
+  - Dim:             '2'
+  - String:          ''' for array '''
+  - Name:            local_input_layer
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=3 type=complete  variable=local_weights'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ' '
+  - varLoc:          'src/convolution.hpp:52:8'
+  - String:          ' '
+  - VarName:         local_weights
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '3'
+  - String:          ''' for array '''
+  - Name:            local_weights
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=2 type=complete  variable=local_weights'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ' '
+  - varLoc:          'src/convolution.hpp:52:8'
+  - String:          ' '
+  - VarName:         local_weights
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '2'
+  - String:          ''' for array '''
+  - Name:            local_weights
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoParallelPerformanceDrivenVerbosePassed
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - PragmaType:      array_partition
+  - String:          ' '
+  - PragmaOptions:   'dim=4 type=complete  variable=local_weights'
+  - String:          ' '
+  - PragmaIsAuto:    '1'
+  - String:          ' '
+  - PragmaFunction:  'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ' '
+  - varLoc:          'src/convolution.hpp:52:8'
+  - String:          ' '
+  - VarName:         local_weights
+  - String:          ' '
+...
+--- !Passed
+Pass:            reflow-auto-array-partition
+Name:            AutoArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Inferring pragma '''
+  - PragmaType:      array_partition
+  - String:          ' type='
+  - Mode:            complete
+  - String:          ' dim='
+  - Dim:             '4'
+  - String:          ''' for array '''
+  - Name:            local_weights
+  - String:          ''''
+  - String:          ' due to '
+  - String:          pipeline
+  - String:          ' pragma'
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 51, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          local_input_layer
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Cyclic
+  - String:          ' partitioning'
+  - String:          ' with factor '
+  - Factor:          '3'
+  - String:          ' on dimension '
+  - Dim:             '1'
+  - String:          .
+  - String:          ' '
+  - Mode:            Cyclic
+  - String:          ' partitioning'
+  - String:          ' with factor '
+  - Factor:          '3'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+...
+--- !Passed
+Pass:            reflow-array-partition
+Name:            ArrayXform
+DebugLoc:        { File: src/convolution.hpp, Line: 52, Column: 8 }
+Function:        _Z19convolution2d_optimILi32ELi32ELi3ELi4E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES3_EvPAT0__AT1__KT3_PAmiT0_Li2E_AT2__S4_PAT1__A3_A3_KT4_
+Args:            
+  - String:          'Applying '
+  - String:          array_partition
+  - String:          ' to '''
+  - UOName:          local_weights
+  - String:          ''':'
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '2'
+  - String:          .
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '3'
+  - String:          .
+  - String:          ' '
+  - Mode:            Complete
+  - String:          ' partitioning'
+  - String:          ' on dimension '
+  - Dim:             '4'
+  - String:          .
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.cpp, Line: 5, Column: 3 }
+Function:        _Z13convolution2dPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPA30_A4_S2_PA3_A3_S4_
+Args:            
+  - Callee:          'void convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [(32) - (2)][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.hpp, Line: 49, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'convolution2d(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [30][4], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3])'
+    DebugLoc:        { File: src/convolution.cpp, Line: 4, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

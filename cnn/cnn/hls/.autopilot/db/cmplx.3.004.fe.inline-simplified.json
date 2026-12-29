@@ -1,0 +1,212 @@
+{
+  "0": {
+    "basicblocks": 1,
+    "calls": "7",
+    "control_depth": 0,
+    "def_use_depth": 0,
+    "file": "cnn.cpp",
+    "fileloc": 3,
+    "instructions": 2,
+    "memory_accesses": 0,
+    "name": "predict",
+    "total_instructions": 1142
+  },
+  "1": {
+    "basicblocks": 42,
+    "calls": "",
+    "control_depth": 6,
+    "def_use_depth": 30,
+    "file": "dense.hpp",
+    "fileloc": 67,
+    "instructions": 242,
+    "loads": {
+      "L": 4
+    },
+    "memory_accesses": 8,
+    "name": "dense_stream<256, 64, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<16, 2, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 242
+  },
+  "10": {
+    "basicblocks": 44,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 21,
+    "file": "dense.hpp",
+    "fileloc": 96,
+    "instructions": 251,
+    "loads": {
+      "L": 5
+    },
+    "memory_accesses": 6,
+    "name": "dense_normal_stream<64, 10, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<16, 2, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 3
+    },
+    "total_instructions": 251
+  },
+  "11": {
+    "basicblocks": 23,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 7,
+    "file": "convolution.hpp",
+    "fileloc": 167,
+    "instructions": 125,
+    "loads": {
+      "L": 6
+    },
+    "memory_accesses": 8,
+    "name": "convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<16, 2, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 125
+  },
+  "12": {
+    "basicblocks": 7,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "layer.hpp",
+    "fileloc": 31,
+    "instructions": 19,
+    "loads": {
+      "L": 1
+    },
+    "memory_accesses": 2,
+    "name": "array_to_stream<32, 32, 3, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+    "total_instructions": 19
+  },
+  "2": {
+    "basicblocks": 12,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 6,
+    "file": "max_pooling.hpp",
+    "fileloc": 68,
+    "instructions": 55,
+    "loads": {
+      "L": 2
+    },
+    "memory_accesses": 8,
+    "name": "max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 55
+  },
+  "3": {
+    "basicblocks": 3,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 3,
+    "file": "layer.hpp",
+    "fileloc": 72,
+    "instructions": 9,
+    "memory_accesses": 2,
+    "name": "stream_to_array<10, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 1
+    },
+    "total_instructions": 9
+  },
+  "4": {
+    "basicblocks": 27,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 9,
+    "file": "convolution.hpp",
+    "fileloc": 167,
+    "instructions": 141,
+    "loads": {
+      "L": 6
+    },
+    "memory_accesses": 8,
+    "name": "convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<16, 2, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 141
+  },
+  "5": {
+    "basicblocks": 1,
+    "calls": "4 8 6 9 11 2 1 10",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "cnn.hpp",
+    "fileloc": 0,
+    "instructions": 45,
+    "memory_accesses": 0,
+    "name": "_Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG__RegionBB",
+    "total_instructions": 1094
+  },
+  "6": {
+    "basicblocks": 23,
+    "calls": "",
+    "control_depth": 0,
+    "def_use_depth": 7,
+    "file": "convolution.hpp",
+    "fileloc": 167,
+    "instructions": 125,
+    "loads": {
+      "L": 6
+    },
+    "memory_accesses": 8,
+    "name": "convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<16, 2, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 125
+  },
+  "7": {
+    "basicblocks": 1,
+    "calls": "12 5 3",
+    "control_depth": 0,
+    "def_use_depth": 1,
+    "file": "cnn.hpp",
+    "fileloc": 99,
+    "instructions": 18,
+    "memory_accesses": 0,
+    "name": "predict_stream<ap_fixed<32, 16, AP_TRN, AP_WRAP, 0>, ap_fixed<16, 2, AP_TRN, AP_WRAP, 0> >",
+    "total_instructions": 1140
+  },
+  "8": {
+    "basicblocks": 12,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 6,
+    "file": "max_pooling.hpp",
+    "fileloc": 68,
+    "instructions": 55,
+    "loads": {
+      "L": 2
+    },
+    "memory_accesses": 8,
+    "name": "max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 55
+  },
+  "9": {
+    "basicblocks": 12,
+    "calls": "",
+    "control_depth": 4,
+    "def_use_depth": 6,
+    "file": "max_pooling.hpp",
+    "fileloc": 68,
+    "instructions": 55,
+    "loads": {
+      "L": 2
+    },
+    "memory_accesses": 8,
+    "name": "max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+    "stores": {
+      "L": 4
+    },
+    "total_instructions": 55
+  }
+}

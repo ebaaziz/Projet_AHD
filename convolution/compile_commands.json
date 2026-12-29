@@ -1,0 +1,52 @@
+[
+  {
+    "directory": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=convolution2d",
+      "-c",
+      "C:/Temp/Projet_AHD/convolution.cpp"
+    ],
+    "file": "C:/Temp/Projet_AHD/convolution.cpp"
+  },
+  {
+    "directory": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls",
+      "-hls-syn-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\common\\technology\\autopilot",
+      "-fhlstoplevel=convolution2d",
+      "-c",
+      "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution\\.\\src\\convolution.cpp"
+    ],
+    "file": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution\\.\\src\\convolution.cpp"
+  },
+  {
+    "directory": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "C:/Users/ebaaziz/Downloads/conv_material/src/testbench.cpp"
+    ],
+    "file": "C:/Users/ebaaziz/Downloads/conv_material/src/testbench.cpp"
+  },
+  {
+    "directory": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution",
+    "arguments": [
+      "C:\\Xilinx\\2025.1\\Vitis\\vcxx\\libexec\\clang++.exe",
+      "--sysroot=C:\\Xilinx\\2025.1\\Vitis\\tps\\mingw\\10.0.0\\win64.o\\nt",
+      "-fhls-tb",
+      "-hls-sim-headers-dir=C:\\Xilinx\\2025.1\\Vitis\\include",
+      "-c",
+      "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution\\.\\src\\testbench.cpp"
+    ],
+    "file": "C:\\TPs_5A\\Projet_AHD\\lab2_AHD-1\\lab2_AHD\\convolution\\.\\src\\testbench.cpp"
+  }
+]

@@ -1,0 +1,94 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg
+WARNING: [HLS 200-2001] file not found 'C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp' see [hls] from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(17)
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/cnn.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(11)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/cnn.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/cnn.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/cnn.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/convolution.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/dense.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(14)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/dense.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/layer.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/layer.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/max_pooling.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(16)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/max_pooling.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(17)
+WARNING: [HLS 200-40] Cannot find test bench file 'C:/Users/ebaaziz/Downloads/cnn_material/src/testbench.cpp'
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(18)
+INFO: [HLS 200-10] Adding test bench file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/src/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=predict' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(10)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7z020clg484-1I' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7z020-clg484-1I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'clock_uncertainty=13%' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 1.3ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=1' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(19)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(5)
+INFO: [HLS 200-1465] Applying config ini 'syn.compile.enable_auto_rewind=0' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/hls_config.cfg(9)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/cnn/cnn/vitis-comp.json
+INFO: [SIM 211-2] *************** CSIM start ***************
+INFO: [SIM 211-4] CSIM will launch CLANG as the compiler.
+INFO: [HLS 200-2036] Building debug C Simulation binaries
+   Compiling ../../../../src/testbench.cpp in debug mode
+csim.mk:88: recipe for target 'obj/testbench.o' failed
+In file included from ../../../../src/testbench.cpp:4:
+In file included from ../../../../src/cnn.hpp:4:
+In file included from C:/Xilinx/2025.1/Vitis/include/ap_fixed.h:9:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_common.h:677:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/ap_private.h:68:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_half.h:26:
+In file included from C:/Xilinx/2025.1/Vitis/include/etc/hls_half_fpo.h:19:
+In file included from C:/Xilinx/2025.1/Vitis/include/hls_fpo.h:140:
+In file included from C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:150:
+C:/Xilinx/2025.1/Vitis/include/gmp.h:58:9: warning: '__GMP_LIBGMP_DLL' macro redefined [-Wmacro-redefined]
+#define __GMP_LIBGMP_DLL  0
+        ^
+C:/Xilinx/2025.1/Vitis/include/floating_point_v7_1_bitacc_cmodel.h:142:9: note: previous definition is here
+#define __GMP_LIBGMP_DLL 1
+        ^
+In file included from ../../../../src/testbench.cpp:4:
+In file included from ../../../../src/cnn.hpp:7:
+../../../../src/convolution.hpp:163:1: error: expected expression
+template <int height, int width, int indepth, int outdepth, typename data_t,
+^
+In file included from ../../../../src/testbench.cpp:4:
+../../../../src/cnn.hpp:16:11: error: unknown type name 'image_t'
+    const image_t image[32][32][3], image_t result[10],
+          ^
+../../../../src/cnn.hpp:16:37: error: unknown type name 'image_t'
+    const image_t image[32][32][3], image_t result[10],
+                                    ^
+../../../../src/cnn.hpp:23:1: error: expected expression
+template <typename data_t, typename coef_t>
+^
+../../../../src/testbench.cpp:13:97: error: function definition is not allowed here
+void cifar10_file_reader(const char* file_name, unsigned char** labels, unsigned char** images) {
+                                                                                                ^
+../../../../src/testbench.cpp:34:82: error: function definition is not allowed here
+void weights_file_reader(const char* file_name, float** weights, int nb_weights) {
+                                                                                 ^
+../../../../src/testbench.cpp:51:1: error: expected expression
+template<class output_t> void cifar10_image_reader(const unsigned char* images, int index, output_t image[32][32][3]) {
+^
+../../../../src/testbench.cpp:207:2: error: expected '}'
+}
+ ^
+../../../../src/convolution.hpp:58:55: note: to match this '{'
+                         const coef_t bias[outdepth]) {
+                                                      ^
+1 warning and 8 errors generated.
+make: *** [obj/testbench.o] Error 1
+ERROR: [SIM 211-100] 'csim_design' failed: compilation error(s).
+INFO: [SIM 211-3] *************** CSIM finish ***************
+ERROR: 4
+INFO: [HLS 200-112] Total CPU user time: 0 seconds. Total CPU system time: 3 seconds. Total elapsed time: 13.832 seconds; peak allocated memory: 138.520 MB.

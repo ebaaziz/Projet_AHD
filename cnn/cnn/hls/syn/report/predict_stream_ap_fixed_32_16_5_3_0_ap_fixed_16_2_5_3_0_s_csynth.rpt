@@ -1,0 +1,253 @@
+
+
+================================================================
+== Vitis HLS Report for 'predict_stream_ap_fixed_32_16_5_3_0_ap_fixed_16_2_5_3_0_s'
+================================================================
+* Date:           Mon Dec 28 19:35:03 2026
+
+* Version:        2025.1 (Build 6135595 on May 21 2025)
+* Project:        cnn
+* Solution:       hls (Vivado IP Flow Target)
+* Product family: azynq
+* Target device:  xa7z020-clg484-1I
+
+
+================================================================
+== Performance Estimates
+================================================================
++ Timing: 
+    * Summary: 
+    +--------+----------+----------+------------+
+    |  Clock |  Target  | Estimated| Uncertainty|
+    +--------+----------+----------+------------+
+    |ap_clk  |  10.00 ns|  8.680 ns|     1.30 ns|
+    +--------+----------+----------+------------+
+
++ Latency: 
+    * Summary: 
+    +---------+---------+-----------+-----------+---------+---------+----------+
+    |  Latency (cycles) |   Latency (absolute)  |      Interval     | Pipeline |
+    |   min   |   max   |    min    |    max    |   min   |   max   |   Type   |
+    +---------+---------+-----------+-----------+---------+---------+----------+
+    |  2244064|  2244064|  22.441 ms|  22.441 ms|  1565033|  1565033|  dataflow|
+    +---------+---------+-----------+-----------+---------+---------+----------+
+
+    + Detail: 
+        * Instance: 
+        +-------------------------------------------------+------------------------------------------------+---------+---------+-----------+-----------+---------+---------+----------+
+        |                                                 |                                                |  Latency (cycles) |   Latency (absolute)  |      Interval     | Pipeline |
+        |                     Instance                    |                     Module                     |   min   |   max   |    min    |    max    |   min   |   max   |   Type   |
+        +-------------------------------------------------+------------------------------------------------+---------+---------+-----------+-----------+---------+---------+----------+
+        |array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_U0  |array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s  |     3075|     3075|  30.750 us|  30.750 us|     3075|     3075|        no|
+        |KPN_U0                                           |KPN                                             |  2244062|  2244062|  22.441 ms|  22.441 ms|  1565033|  1565033|  dataflow|
+        |stream_to_array_10_ap_fixed_32_16_5_3_0_U0       |stream_to_array_10_ap_fixed_32_16_5_3_0_s       |       12|       12|   0.120 us|   0.120 us|       12|       12|        no|
+        +-------------------------------------------------+------------------------------------------------+---------+---------+-----------+-----------+---------+---------+----------+
+
+        * Loop: 
+        N/A
+
+
+
+================================================================
+== Utilization Estimates
+================================================================
+* Summary: 
++-----------------+---------+-----+--------+-------+-----+
+|       Name      | BRAM_18K| DSP |   FF   |  LUT  | URAM|
++-----------------+---------+-----+--------+-------+-----+
+|DSP              |        -|    -|       -|      -|    -|
+|Expression       |        -|    -|       0|      2|    -|
+|FIFO             |        -|    -|     198|    136|    -|
+|Instance         |       15|   29|    8752|  16470|    0|
+|Memory           |        -|    -|       -|      -|    -|
+|Multiplexer      |        -|    -|       -|      -|    -|
+|Register         |        -|    -|       -|      -|    -|
++-----------------+---------+-----+--------+-------+-----+
+|Total            |       15|   29|    8950|  16608|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Available        |      280|  220|  106400|  53200|    0|
++-----------------+---------+-----+--------+-------+-----+
+|Utilization (%)  |        5|   13|       8|     31|    0|
++-----------------+---------+-----+--------+-------+-----+
+
++ Detail: 
+    * Instance: 
+    +-------------------------------------------------+------------------------------------------------+---------+----+------+-------+-----+
+    |                     Instance                    |                     Module                     | BRAM_18K| DSP|  FF  |  LUT  | URAM|
+    +-------------------------------------------------+------------------------------------------------+---------+----+------+-------+-----+
+    |KPN_U0                                           |KPN                                             |       15|  29|  8682|  16085|    0|
+    |array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_U0  |array_to_stream_32_32_3_ap_fixed_32_16_5_3_0_s  |        0|   0|    56|    290|    0|
+    |stream_to_array_10_ap_fixed_32_16_5_3_0_U0       |stream_to_array_10_ap_fixed_32_16_5_3_0_s       |        0|   0|    14|     95|    0|
+    +-------------------------------------------------+------------------------------------------------+---------+----+------+-------+-----+
+    |Total                                            |                                                |       15|  29|  8752|  16470|    0|
+    +-------------------------------------------------+------------------------------------------------+---------+----+------+-------+-----+
+
+    * DSP: 
+    N/A
+
+    * Memory: 
+    N/A
+
+    * FIFO: 
+    +-----------------+---------+----+----+-----+------+-----+---------+
+    |       Name      | BRAM_18K| FF | LUT| URAM| Depth| Bits| Size:D*B|
+    +-----------------+---------+----+----+-----+------+-----+---------+
+    |image_stream_U   |        0|  99|   0|    -|     2|   32|       64|
+    |result_stream_U  |        0|  99|   0|    -|     2|   32|       64|
+    +-----------------+---------+----+----+-----+------+-----+---------+
+    |Total            |        0| 198|   0|    0|     4|   64|      128|
+    +-----------------+---------+----+----+-----+------+-----+---------+
+
+    * Expression: 
+    +--------------+----------+----+---+----+------------+------------+
+    | Variable Name| Operation| DSP| FF| LUT| Bitwidth P0| Bitwidth P1|
+    +--------------+----------+----+---+----+------------+------------+
+    |ap_idle       |       and|   0|  0|   2|           1|           1|
+    +--------------+----------+----+---+----+------------+------------+
+    |Total         |          |   0|  0|   2|           1|           1|
+    +--------------+----------+----+---+----+------------+------------+
+
+    * Multiplexer: 
+    N/A
+
+    * Register: 
+    N/A
+
+
+
+================================================================
+== Interface
+================================================================
+* Summary: 
++-------------------------------+-----+-----+------------+----------------------------------------------------------------------+--------------+
+|           RTL Ports           | Dir | Bits|  Protocol  |                             Source Object                            |    C Type    |
++-------------------------------+-----+-----+------------+----------------------------------------------------------------------+--------------+
+|image_r_address0               |  out|   12|   ap_memory|                                                               image_r|         array|
+|image_r_ce0                    |  out|    1|   ap_memory|                                                               image_r|         array|
+|image_r_d0                     |  out|   32|   ap_memory|                                                               image_r|         array|
+|image_r_q0                     |   in|   32|   ap_memory|                                                               image_r|         array|
+|image_r_we0                    |  out|    1|   ap_memory|                                                               image_r|         array|
+|image_r_address1               |  out|   12|   ap_memory|                                                               image_r|         array|
+|image_r_ce1                    |  out|    1|   ap_memory|                                                               image_r|         array|
+|image_r_d1                     |  out|   32|   ap_memory|                                                               image_r|         array|
+|image_r_q1                     |   in|   32|   ap_memory|                                                               image_r|         array|
+|image_r_we1                    |  out|    1|   ap_memory|                                                               image_r|         array|
+|result_address0                |  out|    4|   ap_memory|                                                                result|         array|
+|result_ce0                     |  out|    1|   ap_memory|                                                                result|         array|
+|result_d0                      |  out|   32|   ap_memory|                                                                result|         array|
+|result_q0                      |   in|   32|   ap_memory|                                                                result|         array|
+|result_we0                     |  out|    1|   ap_memory|                                                                result|         array|
+|result_address1                |  out|    4|   ap_memory|                                                                result|         array|
+|result_ce1                     |  out|    1|   ap_memory|                                                                result|         array|
+|result_d1                      |  out|   32|   ap_memory|                                                                result|         array|
+|result_q1                      |   in|   32|   ap_memory|                                                                result|         array|
+|result_we1                     |  out|    1|   ap_memory|                                                                result|         array|
+|layer_conv1_weights_address0   |  out|   10|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_ce0        |  out|    1|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_d0         |  out|   16|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_q0         |   in|   16|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_we0        |  out|    1|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_address1   |  out|   10|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_ce1        |  out|    1|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_d1         |  out|   16|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_q1         |   in|   16|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_weights_we1        |  out|    1|   ap_memory|                                                   layer_conv1_weights|         array|
+|layer_conv1_biases_address0    |  out|    5|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_ce0         |  out|    1|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_d0          |  out|   16|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_q0          |   in|   16|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_we0         |  out|    1|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_address1    |  out|    5|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_ce1         |  out|    1|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_d1          |  out|   16|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_q1          |   in|   16|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv1_biases_we1         |  out|    1|   ap_memory|                                                    layer_conv1_biases|         array|
+|layer_conv2_weights_address0   |  out|   15|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_ce0        |  out|    1|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_d0         |  out|   16|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_q0         |   in|   16|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_we0        |  out|    1|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_address1   |  out|   15|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_ce1        |  out|    1|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_d1         |  out|   16|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_q1         |   in|   16|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_weights_we1        |  out|    1|   ap_memory|                                                   layer_conv2_weights|         array|
+|layer_conv2_biases_address0    |  out|    6|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_ce0         |  out|    1|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_d0          |  out|   16|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_q0          |   in|   16|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_we0         |  out|    1|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_address1    |  out|    6|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_ce1         |  out|    1|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_d1          |  out|   16|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_q1          |   in|   16|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv2_biases_we1         |  out|    1|   ap_memory|                                                    layer_conv2_biases|         array|
+|layer_conv3_weights_address0   |  out|   16|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_ce0        |  out|    1|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_d0         |  out|   16|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_q0         |   in|   16|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_we0        |  out|    1|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_address1   |  out|   16|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_ce1        |  out|    1|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_d1         |  out|   16|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_q1         |   in|   16|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_weights_we1        |  out|    1|   ap_memory|                                                   layer_conv3_weights|         array|
+|layer_conv3_biases_address0    |  out|    6|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_ce0         |  out|    1|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_d0          |  out|   16|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_q0          |   in|   16|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_we0         |  out|    1|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_address1    |  out|    6|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_ce1         |  out|    1|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_d1          |  out|   16|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_q1          |   in|   16|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_conv3_biases_we1         |  out|    1|   ap_memory|                                                    layer_conv3_biases|         array|
+|layer_dense1_weights_address0  |  out|   14|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_ce0       |  out|    1|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_d0        |  out|   16|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_q0        |   in|   16|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_we0       |  out|    1|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_address1  |  out|   14|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_ce1       |  out|    1|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_d1        |  out|   16|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_q1        |   in|   16|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_weights_we1       |  out|    1|   ap_memory|                                                  layer_dense1_weights|         array|
+|layer_dense1_biases_address0   |  out|    6|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_ce0        |  out|    1|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_d0         |  out|   16|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_q0         |   in|   16|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_we0        |  out|    1|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_address1   |  out|    6|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_ce1        |  out|    1|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_d1         |  out|   16|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_q1         |   in|   16|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense1_biases_we1        |  out|    1|   ap_memory|                                                   layer_dense1_biases|         array|
+|layer_dense2_weights_address0  |  out|   10|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_ce0       |  out|    1|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_d0        |  out|   16|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_q0        |   in|   16|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_we0       |  out|    1|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_address1  |  out|   10|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_ce1       |  out|    1|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_d1        |  out|   16|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_q1        |   in|   16|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_weights_we1       |  out|    1|   ap_memory|                                                  layer_dense2_weights|         array|
+|layer_dense2_biases_address0   |  out|    4|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_ce0        |  out|    1|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_d0         |  out|   16|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_q0         |   in|   16|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_we0        |  out|    1|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_address1   |  out|    4|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_ce1        |  out|    1|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_d1         |  out|   16|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_q1         |   in|   16|   ap_memory|                                                   layer_dense2_biases|         array|
+|layer_dense2_biases_we1        |  out|    1|   ap_memory|                                                   layer_dense2_biases|         array|
+|ap_clk                         |   in|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
+|ap_rst                         |   in|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
+|ap_start                       |   in|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
+|ap_done                        |  out|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
+|ap_ready                       |  out|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
+|ap_idle                        |  out|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
+|ap_continue                    |   in|    1|  ap_ctrl_hs|  predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >|  return value|
++-------------------------------+-----+-----+------------+----------------------------------------------------------------------+--------------+
+

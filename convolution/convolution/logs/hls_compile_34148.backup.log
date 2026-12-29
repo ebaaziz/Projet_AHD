@@ -1,0 +1,274 @@
+  **** HLS Build v2025.1 6135595
+INFO: [HLS 200-2005] Using work_dir C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution 
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/vitis-comp.json
+INFO: [HLS 200-10] Creating and opening component 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution'.
+INFO: [HLS 200-1505] Using default flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-2174] Applying component config ini file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg
+WARNING: [HLS 200-2001] file not found 'C:/Temp/Projet_AHD/convolution.cpp' see [hls] from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(10)
+WARNING: [HLS 200-2001] file not found 'C:/Temp/Projet_AHD/convolution.hpp' see [hls] from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(11)
+WARNING: [HLS 200-2001] file not found 'C:/Users/ebaaziz/Downloads/conv_material/src/testbench.cpp' see [hls] from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(14)
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Temp/Projet_AHD/convolution.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(10)
+WARNING: [HLS 200-40] Cannot find design file 'C:/Temp/Projet_AHD/convolution.cpp'
+INFO: [HLS 200-1465] Applying config ini 'syn.file=C:/Temp/Projet_AHD/convolution.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(11)
+WARNING: [HLS 200-40] Cannot find design file 'C:/Temp/Projet_AHD/convolution.hpp'
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(12)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/src/convolution.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.file=./src/convolution.hpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(13)
+INFO: [HLS 200-10] Adding design file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/src/convolution.hpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'tb.file=C:/Users/ebaaziz/Downloads/conv_material/src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(14)
+WARNING: [HLS 200-40] Cannot find test bench file 'C:/Users/ebaaziz/Downloads/conv_material/src/testbench.cpp'
+INFO: [HLS 200-1465] Applying config ini 'tb.file=./src/testbench.cpp' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(15)
+INFO: [HLS 200-10] Adding test bench file 'C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/src/testbench.cpp' to the project
+INFO: [HLS 200-1465] Applying config ini 'syn.top=convolution2d' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(9)
+INFO: [HLS 200-1465] Applying config ini 'flow_target=vivado' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(4)
+INFO: [HLS 200-1505] Using flow_target 'vivado'
+Resolution: For help on HLS 200-1505 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-1505.html
+INFO: [HLS 200-1465] Applying config ini 'part=xa7z020clg484-1I' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(1)
+INFO: [HLS 200-1611] Setting target device to 'xa7z020-clg484-1I'
+INFO: [HLS 200-1465] Applying config ini 'clock=10ns' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(7)
+INFO: [SYN 201-201] Setting up clock 'default' with a period of 10ns.
+INFO: [HLS 200-1465] Applying config ini 'clock_uncertainty=13%' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(8)
+INFO: [SYN 201-201] Setting up clock 'default' with an uncertainty of 1.3ns.
+INFO: [HLS 200-1465] Applying config ini 'csim.clean=0' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(16)
+INFO: [HLS 200-1465] Applying config ini 'package.output.format=ip_catalog' from C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/hls_config.cfg(5)
+INFO: [HLS 200-2176] Writing Vitis IDE component file C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/vitis-comp.json
+WARNING: [HLS 200-40] Cannot find source file C:/temp/Projet_AHD/convolution.hpp; skipping it.
+WARNING: [HLS 200-40] Cannot find source file C:/temp/Projet_AHD/convolution.cpp; skipping it.
+INFO: [HLS 200-111] Finished File checks and directory preparation: CPU user time: 1 seconds. CPU system time: 3 seconds. Elapsed time: 4.248 seconds; current allocated memory: 138.945 MB.
+INFO: [HLS 200-10] Analyzing design file 'src/convolution.cpp' ... 
+INFO: [HLS 200-111] Finished Source Code Analysis and Preprocessing: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 5.85 seconds; current allocated memory: 141.480 MB.
+INFO: [HLS 200-777] Using interface defaults for 'Vivado' flow target.
+INFO: [HLS 200-1995] There were 640 instructions in the design after the 'Compile/Link' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 228 instructions in the design after the 'Unroll/Inline (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 132 instructions in the design after the 'Unroll/Inline (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 118 instructions in the design after the 'Unroll/Inline (step 3)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 118 instructions in the design after the 'Unroll/Inline (step 4)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 118 instructions in the design after the 'Array/Struct (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 118 instructions in the design after the 'Array/Struct (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 121 instructions in the design after the 'Array/Struct (step 3)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 124 instructions in the design after the 'Array/Struct (step 4)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 130 instructions in the design after the 'Array/Struct (step 5)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 124 instructions in the design after the 'Performance (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 414 instructions in the design after the 'Performance (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 3,117 instructions in the design after the 'Performance (step 3)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,629 instructions in the design after the 'Performance (step 4)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,635 instructions in the design after the 'HW Transforms (step 1)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 200-1995] There were 1,663 instructions in the design after the 'HW Transforms (step 2)' phase of compilation. See the Design Size Report for more details (C:/TPs_5A/Projet_AHD/lab2_AHD-1/lab2_AHD/convolution/convolution/hls/syn/report/csynth_design_size.rpt:2)
+INFO: [HLS 214-359] Unrolling loop 'loop_input_depth' (src/convolution.hpp:89:13) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >': changing partial unrolling into complete unrolling since the unrolling factor (=3) is no less than the loop trip count (=3). (src/convolution.hpp:49:0)
+INFO: [HLS 214-186] Unrolling loop 'loop_input_depth' (src/convolution.hpp:89:13) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' completely with a factor of 3 (src/convolution.hpp:49:0)
+WARNING: [HLS 214-189] Pipeline directive for loop 'loop_input_depth' (src/convolution.hpp:89:13) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' has been removed because the loop is unrolled completely (src/convolution.hpp:49:0)
+INFO: [HLS 214-241] Aggregating bram variable 'weights' with compact=bit mode in 32-bits (src/convolution.cpp:4:0)
+INFO: [HLS 214-241] Aggregating bram variable 'result' with compact=bit mode in 32-bits
+INFO: [HLS 214-241] Aggregating bram variable 'image' with compact=bit mode in 32-bits
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_56_3> at src/convolution.hpp:56:22 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< VITIS_LOOP_65_7> at src/convolution.hpp:65:24 
+INFO: [HLS 214-376] automatically set the pipeline for Loop< loop_output_depth> at src/convolution.hpp:80:7 
+INFO: [HLS 214-291] Loop 'loop_kernel_line' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:84:9)
+INFO: [HLS 214-291] Loop 'loop_kernel_column' is marked as complete unroll implied by the pipeline pragma (src/convolution.hpp:86:11)
+INFO: [HLS 214-186] Unrolling loop 'loop_kernel_line' (src/convolution.hpp:84:9) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' completely with a factor of 3 (src/convolution.hpp:49:0)
+INFO: [HLS 214-186] Unrolling loop 'loop_kernel_column' (src/convolution.hpp:86:11) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' completely with a factor of 3 (src/convolution.hpp:49:0)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=cyclic factor=3 dim=1' for array 'local_input_layer' due to pipeline pragma (src/convolution.hpp:51:8)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=3' for array 'local_input_layer' due to pipeline pragma (src/convolution.hpp:51:8)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=cyclic factor=3 dim=2' for array 'local_input_layer' due to pipeline pragma (src/convolution.hpp:51:8)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=3' for array 'local_weights' due to pipeline pragma (src/convolution.hpp:52:8)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=2' for array 'local_weights' due to pipeline pragma (src/convolution.hpp:52:8)
+INFO: [HLS 214-270] Inferring pragma 'array_partition type=complete dim=4' for array 'local_weights' due to pipeline pragma (src/convolution.hpp:52:8)
+INFO: [HLS 214-248] Applying array_partition to 'local_input_layer': Cyclic partitioning with factor 3 on dimension 1. Cyclic partitioning with factor 3 on dimension 2. Complete partitioning on dimension 3. (src/convolution.hpp:51:8)
+INFO: [HLS 214-248] Applying array_partition to 'local_weights': Complete partitioning on dimension 2. Complete partitioning on dimension 3. Complete partitioning on dimension 4. (src/convolution.hpp:52:8)
+INFO: [HLS 200-111] Finished Compiling Optimization and Transform: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 10.109 seconds; current allocated memory: 143.512 MB.
+INFO: [HLS 200-111] Finished Checking Pragmas: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.007 seconds; current allocated memory: 143.512 MB.
+INFO: [HLS 200-10] Starting code transformations ...
+INFO: [HLS 200-111] Finished Standard Transforms: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.223 seconds; current allocated memory: 151.988 MB.
+INFO: [HLS 200-10] Checking synthesizability ...
+INFO: [HLS 200-111] Finished Checking Synthesizability: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.146 seconds; current allocated memory: 154.734 MB.
+INFO: [HLS 200-111] Finished Loop, function and other optimizations: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.784 seconds; current allocated memory: 178.098 MB.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_55_2'(src/convolution.hpp:55:20) and 'VITIS_LOOP_56_3'(src/convolution.hpp:56:22) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_54_1'(src/convolution.hpp:54:18) and 'VITIS_LOOP_55_2'(src/convolution.hpp:55:20) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_64_6'(src/convolution.hpp:64:22) and 'VITIS_LOOP_65_7'(src/convolution.hpp:65:24) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_63_5'(src/convolution.hpp:63:20) and 'VITIS_LOOP_64_6'(src/convolution.hpp:64:22) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [HLS 200-2061] Successfully converted nested loops 'VITIS_LOOP_62_4'(src/convolution.hpp:62:18) and 'VITIS_LOOP_63_5'(src/convolution.hpp:63:20) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' into perfectly nested loops.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_55_2' (src/convolution.hpp:55:20) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_54_1' (src/convolution.hpp:54:18) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_64_6' (src/convolution.hpp:64:22) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_63_5' (src/convolution.hpp:63:20) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+INFO: [XFORM 203-541] Flattening a loop nest 'VITIS_LOOP_62_4' (src/convolution.hpp:62:18) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >'.
+WARNING: [HLS 200-960] Cannot flatten loop 'loop_output_column' (src/convolution.hpp:77:5) in function 'convolution2d_optim<32, 32, 3, 4, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >' either the parent loop or sub loop is do-while loop.
+Resolution: For help on HLS 200-960 see docs.xilinx.com/access/sources/dita/topic?Doc_Version=2025.1%20English&url=ug1448-hls-guidance&resourceid=200-960.html
+INFO: [HLS 200-111] Finished Architecture Synthesis: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.583 seconds; current allocated memory: 210.012 MB.
+INFO: [HLS 200-10] Starting hardware synthesis ...
+INFO: [HLS 200-10] Synthesizing 'convolution2d' ...
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_optim<32,32,3,4,ap_fixed,ap_fixed<32,16,5,3,0>>_Pipeline_VITIS_LOO.1' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1'.
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_optim<32,32,3,4,ap_fixed,ap_fixed<32,16,5,3,0>>_Pipeline_VITIS_LOO' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO'.
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_optim<32,32,3,4,ap_fixed,ap_fixed<32,16,5,3,0>>_Pipeline_loop_outp' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp'.
+WARNING: [SYN 201-103] Legalizing function name 'convolution2d_optim<32,32,3,4,ap_fixed,ap_fixed<32,16,5,3,0>>' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s'.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [HLS 200-486] Changing DSP latency (root=empty_15) to 3 in order to utilize available DSP registers.
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_54_1_VITIS_LOOP_55_2_VITIS_LOOP_56_3'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 11, loop 'VITIS_LOOP_54_1_VITIS_LOOP_55_2_VITIS_LOOP_56_3'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.25 seconds; current allocated memory: 216.273 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 217.574 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'VITIS_LOOP_62_4_VITIS_LOOP_63_5_VITIS_LOOP_64_6_VITIS_LOOP_65_7'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 5, loop 'VITIS_LOOP_62_4_VITIS_LOOP_63_5_VITIS_LOOP_64_6_VITIS_LOOP_65_7'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.147 seconds; current allocated memory: 219.688 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.06 seconds; current allocated memory: 219.781 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-61] Pipelining loop 'loop_output_depth'.
+INFO: [HLS 200-1470] Pipelining result : Target II = NA, Final II = 1, Depth = 17, loop 'loop_output_depth'
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.217 seconds; current allocated memory: 221.062 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.077 seconds; current allocated memory: 221.512 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.368 seconds; current allocated memory: 229.582 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.22 seconds; current allocated memory: 229.816 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-42] -- Implementing module 'convolution2d' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SCHED 204-11] Starting scheduling ...
+INFO: [SCHED 204-11] Finished scheduling.
+INFO: [HLS 200-111] Finished Scheduling: CPU user time: 1 seconds. CPU system time: 0 seconds. Elapsed time: 0.212 seconds; current allocated memory: 229.828 MB.
+INFO: [BIND 205-100] Starting micro-architecture generation ...
+INFO: [BIND 205-101] Performing variable lifetime analysis.
+INFO: [BIND 205-101] Exploring resource sharing.
+INFO: [BIND 205-101] Binding ...
+INFO: [BIND 205-100] Finished micro-architecture generation.
+INFO: [HLS 200-111] Finished Binding: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.036 seconds; current allocated memory: 229.859 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1' pipeline 'VITIS_LOOP_54_1_VITIS_LOOP_55_2_VITIS_LOOP_56_3' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mac_muladd_5ns_4ns_5ns_7_4_1': 1 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_6ns_8ns_13_1_1': 2 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'urem_6ns_3ns_2_10_1': 2 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO_1'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.118 seconds; current allocated memory: 232.031 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO' pipeline 'VITIS_LOOP_62_4_VITIS_LOOP_63_5_VITIS_LOOP_64_6_VITIS_LOOP_65_7' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_VITIS_LOO'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.689 seconds; current allocated memory: 236.961 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-1030] Apply Unified Pipeline Control on module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp' pipeline 'loop_output_depth' pipeline type 'loop pipeline'
+INFO: [RTGEN 206-100] Generating core module 'mul_32s_32s_48_1_1': 27 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_Pipeline_loop_outp'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 0 seconds. Elapsed time: 0.752 seconds; current allocated memory: 243.145 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laybkb' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_1_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laycud' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_2_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laydEe' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_3_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layeOg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_4_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layfYi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_5_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layg8j' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_6_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layhbi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_7_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layibs' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_8_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layjbC' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_9_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laykbM' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_10_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laylbW' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_11_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laymb6' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_12_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layncg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_13_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layocq' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_14_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laypcA' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_15_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layqcK' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_16_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layrcU' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_17_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laysc4' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_18_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laytde' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_19_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layudo' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_20_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layvdy' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_21_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laywdI' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_22_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layxdS' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_23_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layyd2' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_24_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layzec' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_25_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layAem' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layer_26_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_layBew' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_RCeG' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1DeQ' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_2_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_2Ee0' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_3_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_3Ffa' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_4_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_4Gfk' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_5_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_5Hfu' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_6_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_6IfE' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_7_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_7JfO' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_8_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_8KfY' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_9_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_9Lf8' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_10_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1Mgi' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_11_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1Ngs' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_12_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1OgC' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_13_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1PgM' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_14_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1QgW' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_15_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1Rg6' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_16_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1Shg' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_17_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1Thq' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_18_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1UhA' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_19_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_1VhK' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_20_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_2WhU' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_21_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_2Xh4' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_22_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_2Yie' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_23_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_2Zio' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_24_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_20iy' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_25_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_21iI' due to the length limit 80
+INFO: [SYN 201-210] Renamed object name 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_26_RAM_AUTO_1R1W' to 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_22iS' due to the length limit 80
+INFO: [RTGEN 206-100] Generating core module 'mul_4ns_5ns_7_1_1': 3 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'mul_5ns_7ns_11_1_1': 4 instance(s).
+INFO: [RTGEN 206-100] Generating core module 'sparsemux_7_2_32_1_1': 90 instance(s).
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s'.
+INFO: [RTMG 210-278] Implementing memory 'convolution2d_convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_input_laybkb' using auto RAMs.
+INFO: [RTMG 210-278] Implementing memory 'convolution2d_convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s_local_weights_RCeG' using auto RAMs.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 5.276 seconds; current allocated memory: 257.621 MB.
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [HLS 200-10] -- Generating RTL for module 'convolution2d' 
+INFO: [HLS 200-10] ----------------------------------------------------------------
+INFO: [RTGEN 206-500] Setting interface mode on port 'convolution2d/image_r' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'convolution2d/result' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on port 'convolution2d/weights' to 'ap_memory'.
+INFO: [RTGEN 206-500] Setting interface mode on function 'convolution2d' to 'ap_ctrl_hs'.
+INFO: [RTGEN 206-100] Finished creating RTL model for 'convolution2d'.
+INFO: [HLS 200-111] Finished Creating RTL model: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 1.994 seconds; current allocated memory: 276.969 MB.
+INFO: [HLS 200-111] Finished Generating all RTL models: CPU user time: 0 seconds. CPU system time: 1 seconds. Elapsed time: 0.656 seconds; current allocated memory: 276.969 MB.
+INFO: [HLS 200-111] Finished Updating report files: CPU user time: 1 seconds. CPU system time: 1 seconds. Elapsed time: 1.266 seconds; current allocated memory: 282.324 MB.
+INFO: [VHDL 208-304] Generating VHDL RTL for convolution2d.
+INFO: [VLOG 209-307] Generating Verilog RTL for convolution2d.
+INFO: [HLS 200-790] **** Loop Constraint Status: All loop constraints were satisfied.
+INFO: [HLS 200-789] **** Estimated Fmax: 115.22 MHz
+INFO: [HLS 200-112] Total CPU user time: 6 seconds. Total CPU system time: 8 seconds. Total elapsed time: 38.031 seconds; peak allocated memory: 282.387 MB.
+INFO: [v++ 60-791] Total elapsed time: 0h 0m 44s

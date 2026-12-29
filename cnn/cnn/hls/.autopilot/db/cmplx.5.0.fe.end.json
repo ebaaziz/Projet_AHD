@@ -1,0 +1,258 @@
+{
+    "1": {
+        "name": "KPN",
+        "file": "src\/cnn.hpp",
+        "fileloc": "92",
+        "instructions": "54",
+        "total_instructions": "1498",
+        "calls": "8 12 11 4 10 9 3 6",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1"
+    },
+    "2": {
+        "name": "predict_stream<ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >",
+        "file": "src\/cnn.hpp",
+        "fileloc": "106",
+        "instructions": "33",
+        "total_instructions": "1607",
+        "calls": "7 1 5",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "1"
+    },
+    "3": {
+        "name": "dense_stream<256, 64, ap_fixed<32, 16, 5, 3, 0>, ap_fixed<16, 2, 5, 3, 0> >",
+        "file": "src\/dense.hpp",
+        "fileloc": "67",
+        "instructions": "229",
+        "total_instructions": "229",
+        "calls": "",
+        "basicblocks": "12",
+        "memory_accesses": "21",
+        "control_depth": "2",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "8",
+            "T": "2"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "3"
+        }
+    },
+    "4": {
+        "name": "max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+        "file": "max_pooling.hpp",
+        "fileloc": "68",
+        "instructions": "66",
+        "total_instructions": "66",
+        "calls": "",
+        "basicblocks": "7",
+        "memory_accesses": "14",
+        "control_depth": "2",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "6"
+        },
+        "stores": {
+            "L": "11"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "5": {
+        "name": "stream_to_array<10, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+        "file": "layer.hpp",
+        "fileloc": "72",
+        "instructions": "19",
+        "total_instructions": "19",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "4",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "1"
+        },
+        "stores": {
+            "L": "2",
+            "T": "1"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "6": {
+        "name": "dense_normal_stream<64,10,ap_fixed,ap_fixed<16,2,5,3,0>>",
+        "file": "src\/dense.hpp",
+        "fileloc": "96",
+        "instructions": "242",
+        "total_instructions": "242",
+        "calls": "",
+        "basicblocks": "15",
+        "memory_accesses": "21",
+        "control_depth": "2",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "12",
+            "T": "2"
+        },
+        "stores": {
+            "L": "18"
+        },
+        "loops": {
+            "L": "4"
+        }
+    },
+    "7": {
+        "name": "array_to_stream<32, 32, 3, ap_fixed<32, 16, 5, 3, 0> >",
+        "file": "src\/layer.hpp",
+        "fileloc": "33",
+        "instructions": "57",
+        "total_instructions": "57",
+        "calls": "",
+        "basicblocks": "4",
+        "memory_accesses": "12",
+        "control_depth": "1",
+        "def_use_depth": "1",
+        "loads": {
+            "L": "5",
+            "T": "1"
+        },
+        "stores": {
+            "L": "10"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "8": {
+        "name": "convolution2d_stream<32,32,3,32,ap_fixed,ap_fixed<16,2,5,3,0>>",
+        "file": "src\/convolution.hpp",
+        "fileloc": "167",
+        "instructions": "271",
+        "total_instructions": "271",
+        "calls": "",
+        "basicblocks": "19",
+        "memory_accesses": "24",
+        "control_depth": "4",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "10",
+            "T": "3"
+        },
+        "stores": {
+            "L": "16"
+        },
+        "loops": {
+            "L": "2",
+            "N": "2"
+        }
+    },
+    "9": {
+        "name": "max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+        "file": "max_pooling.hpp",
+        "fileloc": "68",
+        "instructions": "65",
+        "total_instructions": "65",
+        "calls": "",
+        "basicblocks": "7",
+        "memory_accesses": "14",
+        "control_depth": "2",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "6"
+        },
+        "stores": {
+            "L": "11"
+        },
+        "loops": {
+            "L": "1"
+        }
+    },
+    "0": {
+        "name": "predict",
+        "file": "src\/cnn.cpp",
+        "fileloc": "3",
+        "instructions": "28",
+        "total_instructions": "1635",
+        "calls": "2",
+        "basicblocks": "1",
+        "memory_accesses": "0",
+        "control_depth": "0",
+        "def_use_depth": "0"
+    },
+    "10": {
+        "name": "convolution2d_stream<6,6,64,64,ap_fixed,ap_fixed<16,2,5,3,0>>",
+        "file": "src\/convolution.hpp",
+        "fileloc": "167",
+        "instructions": "256",
+        "total_instructions": "256",
+        "calls": "",
+        "basicblocks": "19",
+        "memory_accesses": "20",
+        "control_depth": "4",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "8",
+            "T": "3"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "2",
+            "N": "2"
+        }
+    },
+    "11": {
+        "name": "convolution2d_stream<15,15,32,64,ap_fixed,ap_fixed<16,2,5,3,0>>",
+        "file": "src\/convolution.hpp",
+        "fileloc": "167",
+        "instructions": "249",
+        "total_instructions": "249",
+        "calls": "",
+        "basicblocks": "19",
+        "memory_accesses": "20",
+        "control_depth": "4",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "8",
+            "T": "3"
+        },
+        "stores": {
+            "L": "14"
+        },
+        "loops": {
+            "L": "2",
+            "N": "2"
+        }
+    },
+    "12": {
+        "name": "max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, AP_TRN, AP_WRAP, 0> >",
+        "file": "max_pooling.hpp",
+        "fileloc": "68",
+        "instructions": "66",
+        "total_instructions": "66",
+        "calls": "",
+        "basicblocks": "7",
+        "memory_accesses": "14",
+        "control_depth": "2",
+        "def_use_depth": "2",
+        "loads": {
+            "L": "6"
+        },
+        "stores": {
+            "L": "11"
+        },
+        "loops": {
+            "L": "1"
+        }
+    }
+}

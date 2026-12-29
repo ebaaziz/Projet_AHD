@@ -1,0 +1,52 @@
+================================================================
+== Design Size Report
+================================================================
+
+* Total Instructions per Compilation Phase
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Phase         | Step                        | Instructions | Description                                                                            |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+| Compile/Link  |                             |   252        | After all functions are compiled and linked into a single design                       |
+|               |                             |              |                                                                                        |
+| Unroll/Inline |                             |              | After user unroll and inline pragmas are applied                                       |
+|               | (1) unroll                  | 1,719        | user unroll pragmas are applied                                                        |
+|               | (2) simplification          | 1,248        | simplification of applied user unroll pragmas                                          |
+|               | (3) inline                  | 1,180        | user inline pragmas are applied                                                        |
+|               | (4) simplification          | 1,142        | simplification of applied user inline pragmas                                          |
+|               |                             |              |                                                                                        |
+| Array/Struct  |                             |              | After user array partition and struct aggregate/disaggregate pragmas are applied       |
+|               | (1) array partition         | 1,065        | user array partition pragmas are applied                                               |
+|               | (2) simplification          | 1,065        | simplification of applied user array partition & struct aggregate/disaggregate pragmas |
+|               | (3) aggregate/disaggregate  | 1,074        | user struct aggregate/disaggregate pragmas are applied                                 |
+|               | (4) array reshape           | 1,083        | apply array reshape pragmas                                                            |
+|               | (5) access patterns         | 1,109        | array access pattern optmizations                                                      |
+|               |                             |              |                                                                                        |
+| Performance   |                             |              | After transformations are applied to meet performance pragma targets                   |
+|               | (1) loop simplification     | 1,091        | loop and instruction simplification                                                    |
+|               | (2) parallelization         | 1,065        | loops are unrolled or pipelined to meet performance targets                            |
+|               | (3) array partition         | 1,065        | arrays are partitioned to meet performance targets                                     |
+|               | (4) simplification          | 1,065        | simplification of design after performance transformations                             |
+|               |                             |              |                                                                                        |
+| HW Transforms |                             |              | After hardware transfomations                                                          |
+|               | (1) lowering                | 1,098        | initial conversion to HW specific instructions                                         |
+|               | (2) optimizations           | 1,337        | high level synthesis optimizations                                                     |
++---------------+-----------------------------+--------------+----------------------------------------------------------------------------------------+
+
+* Instructions per Function for each Compilation Phase
++-------------------------------------+--------------+--------------+---------------+--------------+-------------+---------------+
+| Function                            | Location     | Compile/Link | Unroll/Inline | Array/Struct | Performance | HW Transforms |
++-------------------------------------+--------------+--------------+---------------+--------------+-------------+---------------+
+| + predict                           | cnn.cpp:3    | 252          | 1,142         | 1,109        | 1,065       | 1,337         |
+|  + predict_stream<ap_fixed<32, ...  | cnn.hpp:99   | 250          | 1,140         | 1,107        | 1,063       | 1,308         |
+|     array_to_stream<32, 32, 3, a... | layer.hpp:31 |  39          |   19          |   21         |   19        |   32          |
+|     stream_to_array<10, ap_fixed... | layer.hpp:72 |  17          |    9          |    9         |    9        |   16          |
++-------------------------------------+--------------+--------------+---------------+--------------+-------------+---------------+
+
+* Design Size Message Settings
++---------------------------------------------+--------+------------------------------------------------------------------+
+| Message Setting                             | Value  | Description                                                      |
++---------------------------------------------+--------+------------------------------------------------------------------+
+| config_compile -design_size_maximum_warning | 100000 | Show a warning when total design instructions exceeds this value |
++---------------------------------------------+--------+------------------------------------------------------------------+
+
+

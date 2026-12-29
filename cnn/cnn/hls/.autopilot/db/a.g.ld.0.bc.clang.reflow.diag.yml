@@ -1,0 +1,1096 @@
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 92, Column: 0 }
+Function:        _ZN3hls4taskC2IRFvRNS_6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_PA3_A3_A3_KS3_ILi16ELi2ELS4_5ELS5_3ELi0EEPSA_EJS8_S8_RPA3_A3_A3_S9_RPS9_EEEOT_DpOT0_
+Args:            
+  - String:          'In function '''
+  - Function:        'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 92, Column: 0 }
+Function:        _ZN3hls4taskC2IRFvRNS_6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_EJS8_S8_EEEOT_DpOT0_
+Args:            
+  - String:          'In function '''
+  - Function:        'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 92, Column: 0 }
+Function:        _ZN3hls4taskC2IRFvRNS_6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_PA32_A3_A3_KS3_ILi16ELi2ELS4_5ELS5_3ELi0EEPSA_EJS8_S8_RPA32_A3_A3_S9_RPS9_EEEOT_DpOT0_
+Args:            
+  - String:          'In function '''
+  - Function:        'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 92, Column: 0 }
+Function:        _ZN3hls4taskC2IRFvRNS_6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_PA64_A3_A3_KS3_ILi16ELi2ELS4_5ELS5_3ELi0EEPSA_EJS8_S8_RPA64_A3_A3_S9_RPS9_EEEOT_DpOT0_
+Args:            
+  - String:          'In function '''
+  - Function:        'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 92, Column: 0 }
+Function:        _ZN3hls4taskC2IRFvRNS_6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_PA256_KS3_ILi16ELi2ELS4_5ELS5_3ELi0EEPSA_EJS8_S8_RPA256_S9_RPS9_EEEOT_DpOT0_
+Args:            
+  - String:          'In function '''
+  - Function:        'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Passed
+Pass:            reflow-pragma-conflict-handle
+Name:            FunctionPragmaConflictWarn
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 92, Column: 0 }
+Function:        _ZN3hls4taskC2IRFvRNS_6streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EELi0EEES8_PA64_KS3_ILi16ELi2ELS4_5ELS5_3ELi0EEPSA_EJS8_S8_RPA64_S9_RPS9_EEEOT_DpOT0_
+Args:            
+  - String:          'In function '''
+  - Function:        'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''', '
+  - String:          'Pragma conflict happens on '''
+  - String:          INLINE
+  - String:          ''' and '
+  - String:          DATAFLOW
+  - String:          ' pragmas: '
+  - String:          Inline into dataflow region may break the canonical form
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 135, Column: 3 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/layer.hpp, Line: 33, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/cnn.hpp, Line: 137, Column: 13 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/cnn.hpp, Line: 139, Column: 13 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/cnn.hpp, Line: 141, Column: 13 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/cnn.hpp, Line: 145, Column: 13 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/cnn.hpp, Line: 151, Column: 13 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/cnn.hpp, Line: 153, Column: 13 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::task::task<void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&>(void (&)(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*), hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*&) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*&)'
+    DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                       Line: 92, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: 'C:/Xilinx/2025.1/Vitis/common/technology/autopilot\hls_task.h', 
+                   Line: 94, Column: 43 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 156, Column: 3 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void stream_to_array<10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/layer.hpp, Line: 74, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.cpp, Line: 12, Column: 2 }
+Function:        _Z7predictPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_PA3_A3_A3_S_ILi16ELi2ELS0_5ELS1_3ELi0EEPS8_PA32_SA_SD_PA64_SA_SD_PA256_S8_SD_PA64_S8_SD_
+Args:            
+  - Callee:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'predict(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.cpp, Line: 9, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.hpp, Line: 308, Column: 28 }
+Function:        _Z20convolution2d_streamILi32ELi32ELi3ELi32E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.hpp, Line: 308, Column: 28 }
+Function:        _Z20convolution2d_streamILi15ELi15ELi32ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.hpp, Line: 308, Column: 28 }
+Function:        _Z20convolution2d_streamILi6ELi6ELi64ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/dense.hpp, Line: 91, Column: 32 }
+Function:        _Z12dense_streamILi256ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT1_Li0EEES9_PAT__KT2_PSB_
+Args:            
+  - Callee:          'float activation_relu<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: 'C:\scratch\2025.1\hls_product\640\2025.1\src\shared\hls\clib\hlsmath\src\c++\expfloat.cpp', 
+                   Line: 17, Column: 9 }
+Function:        _ZN3hls3expEf
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'exp_reduce_::exp(float)'
+    DebugLoc:        { File: 'C:\scratch\2025.1\hls_product\640\2025.1\src\shared\hls\clib\hlsmath\src\common\hls_exp_float.cpp', 
+                       Line: 15, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'hls::exp(float)'
+    DebugLoc:        { File: 'C:\scratch\2025.1\hls_product\640\2025.1\src\shared\hls\clib\hlsmath\src\c++\expfloat.cpp', 
+                       Line: 15, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            inline
+Name:            AlwaysInline
+DebugLoc:        { File: src/layer.hpp, Line: 13, Column: 9 }
+Function:        _Z14activation_expIfET_S0_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'hls::exp(float)'
+    DebugLoc:        { File: 'C:\scratch\2025.1\hls_product\640\2025.1\src\shared\hls\clib\hlsmath\src\c++\expfloat.cpp', 
+                       Line: 15, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'float activation_exp<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 12, Column: 0 }
+  - String:          ''''
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/dense.hpp, Line: 127, Column: 32 }
+Function:        _Z19dense_normal_streamILi64ELi10E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT1_Li0EEES9_PAT__KT2_PSB_
+Args:            
+  - Callee:          'float activation_exp<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 12, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaPartiallyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+Function:        _Z20convolution2d_streamILi6ELi6ELi64ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_input_depth
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:291:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' partially '
+  - String:          ''
+  - String:          'with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaPartiallyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+Function:        _Z20convolution2d_streamILi15ELi15ELi32ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_input_depth
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:291:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' partially '
+  - String:          ''
+  - String:          'with a factor of '
+  - Factor:          '2'
+...
+--- !Passed
+Pass:            reflow-pragma-loop-unroll
+Name:            PragmaPartiallyUnroll
+DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+Function:        _Z20convolution2d_streamILi32ELi32ELi3ELi32E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - String:          'Unrolling loop '''
+  - LoopName:        loop_input_depth
+  - String:          ''' ('
+  - LoopLoc:         'src/convolution.hpp:291:13'
+  - String:          ') '
+  - String:          'in function '''
+  - String:          'convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >'
+  - String:          ''' partially '
+  - String:          ''
+  - String:          'with a factor of '
+  - Factor:          '2'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.hpp, Line: 308, Column: 28 }
+Function:        _Z20convolution2d_streamILi32ELi32ELi3ELi32E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.hpp, Line: 308, Column: 28 }
+Function:        _Z20convolution2d_streamILi15ELi15ELi32ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/convolution.hpp, Line: 308, Column: 28 }
+Function:        _Z20convolution2d_streamILi6ELi6ELi64ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/dense.hpp, Line: 91, Column: 32 }
+Function:        _Z12dense_streamILi256ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT1_Li0EEES9_PAT__KT2_PSB_
+Args:            
+  - Callee:          'float activation_relu<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/dense.hpp, Line: 127, Column: 32 }
+Function:        _Z19dense_normal_streamILi64ELi10E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT1_Li0EEES9_PAT__KT2_PSB_
+Args:            
+  - Callee:          'float activation_exp<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 12, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 135, Column: 3 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/layer.hpp, Line: 33, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 132, Column: 23 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 156, Column: 3 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void stream_to_array<10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/layer.hpp, Line: 74, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.cpp, Line: 12, Column: 2 }
+Function:        _Z7predictPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_PA3_A3_A3_S_ILi16ELi2ELS0_5ELS1_3ELi0EEPS8_PA32_SA_SD_PA64_SA_SD_PA256_S8_SD_PA64_S8_SD_
+Args:            
+  - Callee:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'predict(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.cpp, Line: 9, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+Function:        apatb_predict_ir
+Args:            
+  - Callee:          'predict(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.cpp, Line: 9, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          apatb_predict_ir
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+Function:        _Z20convolution2d_streamILi32ELi32ELi3ELi32E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+Function:        _Z20convolution2d_streamILi15ELi15ELi32ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+Function:        _Z20convolution2d_streamILi6ELi6ELi64ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT3_Li0EEES9_PAT1__A3_A3_KT4_PSB_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> activation_relu<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+Function:        _Z12dense_streamILi256ELi64E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT1_Li0EEES9_PAT__KT2_PSB_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'float activation_relu<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 7, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-inliner
+Name:            Inline
+DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+Function:        _Z19dense_normal_streamILi64ELi10E8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvRN3hls6streamIT1_Li0EEES9_PAT__KT2_PSB_
+Args:            
+  - String:          'Inlining function '''
+  - Callee:          'float activation_exp<float>(float)'
+    DebugLoc:        { File: src/layer.hpp, Line: 12, Column: 0 }
+  - String:          ''' into '''
+  - Caller:          'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+  - String:          ''''
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: src/cnn.cpp, Line: 9, Column: 0 }
+Function:        _Z7predictPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_PA3_A3_A3_S_ILi16ELi2ELS0_5ELS1_3ELi0EEPS8_PA32_SA_SD_PA64_SA_SD_PA256_S8_SD_PA64_S8_SD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            layer_dense2_weights
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_predict_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            layer_dense1_weights
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_predict_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            layer_conv3_weights
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_predict_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            layer_conv2_weights
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+DebugLoc:        { File: src/cnn.cpp, Line: 9, Column: 0 }
+Function:        _Z7predictPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_PA3_A3_A3_S_ILi16ELi2ELS0_5ELS1_3ELi0EEPS8_PA32_SA_SD_PA64_SA_SD_PA256_S8_SD_PA64_S8_SD_
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            layer_conv1_weights
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '16'
+  - String:          '-bits'
+...
+--- !Passed
+Pass:            reflow-aggr
+Name:            AggrSucc
+Function:        apatb_predict_ir
+Args:            
+  - String:          'Aggregating '
+  - HwTyName:        bram
+  - String:          ' variable '''
+  - Name:            image
+  - String:          ''' with '
+  - AggregateTypeName: 'compact=bit'
+  - String:          ' mode in '
+  - Bitwidth:        '32'
+  - String:          '-bits'
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         ''
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_126_4
+  - String:          '> at '
+  - LoopLoc:         'src/dense.hpp:126:21'
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        unknown
+  - String:          '> at '
+  - LoopLoc:         ''
+  - String:          ' '
+...
+--- !HLSReportInfo
+Pass:            auto-loop-pipeline
+Name:            AutoLoopPipeline
+Args:            
+  - String:          'automatically set the pipeline for Loop< '
+  - LoopName:        VITIS_LOOP_89_3
+  - String:          '> at '
+  - LoopLoc:         'src/dense.hpp:89:20'
+  - String:          ' '
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void convolution2d_stream<32, 32, 3, 32, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void max_pool_stream<30, 30, 32, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void convolution2d_stream<15, 15, 32, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void max_pool_stream<13, 13, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void convolution2d_stream<6, 6, 64, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/convolution.hpp, Line: 170, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void max_pool_stream<4, 4, 64, 2, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/max_pooling.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void dense_stream<256, 64, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 70, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 94, Column: 43 }
+Function:        KPN
+Args:            
+  - Callee:          'void dense_normal_stream<64, 10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> const*)'
+    DebugLoc:        { File: src/dense.hpp, Line: 99, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 135, Column: 3 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void array_to_stream<32, 32, 3, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&)'
+    DebugLoc:        { File: src/layer.hpp, Line: 33, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 132, Column: 23 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          KPN
+    DebugLoc:        { File: src/cnn.hpp, Line: 0, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.hpp, Line: 156, Column: 3 }
+Function:        _Z14predict_streamI8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EES0_ILi16ELi2ELS1_5ELS2_3ELi0EEEvPA32_A3_KT_PS5_PA3_A3_A3_T0_PSB_PA32_SD_SG_PA64_SD_SG_PA256_SB_SG_PA64_SB_SG_
+Args:            
+  - Callee:          'void stream_to_array<10, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> >(hls::stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, 0>&, ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/layer.hpp, Line: 74, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...
+--- !Missed
+Pass:            inline
+Name:            NeverInline
+DebugLoc:        { File: src/cnn.cpp, Line: 12, Column: 2 }
+Function:        _Z7predictPA32_A3_K8ap_fixedILi32ELi16EL9ap_q_mode5EL9ap_o_mode3ELi0EEPS2_PA3_A3_A3_S_ILi16ELi2ELS0_5ELS1_3ELi0EEPS8_PA32_SA_SD_PA64_SA_SD_PA256_S8_SD_PA64_S8_SD_
+Args:            
+  - Callee:          'void predict_stream<ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> >(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.hpp, Line: 105, Column: 0 }
+  - String:          ' not inlined into '
+  - Caller:          'predict(ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0> const (*) [32][3], ap_fixed<32, 16, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [3][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [32][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64][3][3], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [256], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*, ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0> (*) [64], ap_fixed<16, 2, (ap_q_mode)5, (ap_o_mode)3, 0>*)'
+    DebugLoc:        { File: src/cnn.cpp, Line: 9, Column: 0 }
+  - String:          ' because it should never be inlined (cost=never)'
+...

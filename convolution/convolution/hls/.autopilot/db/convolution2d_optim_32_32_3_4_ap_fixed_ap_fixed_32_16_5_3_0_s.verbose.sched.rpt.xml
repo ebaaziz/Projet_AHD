@@ -1,0 +1,47 @@
+<profile>
+
+<section name = "Vitis HLS Report for 'convolution2d_optim_32_32_3_4_ap_fixed_ap_fixed_32_16_5_3_0_s'" level="0">
+<item name = "Date">Sat Dec 26 14:40:11 2026
+</item>
+<item name = "Version">2025.1 (Build 6135595 on May 21 2025)</item>
+<item name = "Project">convolution</item>
+<item name = "Solution">hls (Vivado IP Flow Target)</item>
+<item name = "Product family">azynq</item>
+<item name = "Target device">xa7z020-clg484-1I</item>
+</section>
+
+<section name = "Performance Estimates" level="0">
+<item name = "Timing">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="4">Clock, Target, Estimated, Uncertainty</keys>
+<column name="ap_clk">10.00 ns, 8.679 ns, 1.30 ns</column>
+</table>
+</item>
+</section>
+</item>
+<item name = "Latency">
+<section name = "" level="1">
+<item name = "Summary"><table name="" hasTotal="0">
+<keys size="8">, min, max, min, max, min, max, Type</keys>
+<column name="">28344, 28344, 0.283 ms, 0.283 ms, 28344, 28344, no</column>
+</table>
+</item>
+<item name = "Detail">
+<section name = "" level="1">
+<item name = "Instance"><table name="" hasTotal="0">
+<keys size="9">Instance, Module, min, max, min, max, min, max, Type</keys>
+</table>
+</item>
+<item name = "Loop"><table name="" hasTotal="0">
+<keys size="8">Loop Name, min, max, Latency, achieved, target, Count, Pipelined</keys>
+<column name="- loop_output_line">25259, 25259, 842, -, -, 30, no</column>
+<column name=" + loop_output_column">839, 839, 28, -, -, 30, no</column>
+</table>
+</item>
+</section>
+</item>
+</section>
+</item>
+</section>
+</profile>
